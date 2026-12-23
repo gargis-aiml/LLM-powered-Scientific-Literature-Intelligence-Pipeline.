@@ -1,0 +1,164 @@
+[
+  {
+    "ingredient_name": "Matrigel, reduced growth factor",
+    "category": "Reagents",
+    "supplier": "BD Biosciences",
+    "catalog_number": "#354231",
+    "concentration": "1:30 dilution",
+    "unit": "dilution ratio",
+    "evidence_text": "Matrigel, reduced growth factor (BD Biosciences, #354231)."
+  },
+  {
+    "ingredient_name": "Dulbecco's phosphate buffered saline without Mg2 and Ca2 (DPBS)",
+    "category": "Buffers",
+    "supplier": "not specified",
+    "catalog_number": "not specified",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "Dulbecco's phosphate buffered saline without Mg2 and Ca2 (DPBS)."
+  },
+  {
+    "ingredient_name": "StemPro SFM kit",
+    "category": "Laboratory kits",
+    "supplier": "Invitrogen",
+    "catalog_number": "#A1000701",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "StemPro SFM kit (includes 50× supplement, DMEM-F12 with GlutaMax, and 25% BSA Solution) (Invitrogen, #A1000701)."
+  },
+  {
+    "ingredient_name": "50× supplement",
+    "category": "Reagents",
+    "supplier": "Invitrogen",
+    "catalog_number": "#A1000701",
+    "concentration": "50×",
+    "unit": "concentration factor",
+    "evidence_text": "StemPro SFM kit (includes 50× supplement, DMEM-F12 with GlutaMax, and 25% BSA Solution) (Invitrogen, #A1000701)."
+  },
+  {
+    "ingredient_name": "DMEM-F12 with GlutaMax",
+    "category": "Cell culture media",
+    "supplier": "Invitrogen",
+    "catalog_number": "#A1000701",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "StemPro SFM kit (includes 50× supplement, DMEM-F12 with GlutaMax, and 25% BSA Solution) (Invitrogen, #A1000701)."
+  },
+  {
+    "ingredient_name": "25% BSA Solution",
+    "category": "Reagents",
+    "supplier": "Invitrogen",
+    "catalog_number": "#A1000701",
+    "concentration": "25%",
+    "unit": "%",
+    "evidence_text": "StemPro SFM kit (includes 50× supplement, DMEM-F12 with GlutaMax, and 25% BSA Solution) (Invitrogen, #A1000701)."
+  },
+  {
+    "ingredient_name": "2-Mercaptoethanol",
+    "category": "Chemicals",
+    "supplier": "Invitrogen",
+    "catalog_number": "#21985-023",
+    "concentration": "55 μM",
+    "unit": "μM",
+    "evidence_text": "2-Mercaptoethanol (2-ME, Invitrogen, #21985-023). Add 2-ME to a final concentration of 55 μM."
+  },
+  {
+    "ingredient_name": "Accutase",
+    "category": "Enzymes",
+    "supplier": "Millipore",
+    "catalog_number": "#SCR005",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "Accutase (Millipore, #SCR005). Store in frozen at −20°C in 10 mL aliquots."
+  },
+  {
+    "ingredient_name": "Human bFGF/FGF2",
+    "category": "Proteins",
+    "supplier": "Stemgent",
+    "catalog_number": "#03-0002",
+    "concentration": "20 μg/mL",
+    "unit": "μg/mL",
+    "evidence_text": "Human bFGF/FGF2 (such as Stemgent, #03-0002). Dilute in DPBS, 1% BSA to a concentration of 20 μg/mL, or 1,000×, and freeze in small aliquots at −20°C."
+  },
+  {
+    "ingredient_name": "BSA",
+    "category": "Reagents",
+    "supplier": "not specified",
+    "catalog_number": "not specified",
+    "concentration": "1%",
+    "unit": "%",
+    "evidence_text": "Dilute in DPBS, 1% BSA to a concentration of 20 μg/mL."
+  },
+  {
+    "ingredient_name": "Hybri-Max dimethyl sulfoxide",
+    "category": "Chemicals",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "#D2650",
+    "concentration": "10%",
+    "unit": "%",
+    "evidence_text": "Hybri-Max dimethyl sulfoxide (DMSO, Sigma-Aldrich, #D2650). Add DMSO to a concentration of 10%."
+  },
+  {
+    "ingredient_name": "6-Well vacuum gas plasma-treated tissue culture dishes",
+    "category": "Consumables",
+    "supplier": "BD Falcon",
+    "catalog_number": "#353046",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "6-Well vacuum gas plasma-treated tissue culture dishes (such as BD Falcon, #353046)."
+  },
+  {
+    "ingredient_name": "Nylon membrane syringe filter",
+    "category": "Consumables",
+    "supplier": "Pall Life Sciences",
+    "catalog_number": "#PN 4433",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "Nylon membrane syringe filter (Pall Life Sciences, #PN 4433)."
+  },
+  {
+    "ingredient_name": "Mr. Frosty",
+    "category": "Consumables",
+    "supplier": "Nunc",
+    "catalog_number": "#5100-0001",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "Mr. Frosty Nunc #5100-0001."
+  },
+  {
+    "ingredient_name": "DMEM",
+    "category": "Cell culture media",
+    "supplier": "not specified",
+    "catalog_number": "not specified",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "In the morning, add 6 mL of ice-cold DMEM to a 15-mL conical tube."
+  },
+  {
+    "ingredient_name": "70% alcohol",
+    "category": "Chemicals",
+    "supplier": "not specified",
+    "catalog_number": "not specified",
+    "concentration": "70%",
+    "unit": "%",
+    "evidence_text": "quickly spray the entire bottle with 70% alcohol."
+  },
+  {
+    "ingredient_name": "conditioned medium",
+    "category": "Cell culture media",
+    "supplier": "not specified",
+    "catalog_number": "not specified",
+    "concentration": "45%",
+    "unit": "%",
+    "evidence_text": "prepare the freezing medium containing 45% conditioned medium, 45% fresh StemPro complete medium, and 10% DMSO."
+  },
+  {
+    "ingredient_name": "Y27632 ROCK inhibitor",
+    "category": "Chemicals",
+    "supplier": "not specified",
+    "catalog_number": "not specified",
+    "concentration": "not specified",
+    "unit": "not specified",
+    "evidence_text": "We have found that the use of the apoptosis-blocking Y27632 ROCK inhibitor is not necessary for successful cryopreservation using the method described below."
+  }
+]

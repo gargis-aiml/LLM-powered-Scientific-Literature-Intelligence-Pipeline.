@@ -1,0 +1,335 @@
+[
+  {
+    "ingredient_name": "DMEM",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Cell culture medium: DMEM supplemented with 10% fetal bovine serum (FBS) and 1% Penicillin/Streptomycin."
+  },
+  {
+    "ingredient_name": "fetal bovine serum (FBS)",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "%",
+    "evidence_text": "Cell culture medium: DMEM supplemented with 10% fetal bovine serum (FBS) and 1% Penicillin/Streptomycin."
+  },
+  {
+    "ingredient_name": "Penicillin/Streptomycin",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "%",
+    "evidence_text": "Cell culture medium: DMEM supplemented with 10% fetal bovine serum (FBS) and 1% Penicillin/Streptomycin."
+  },
+  {
+    "ingredient_name": "EGF",
+    "category": "Proteins",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "200",
+    "unit": "ng/mL",
+    "evidence_text": "Prepare an EGF-containing medium by dissolving EGF in DMEM supplemented with 20 mM HEPES and 0.2% BSA, achieving a final EGF concentration of 200 ng/mL."
+  },
+  {
+    "ingredient_name": "HEPES",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "20",
+    "unit": "mM",
+    "evidence_text": "Prepare an EGF-containing medium by dissolving EGF in DMEM supplemented with 20 mM HEPES and 0.2% BSA, achieving a final EGF concentration of 200 ng/mL."
+  },
+  {
+    "ingredient_name": "BSA",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.2",
+    "unit": "%",
+    "evidence_text": "Prepare an EGF-containing medium by dissolving EGF in DMEM supplemented with 20 mM HEPES and 0.2% BSA, achieving a final EGF concentration of 200 ng/mL."
+  },
+  {
+    "ingredient_name": "PBS",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Wash the cells three times with ice-cold PBS."
+  },
+  {
+    "ingredient_name": "trypsin",
+    "category": "Enzymes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add sufficient trypsin to cover the cell surface and incubate at 37°C for 2 min to promote cell detachment."
+  },
+  {
+    "ingredient_name": "NP-40",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "%",
+    "evidence_text": "Lyse the cells on ice for 30 min using 300 μL of lysis buffer containing 1% NP-40, 200 mM NaCl, and 50 mM Tris-HCl (pH 8.0)."
+  },
+  {
+    "ingredient_name": "NaCl",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "200",
+    "unit": "mM",
+    "evidence_text": "Lyse the cells on ice for 30 min using 300 μL of lysis buffer containing 1% NP-40, 200 mM NaCl, and 50 mM Tris-HCl (pH 8.0)."
+  },
+  {
+    "ingredient_name": "Tris-HCl (pH 8.0)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "50",
+    "unit": "mM",
+    "evidence_text": "Lyse the cells on ice for 30 min using 300 μL of lysis buffer containing 1% NP-40, 200 mM NaCl, and 50 mM Tris-HCl (pH 8.0)."
+  },
+  {
+    "ingredient_name": "protein assay kit",
+    "category": "Laboratory kits",
+    "supplier": "Epizyme",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Quantify the protein concentration using a protein assay kit (Epizyme)."
+  },
+  {
+    "ingredient_name": "5× protein loading buffer",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5×",
+    "unit": "",
+    "evidence_text": "Adjust all samples to equal protein concentrations, then add 5× protein loading buffer."
+  },
+  {
+    "ingredient_name": "8% polyacrylamide gel",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "8",
+    "unit": "%",
+    "evidence_text": "Assemble an 8% polyacrylamide gel in the electrophoresis chamber."
+  },
+  {
+    "ingredient_name": "transfer buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "After electrophoresis, immerse the gel in transfer buffer and activate the PVDF membrane by soaking it in methanol for at least 15 s."
+  },
+  {
+    "ingredient_name": "PVDF membrane",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "After electrophoresis, immerse the gel in transfer buffer and activate the PVDF membrane by soaking it in methanol for at least 15 s."
+  },
+  {
+    "ingredient_name": "methanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "activate the PVDF membrane by soaking it in methanol for at least 15 s."
+  },
+  {
+    "ingredient_name": "EGFR antibody",
+    "category": "Antibodies",
+    "supplier": "Proteintech",
+    "catalog_number": "",
+    "concentration": "1:2000",
+    "unit": "",
+    "evidence_text": "dilute the primary antibodies (EGFR and GAPDH, Proteintech) in blocking solution at a 1:2000 ratio and incubate the membrane overnight at 4°C."
+  },
+  {
+    "ingredient_name": "GAPDH antibody",
+    "category": "Antibodies",
+    "supplier": "Proteintech",
+    "catalog_number": "",
+    "concentration": "1:2000",
+    "unit": "",
+    "evidence_text": "dilute the primary antibodies (EGFR and GAPDH, Proteintech) in blocking solution at a 1:2000 ratio and incubate the membrane overnight at 4°C."
+  },
+  {
+    "ingredient_name": "TBST",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Wash the PVDF membrane three times with TBST, each for 5 min, to remove any excess primary antibody."
+  },
+  {
+    "ingredient_name": "secondary antibody",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Incubate the membrane with the secondary antibody diluted in blocking solution at room temperature for 1 h."
+  },
+  {
+    "ingredient_name": "75% ethanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "75",
+    "unit": "%",
+    "evidence_text": "Place 14 mm diameter round coverslips in 75% ethanol for 30 min."
+  },
+  {
+    "ingredient_name": "14 mm diameter round coverslips",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Place 14 mm diameter round coverslips in 75% ethanol for 30 min."
+  },
+  {
+    "ingredient_name": "Alexa Fluor 488–EGF",
+    "category": "Dyes",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "μg/mL",
+    "evidence_text": "Dilute Alexa Fluor 488–EGF (Invitrogen) in DMEM supplemented with 20 mM HEPES and 2% BSA to a final concentration of 1 μg/mL."
+  },
+  {
+    "ingredient_name": "BSA",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "%",
+    "evidence_text": "Dilute Alexa Fluor 488–EGF (Invitrogen) in DMEM supplemented with 20 mM HEPES and 2% BSA to a final concentration of 1 μg/mL."
+  },
+  {
+    "ingredient_name": "4% PFA",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "4",
+    "unit": "%",
+    "evidence_text": "Fix the cells with 500 μL of 4% PFA at room temperature for 15 min."
+  },
+  {
+    "ingredient_name": "0.1% NP-40 in PBS",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1",
+    "unit": "%",
+    "evidence_text": "Permeabilize the cells by adding 500 μL of 0.1% NP-40 in PBS for 10 min at room temperature."
+  },
+  {
+    "ingredient_name": "3% BSA in PBS",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "3",
+    "unit": "%",
+    "evidence_text": "Block the cells by adding 500 μL of 3% BSA in PBS and incubate for 1 h at room temperature."
+  },
+  {
+    "ingredient_name": "EEA1 primary antibody",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "Dilute the primary antibody EEA1 at a ratio of 1:100 in blocking solution, and incubate the cells with the antibody overnight at 4°C."
+  },
+  {
+    "ingredient_name": "fluorescent secondary antibody",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1:1000",
+    "unit": "",
+    "evidence_text": "dilute the fluorescent secondary antibody at a ratio of 1:1000 in blocking solution and incubate at room temperature for 2 h."
+  },
+  {
+    "ingredient_name": "DAPI",
+    "category": "Dyes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1:1000",
+    "unit": "",
+    "evidence_text": "dilute DAPI at a ratio of 1:1000 in PBS and incubate at room temperature for 15 min."
+  },
+  {
+    "ingredient_name": "antifade mounting medium",
+    "category": "Reagents",
+    "supplier": "CST",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Mount the coverslips with 10 μL of antifade mounting medium (CST) and allow them to incubate for 30 min."
+  },
+  {
+    "ingredient_name": "nail polish",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Seal the edges of the coverslips using nail polish, and upon complete drying of the nail polish, perform imaging using a confocal microscope."
+  },
+  {
+    "ingredient_name": "transferrin-Alexa Fluor 488",
+    "category": "Dyes",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "25",
+    "unit": "μg/mL",
+    "evidence_text": "Dilute transferrin-Alexa Fluor 488 (Invitrogen) in DMEM containing 20 mM HEPES and 2% BSA to a final concentration of 25 μg/mL."
+  },
+  {
+    "ingredient_name": "EEA1 antibody (Rabbit)",
+    "category": "Antibodies",
+    "supplier": "CST",
+    "catalog_number": "",
+    "concentration": "1:200",
+    "unit": "",
+    "evidence_text": "Dilute the EEA1 antibody (CST, Rabbit) 1:200 in blocking solution and incubate the cells overnight at 4°C."
+  },
+  {
+    "ingredient_name": "HeLa cells",
+    "category": "Cell lines",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Plate healthy HeLa cells into four wells of a six-well plate at a density of 1 × 106 cells per well."
+  },
+  {
+    "ingredient_name": "protease inhibitors",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The cell lysis buffer should be stored at 4°C and used with protease inhibitors for western blot analysis."
+  }
+]

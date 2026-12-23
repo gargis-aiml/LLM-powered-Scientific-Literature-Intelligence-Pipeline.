@@ -1,0 +1,163 @@
+2 Materials
+
+One liter BSK-II medium containing 6% normal rabbit serum (complete BSK-II medium).
+
+Centrifuge and rotor with 500 ml bottle capacity.
+
+PBS (Phosphate-Buffered Saline), pH 7.4, chilled at 4 °C.
+
+BugBuster Reagent (Novagen, Billerica, MA), supplied at a 10× concentration. Dilute to 1× concentration in PBS, and store at room temperature.
+
+Lysonase Bioprocessing Reagent (Novagen), purchased as a ready-to-use solution, contains a combination of rLysozyme Solution and Benzonase Nuclease.
+
+Protease Inhibitor Cocktail prepared according to the manufacturer’s instructions.
+
+Microcentrifuge tubes; 1.5 ml and 2 ml volumes.
+
+Microcentrifuge.
+
+Dry bath incubator at 99 °C.
+
+Protein A/G Plus Agarose Resin, designed by covalent immobilization of a purified recombinant A/G fusion protein onto crosslinked agarose bead resin.
+
+Control Agarose Resin (unconjugated agarose resin).
+
+20× Coupling Buffer (pH 7.2), comprised of 10 mM sodium phosphate and 150 mM sodium chloride. Diluted with ultrapure water to 1× strength.
+
+DSS (disuccinimidyl suberate) crosslinker compound supplied as aliquots of solid powder. DSS and subsequently dissolved in DMSO (dimethyl sulfoxide) immediately before use.
+
+IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol.
+
+100× conditioning buffer (pH 7.4), diluted to 1× concentration before use.
+
+Elution buffer comprised of primary amines in a low pH solution.
+
+Spin columns.
+
+Screw caps for spin columns.
+
+Bottom plugs for spin columns.
+
+Two milliliter volume microcentrifuge collection tubes.
+
+Pierce crosslink immunoprecipitation (IP) kit (Thermo Scientific, Waltham, MA). The kit is stored at 4 °C at all times. Use ultrapure water to dilute the buffers from the kit. The following list of solutions and material are provided with the kit as supplied and needed for the co-immunoprecipitation procedure described below:
+
+3 Methods
+
+The co-immunoprecipitation procedure described is outlined in Fig. 1.
+
+3.1 Preparation of B. burgdorferi Lysates
+
+Harvest 1 l of mid to late-log phase B. burgdorferi culture (between 5 × 107 and 1 × 108 organisms/ml; see Note 1). To harvest the culture, pipette the culture into two 500 ml centrifuge bottles (see Note 2) and centrifuge at 5000 × g for 20 min at 4 °C (see Note 3).
+
+Resuspend each pellet in 20 ml cold PBS and transfer to a 50 ml conical tube, and centrifuge at 5000 × g for 15 min at 4 °C.
+
+Repeat the PBS wash and centrifugation (step 2) two times.
+
+Following the third wash, weigh the final pellet.
+
+Resuspend the pelleted organisms in 1× BugBuster Reagent at a concentration of 2.5 ml per gram of total pellet weight (see Note 4).
+
+Add Lysonase Bioprocessing Reagent at a concentration of 3 μl/ml BugBuster reagent (see Note 4).
+
+Add 20 μl of Protease Inhibitor Cocktail to the sample.
+
+Incubate the mixture at room temperature with gentle rotation for 2–3 h.
+
+Transfer the mixture to 1.5 ml microcentrifuge tubes. Pellet cell debris at 16,000 × g for 15 min at 4 °C.
+
+Extract the supernatant from the pelleted debris to either use immediately for co-immunoprecipitation or store 500 μl aliquots at −80 °C for later use.
+
+3.2 Binding of Antibody to Agarose Resin
+
+Before pipetting, gently mix the bottle of Protein A/G Plus agarose resin to resuspend any resin that has settled on the bottom of the bottle. Use a cut-off pipette tip to transfer 40 μl of resin (see Note 5) to a spin column that has been placed into a 2 ml microcentrifuge collection tube. Centrifuge at 1000 × g for 1 min (see Note 6) in a microcentrifuge. Discard the flow-through.
+
+Wash the resin with 300 μl of 1× Coupling Buffer (see Note 7). Centrifuge the column and discard the flow-through and repeat once more.
+
+Remove the spin column from the collection tube and tap the bottom of the column on a Kimwipe before inserting a bottom plug.
+
+Add the antibody of interest directly to the spin column (10–50 μl of antibody is recommended; see Note 8). Adjust the total volume in the spin column to 100 μl by adding 20× Coupling Buffer and ultrapure water to make a 1× Coupling Buffer solution.
+
+Secure the spin column with a screw cap. Incubate the spin column at room temperature with gentle rotation for 1 h.
+
+Remove the bottom plug and screw cap, saving them for the next step. Centrifuge the spin column in a 1.5 ml microcentrifuge tube to remove excess antibody solution.
+
+Wash the spin column with 300 μl of 1× Coupling Buffer. Repeat this step three times. Clean the bottom of the spin column using a Kimwipe before replacing the bottom plug.
+
+3.3 Crosslinking the Antibody to the Resin
+
+To prevent co-elution of the antibody with the protein complexes of interest, use a 2.5 mM DSS solution dissolved in DMSO to covalently crosslink the antibody to the resin (see Note 9).
+
+In a separate tube, make the following 50 μl solution: 9 μl of 2.5 mM DSS, 2.5 μl of 20× Coupling Buffer, and 38.5 μl of ultrapure water. Gently pipette and transfer the mix to the spin column with antibody bound resin.
+
+Attach the screw cap to the spin column (the bottom plug should already be in place). Allow the mixture to gently rotate at room temperature for 1 h.
+
+Remove and save the bottom plug and screw cap, and transfer the spin column to a microcentrifuge collection tube.
+
+Add 200 μl of elution buffer. Wash and centrifuge the spin column to remove excess antibody and quench the crosslinking reaction. Repeat this step once. The flow-through after the first wash can be saved to verify the antibody-resin crosslinking.
+
+Add 300 μl of the IP Lysis/Wash Buffer. Centrifuge and, discard the flow-through, and repeat once.
+
+Remove excess liquid from the bottom of the spin column using a Kimwipe and place the bottom plug on the spin column.
+
+3.4 Lysate Preclearance
+
+For lysate preclearance, pipette 80 μl of the control agarose resin to a clean spin column (see Note 10). Place the spin column in a microcentrifuge collection tube.
+
+Centrifuge the spin column to remove the excess storage buffer. Add 200 μl of 1× Coupling Buffer to wash the resin. Centrifuge and discard the flow-through.
+
+Add 500 μl of borrelial lysates (see lysate preparation above) to the spin column. Place a clean screw cap and bottom plug onto the spin column and allow the mixture to rotate end-over-end at 4 °C from 2 h to overnight (see Note 11).
+
+Centrifuge the spin column to collect the precleared lysate in a 2 ml microcentrifuge tube. The control resin can be saved to examine the nonspecific binding or loss of target proteins.
+
+3.5 Immunoprecipitation and Elution of Antibody-Bound Antigens
+
+To the spin column containing the antibody-crosslinked resin, add 500 μl of the precleared lysate. Place the screw cap onto the spin column and allow end-over-end mixing of the spin column overnight at 4 °C (see Note 11).
+
+Remove the bottom plug and the screw cap from the spin column. Place the spin column in a 2 ml microcentrifuge collection tube. Centrifuge the column and save the flow-through. The flow-through can be examined for the presence of unbound target antigens.
+
+Add 300 μl of IP Lysis/Wash buffer to the spin column and centrifuge to wash the resin and bound proteins. Discard the flow-through. Repeat a total of four times.
+
+Wash and centrifuge the spin column with 200 μl of 1× Conditioning Buffer, and discard the flow-through. Repeat for a total of two washes.
+
+Place the spin column in a clean 1.5 ml microcentrifuge tube for elution of antibody bound protein complexes.
+
+Add 10 μl of elution buffer to the spin column and centrifuge immediately.
+
+With the spin column placed in the same microcentrifuge tube, add 40 μl of elution buffer (see Note 12) and let the column incubate at room temperature for 10 min before centrifugation. Retain this 50 μl eluate (elution #1) for further analysis (see Note 13).
+
+Place the bottom plug on the spin column. Add 50 μl of Laemmli buffer and loosen the screw cap prior to incubation in a dry bath at 99 °C for 7 min. Remove the bottom plug and place the spin column into a clean microcentrifuge tube. Centrifuge and retain this eluate (elution #2) for further analysis (see Note 13).
+
+3.6 SDS-PAGE Analysis of the Co-immunoprecipitate
+
+Add 5× nonreducing sample buffer and 1 M DTT to elution#1 to make a final concentration of 1× sample buffer with 100 mM DTT.
+
+Boil sample for 5 min. Allow it to cool before loading on a SDS-PAGE gel.
+
+Load between 8–10 μl of elution #1 and elution #2 on 10% or 12% SDS-PAGE gels to separate the eluted fraction for membrane transfer and subsequent immunoblot analysis.
+
+Organisms are enumerated using dark-field microscopy immediately prior to lysate preparation.
+
+Pipetting the culture into centrifuge bottles, as opposed to pouring, will avoid collection of dead and nonviable organisms and cell debris that may settle to the bottom of the culture bottle.
+
+B. burgdorferi has a very fragile outer membrane structure, and it is recommended to harvest these organisms at a low speed. Generally, centrifugation of the organisms should be between 5000 and 6000 × g to keep the organisms from being damaged or the membranes disrupted during the spin. Do not exceed 6000 × g.
+
+Although the protocol for use of BugBuster reagent recommends using 5 ml reagent per gram of cell pellet, B. burgdorferi has a fragile membrane devoid of lipopolysaccharide and much less peptidoglycan as compared to Gram-negative or Gram-positive organisms, respectively. Therefore, the reagent amount can be reduced and still efficiently rupture the spirochete cells. Lysonase Bioprocessing reagent is complimented with the BugBuster reagent to enhance protein extraction efficiency and ensure maximum retrieval of functional proteins.
+
+Cutting the end of a 20–200 μl pipette tip (2–4 mm) prior to pipetting will allow for the collection of the resin. Large bore pipette tips also can be purchased for this purpose. The volume of resin used for the experiment can vary depending on the specific antigen of interest. However, using between 10 μl and 50 μl of resin is generally suitable for B. burgdorferi co-immunoprecipitations.
+
+Centrifuge at 1000 × g for all the steps that require a benchtop microcentrifuge. Using higher spin speeds can result in clumping of the resin.
+
+The protocol for the crosslink IP kit recommends using smaller volumes of coupling buffer and washing buffers than we have described here. Given that we typically use larger volumes of resin and antibodies than suggested in the manufacturer’s protocol, we adjust our washes accordingly.
+
+We determine the titer of each antibody using either a recombinant form of the antigen or whole cell-lysates as substrate for immunoblot or ELISA-based analyses. For a low-titer antibody (<1:1000 reactivity observed using 100 ng of recombinant protein in an immunoblot or ELISA assay), we will use a volume of up to 50 μl of the antibody or antisera while only 10 μ1 is typically required for high-titer antibodies (>1:1000).
+
+The crosslinking of antibody to the resin prevents elution of antibodies in the final sample. The co-eluted antibody may interfere with the clarity of the immunoblot or for subsequent mass spectrometry analyses; thus, it is recommended to not skip this step.
+
+The preclearance step should be performed immediately before lysate is added to the antibody-crosslinked resin, which could either be the same day as resin preparation or the previous day if preclearing overnight. Preclearance can help reduce nonspecific binding and background; however, this step can be omitted if the target antigen is expressed at low levels and is not detected by specific antibodies upon immunoblotting when preclearance was performed during the experiment.
+
+The lysate can be allowed to mix with the antibody-bound resin between 2 h to overnight depending on the antibody titers as well as the amount of antigen in the lysate.
+
+The amount of elution buffer used can be reduced for a smaller final volume, although this can reduce the final protein yield from the elution step. We recommend using 40–50 μl of elution buffer.
+
+We perform the second elution with reducing buffer for all B. burgdorferi co-immunoprecipitation experiments. Although Elution 1 should contain the target antigens, some proteins may be tightly bound to the antibodies and the low pH elution buffer may not elute all the antibody-bound antigens. Therefore, we heat the antigen-antibody complex in the presence of a reducing buffer for Elution 2. However, this step may also reduce any antibody that was not efficiently crosslinked with the resin. Thus, we recommend examining both eluates via immunoblot to compare the yield of the target antigen(s) and the potential presence of antibody fragments.

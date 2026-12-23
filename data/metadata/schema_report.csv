@@ -1,0 +1,68 @@
+Field,Occurs_In,Sample_Value
+root[],17,
+root[].bioctype,11,BioCCollection
+root[].date,17,20260214
+root[].documents,17,"[{'bioctype': 'BioCDocument', 'id': 'PMC11078693', 'infons': {'license': 'CC BY'}, 'passages': [{'bioctype': 'BioCPassag"
+root[].documents[],17,
+root[].documents[].annotations,17,[]
+root[].documents[].annotations[],17,
+root[].documents[].bioctype,11,BioCDocument
+root[].documents[].id,17,PMC11078693
+root[].documents[].infons,17,{'license': 'CC BY'}
+root[].documents[].infons.license,17,CC BY
+root[].documents[].passages,17,"[{'bioctype': 'BioCPassage', 'offset': 0, 'infons': {'article-id_doi': '10.1016/j.xpro.2024.103060', 'article-id_pii': '"
+root[].documents[].passages[],17,
+root[].documents[].passages[].annotations,17,[]
+root[].documents[].passages[].annotations[],17,
+root[].documents[].passages[].bioctype,11,BioCPassage
+root[].documents[].passages[].infons,17,"{'article-id_doi': '10.1016/j.xpro.2024.103060', 'article-id_pii': 'S2666-1667(24)00225-9', 'article-id_pmc': 'PMC110786"
+root[].documents[].passages[].infons.alt-title,1,Flow Cytometric Analysis of Immune Cells in Non-Lymphoid Tissues
+root[].documents[].passages[].infons.article-id_doi,17,10.1016/j.xpro.2024.103060
+root[].documents[].passages[].infons.article-id_manuscript,6,NIHMS425713
+root[].documents[].passages[].infons.article-id_pii,6,S2666-1667(24)00225-9
+root[].documents[].passages[].infons.article-id_pmc,17,PMC11078693
+root[].documents[].passages[].infons.article-id_pmid,14,38700979
+root[].documents[].passages[].infons.article-id_publisher-id,11,103060
+root[].documents[].passages[].infons.elocation-id,8,103060
+root[].documents[].passages[].infons.fpage,9,14
+root[].documents[].passages[].infons.issue,11,2
+root[].documents[].passages[].infons.journal-title,1,Proteome Science
+root[].documents[].passages[].infons.kwd,14,Cell Biology Cell culture High-Throughput Screening Immunology Microbiology Antibody
+root[].documents[].passages[].infons.license,17,This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+root[].documents[].passages[].infons.lpage,9,14
+root[].documents[].passages[].infons.name_0,17,surname:Osei-Amponsa;given-names:Vasty
+root[].documents[].passages[].infons.name_1,17,surname:Magidson;given-names:Valentin
+root[].documents[].passages[].infons.name_10,1,surname:Monserrat;given-names:Jorge
+root[].documents[].passages[].infons.name_11,1,surname:Pfeifer;given-names:Verena
+root[].documents[].passages[].infons.name_12,1,surname:Pichler;given-names:Josefa
+root[].documents[].passages[].infons.name_13,1,surname:Prietl;given-names:Barbara
+root[].documents[].passages[].infons.name_14,1,surname:Sourij;given-names:Harald
+root[].documents[].passages[].infons.name_15,1,surname:Uras;given-names:Chiara R.M.
+root[].documents[].passages[].infons.name_16,1,surname:Vlah;given-names:Sara
+root[].documents[].passages[].infons.name_17,1,surname:Fenoglio;given-names:Daniela
+root[].documents[].passages[].infons.name_2,14,surname:Walters;given-names:Kylie J.
+root[].documents[].passages[].infons.name_3,11,surname:Duenas;given-names:Melanie
+root[].documents[].passages[].infons.name_4,9,surname:Fernandez;given-names:Marco
+root[].documents[].passages[].infons.name_5,8,surname:Gatti;given-names:Arianna
+root[].documents[].passages[].infons.name_6,6,surname:Giron;given-names:Sergio Haro
+root[].documents[].passages[].infons.name_7,4,surname:Rio;given-names:Irene Martinez
+root[].documents[].passages[].infons.name_8,3,surname:Massanella;given-names:Marta
+root[].documents[].passages[].infons.name_9,1,surname:Jiménez;given-names:Diego J.
+root[].documents[].passages[].infons.notes,1,All relevant data are within the paper and its Supporting Information files.
+root[].documents[].passages[].infons.section_type,17,TITLE
+root[].documents[].passages[].infons.title,9,Subject areas
+root[].documents[].passages[].infons.type,17,front
+root[].documents[].passages[].infons.volume,17,5
+root[].documents[].passages[].infons.year,17,2024
+root[].documents[].passages[].offset,17,0
+root[].documents[].passages[].relations,17,[]
+root[].documents[].passages[].relations[],17,
+root[].documents[].passages[].sentences,17,[]
+root[].documents[].passages[].sentences[],17,
+root[].documents[].passages[].text,17,Protocol for cytoskeleton staining of the semi-adherent multiple myeloma cell line RPMI 8226 by immunofluorescence
+root[].documents[].relations,17,[]
+root[].documents[].relations[],17,
+root[].infons,17,{}
+root[].key,17,pmc.key
+root[].source,17,PMC
+root[].version,11,1.0

@@ -1,0 +1,1155 @@
+[
+  {
+    "source": "PMC",
+    "date": "20210113",
+    "key": "pmc.key",
+    "infons": {},
+    "documents": [
+      {
+        "id": "3674824",
+        "infons": {
+          "license": "author_manuscript"
+        },
+        "passages": [
+          {
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1007/978-1-61779-201-4_10",
+              "article-id_manuscript": "NIHMS468092",
+              "article-id_pmc": "3674824",
+              "article-id_pmid": "21822872",
+              "fpage": "137",
+              "kwd": "feeder-free stemPro matrigel single-cell passaging accutase cryopreservation adapting to feeder-free culture",
+              "license": "\n          This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.\n        ",
+              "lpage": "146",
+              "name_0": "surname:Stover;given-names:Alexander E.",
+              "name_1": "surname:Schwartz;given-names:Philip H.",
+              "section_type": "TITLE",
+              "type": "front",
+              "volume": "767",
+              "year": "2013"
+            },
+            "text": "Adaptation of Human Pluripotent Stem Cells to Feeder-Free Conditions in Chemically Defined Medium with Enzymatic Single-Cell Passaging",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 135,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "This protocol describes the culture of human pluripotent stem cells (PSCs) under feeder-free conditions in a commercially available, chemically defined, growth medium, using Matrigel as a substrate and the enzyme solution Accutase for single-cell passaging. This system is strikingly different from traditional PSC culture, where the cells are co-cultured with feeder cells and in medium containing serum replacement. PSCs cultured in this new system have a different morphology than those cultured on feeder cells but retain their characteristic pluripotency. This feeder-free PSC culture system is conceptually similar to feeder-free systems that use mouse embryonic fibroblast (MEF)-conditioned medium (MEF-CM) and Matrigel substratum. Instead of MEF-CM, a very complex and undefined medium, this new system uses StemPro SFM, a chemically defined medium that permits enzymatic passaging with Accutase to disaggregate the colonies into single cells. Accutase passaging has been used in conjunction with Stempro in our hands for 20+ passages without detectable karyotypic abnormalities. We will also review techniques for adapting cultures previously grown on MEFs, routine passaging of the cells, and cryopreservation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 1356,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "1. Introduction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 1372,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Feeder cells support the growth of pluripotent stem cells (PSCs) in culture by contributing an as yet undefined and complex mixture of extracellular matrix components and growth factors. Feeder cells used for the co-culture of PSCs are usually fibroblasts and are usually mitotically inactivated so that they remain viable but cannot replicate and overgrow the PSC culture. Mouse embryonic fibroblasts (MEFs) are the most commonly used feeder-cell type and have reliably served as feeder cells for co-culture with mouse embryonic stem cells and human embryonic stem cells. The search for methods to develop nonxenogenic culture systems has led to the use of human-derived feeder cells, extracellular matrix components, and growth factors. The development of fully defined, nonxenogenic, culture systems is an important milestone for the PSC field and will greatly improve the usefulness of PSCs in basic science programs and, over the longer term, in human therapeutic applications. The use of defined culture systems will eliminate much of the inherent variability in culture media whose components are sourced from animals and are likely to improve our ability to pre-dictably and reliably direct differentiation. One such defined medium is StemPro SFM, sold by Invitrogen. Its exact formulation is proprietary, but it is based on a system known to contain IGF1, heregulin1, and activin A, which act through different tyrosine kinase pathways to maintain pluripotency. Like traditional PSC media and other defined media, it also contains FGF2 (bFGF).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2925,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Simultaneously, a need has arisen for efficient expansion of PSCs using single-cell passaging. The traditional mechanical passaging used to separate clumps of PSCs from feeder layers is laborious and slow, and does not easily result in the large number of cells that would be desired for extensive experiments or ondemand clinical use. Not only is mechanical passaging a highly qualitative process as the cells cannot be counted when they are in clump form, dissociating the clumps into single cells under traditional culture conditions results in extensive cell death. Enzymatic passaging methods employing 0.05% trypsin, TrypLE Express, and nonenzymatic cell dissociation buffer have been used by some laboratories, but their use has not been for single-cell dissociation and has been frequently shown to generate populations of PSCs with abnormal karyotypes. A recent report has shown that Accutase can be used to passage human embryonic stem cells in very small clumps and, therefore, we have begun using Accutase to support single-cell passaging of PSCs. When used in conjunction with defined media, single-cell passaging forms the basis of a modernized PSC culture system.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4104,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "2. Materials",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4117,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "2.1. Reagents and Supplies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4144,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Matrigel, reduced growth factor (BD Biosciences, #354231).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4203,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dulbecco\u2019s phosphate buffered saline without Mg2 and Ca2 (DPBS).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4270,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "StemPro SFM kit (includes 50\u00d7 supplement, DMEM-F12 with GlutaMax, and 25% BSA Solution) (Invitrogen, #A1000701).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4384,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "2-Mercaptoethanol (2-ME, Invitrogen, #21985-023).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4434,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Accutase (Millipore, #SCR005). Store in frozen at \u221220\u00b0C in 10 mL aliquots. Once thawed at 4\u00b0C, use within 7 days. Take care when thawing, as the enzyme can separate and settle at the bottom of the bottle or tube; mix the freshly thawed Accutase thoroughly prior to aliquotting or adding to cells (see Note 1).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4748,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Human bFGF/FGF2 (such as Stemgent, #03-0002). Dilute in DPBS, 1% BSA to a concentration of 20 \u03bcg/mL, or 1,000\u00d7, and freeze in small aliquots at \u221220\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4904,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Hybri-Max dimethyl sulfoxide (DMSO, Sigma-Aldrich, #D2650).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4964,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "6-Well vacuum gas plasma-treated tissue culture dishes (such as BD Falcon, #353046).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5049,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Nylon membrane syringe filter (Pall Life Sciences, #PN 4433).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5111,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Mr. Frosty Nunc #5100-0001.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5139,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "2.2. Media",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5150,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "StemPro basal medium: Add 25% BSA solution to DMEM/ F12/GlutaMax to make a final BSA concentration of 1.8%. Add 2-ME to a final concentration of 55 \u03bcM. Sterile filter, and store at 4\u00b0C. Discard unused medium after 2 weeks.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5375,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "StemPro complete medium: Add 50\u00d7 cytokine supplement to StemPro basal medium to a final concentration of 1\u00d7 (e.g., 1 mL of supplement to 49 mL of basal medium), followed by bFGF to a final concentration of 20 ng/mL. This complete medium is only stable for 24 h, so it is recommended to pre-pare small volumes and use it immediately.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5710,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "StemPro cryopreservation medium: Combine equal volumes of fresh complete StemPro medium, and 1-day-old \u201cconditioned\u201d medium from the cells themselves. Add DMSO to a concentration of 10%, and sterile filter with a syringe filter approved for use with DMSO (e.g., nylon membrane). Keep cold and use immediately.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6024,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "3. Methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6035,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.1. Preparing Matrigel",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6059,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Thaw a 10 mL bottle of Matrigel at 4\u00b0C overnight. Do not place it in a water bath or attempt to thaw it rapidly (see Note 2).140 A.E. Stover and P.H. Schwartz",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6219,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Prepare 1.5-mL screw-top tubes for receiving 200 \u03bcL aliquots of Matrigel. Have the caps loose and easily opened.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6333,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Chill several 2 mL serological pipets in a \u221220\u00b0C freezer for a few minutes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6412,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove the Matrigel bottle from 4\u00b0C, and quickly spray the entire bottle with 70% alcohol. The rubber stopper caps that BD uses for its bottles are easily contaminated, so make sure the bottle is fully bathed in 70% alcohol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6638,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Using a chilled 2 mL serological pipette, distribute 0.2 mL (200 \u03bcL) of Matrigel in each screw cap tube. Change pipettes if the Matrigel starts to gel inside the pipette. Matrigel gels at 15\u00b0C, so this process must be done quickly. If necessary, take a break, and rechill the pipettes and the stock Matrigel bottle. A repeater pipette may also be used for fast and efficient aliquotting.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7028,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Store the aliquots of Matrigel at \u221220\u00b0C. 200 \u03bcL, when diluted 1:30 into 6 mL of cold medium, is sufficient for one 6-well dish. Different-sized aliquots can be made according to each user\u2019s individual needs.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7242,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.2. Plating Matrigel",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7264,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Take a 200 \u03bcL aliquot of stock concentration Matrigel (in a 1.5-mL screw-top tube), and thaw overnight at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7377,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In the morning, add 6 mL of ice-cold DMEM to a 15-mL conical tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7444,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove the Matrigel from the 4\u00b0C fridge, and immediately mix the 200 \u03bcL of Matrigel with the 6 mL of DMEM. If not done immediately after removal from fridge, the Matrigel will polymerize too quickly, and a glob of Matrigel will form, which will be useless for coating plates. An extremely effective way to quickly and safely do this is to take 1 mL of the icecold DMEM, and use a 2-mL pipet to rinse all the Matrigel out of the tube. In addition, if the Matrigel prematurely solidifies in solution, the tube may be stored at 4\u00b0C until the pellet is no longer visible (i.e., it depolymerizes), and then used for coating.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8067,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Immediately coat your plate with the 6 mL of working concen-tration Matrigel that you have just created. If not done imme-diately, the Matrigel will coat the inside of the conical tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8253,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the Matrigel-coated plate at 37\u00b0C for at least 30 min to an hour. Longer incubations increase cell attachment. An overnight incubation is preferred for hard-to-stick cell types.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8438,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Aspirate excess Matrigel before adding cells. There is no need to rinse the plate. 141",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8525,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Adaptation of Human Pluripotent Stem Cells to Feeder-Free Conditions\u2026",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8597,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This protocol describes a 1:30 Matrigel dilution. Less concentrated solutions can also be used, but the optimal concentration depends on the cell type. ",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8750,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.3. Transitioning PSCs from Co-culture with Feeder Cells to StemPro/Matrigel Culture",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8836,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1. Start feeding a feeder-cell-grown culture with a mixture of 50% StemPro complete medium/50% standard growth medium daily, 2\u20133 days prior to the day when the culture would normally be passaged.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9034,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "24 h Prior to passaging, feed the PSC culture with 100% StemPro complete medium.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9115,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "On the day of passaging, exchange the medium with fresh StemPro complete medium and mechanically passage colonies onto a fresh Matrigel plate. Simply pipette the lifted colonies onto the receiving Matrigel-coated plate (see Note 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9348,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Feed the cultures daily with StemPro complete medium until the colonies have grown so that an average colony on the plate completely fills a 10\u00d7 objective view. Some moderate differentiation may appear during this adaptation phase. Remove differentiated cells and colonies mechanically (see Chapter 8).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9652,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "When the colonies are large enough to be passaged, proceed with Accutase passaging.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9736,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "It is recommended that cultures be adapted to feeder-free conditions with defined medium before routinely subculturing by single-cell passaging. Although a sudden, complete transition is certainly possible (we have done it several times in our laboratories), some cell lines do not tolerate it well, so it is not recommended. A more gradual shift minimizes the shock to the cells and provides the best possible chance of a smooth transition with little cell death or differentiation. ",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10221,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.4. Single-Cell Passaging of PSCs with Accutase",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10270,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Aspirate the medium from the culture.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10308,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Rinse well using 1 mL of DPBS/well and aspirate.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10357,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 1\u20132 mL of 37\u00b0C Accutase (fresh from the water bath or incubator) to each well. Only very dense cultures should require 2 mL (see Note 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10502,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Immediately take the culture dish to a phase-contrast microscope, and observe the culture carefully. Watch for signs that that the individual cells are starting to loosen from the dish. This is characterized by both an increase in phase brightness and a more rounded appearance. At the periphery of colonies, where you can commonly see cells that have membrane stretched across the culture dish, you will see this membrane detach and the cells visibly loosen from the Matrigel-coated dish. After 1\u20132 min, the vast majority of the cells should appear very phase bright and rounded. There is no need to wait until the cells float into suspension, nor to tap or shake the culture dish to induce this effect.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11209,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Return the cells to the tissue culture hood. Using a 5-mL serological pipet, add 5 mL of DPBS for each milliliter of Accutase 142 A.E. Stover and P.H. Schwartz to dilute the enzyme, and then forcefully pipet up and down to dislodge the cells from the well surface. Be careful do not splatter/splash any of the resulting cell suspension (the wells will be quite full). If passaging multiple wells, add the DPBS to each well before dislodging the cells from the individual wells. This helps guard against Accutase overexposure. In our experience, diluting 1 mL of Accutase with 5 mL of DPBS is more than sufficient to prevent Accutase overexposure.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11856,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the Accutase/PBS cell suspension to an appropriately sized conical tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11938,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Rinse the well with an additional 5 mL of DPBS to remove remaining cells, especially around the edges of the well.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12053,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin the cells at 100 \u00d7 g for 5 min at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12111,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Aspirate the supernatant, and resuspend the cells in 2 mL of StemPro complete medium.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12197,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Count the cells using a hemacytometer, and determine the number of receiving wells or plates required. Cells should be plated at 5 \u00d7 104\u22121 \u00d7 105 cells/cm2 (see Notes 5 and 6).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12377,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.5. Cryopreservation of Accutase-Passaged Cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12426,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Save spent culture medium (conditioned medium, CM) by removing it with a serological pipette and placing it into a sterile conical tube for later use in the procedure.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12594,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Rinse the cells with DPBS, and lift with Accutase as described above in Subheading 3.4.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12682,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "While the cells are in the centrifuge, prepare the freezing medium containing 45% conditioned medium, 45% fresh StemPro complete medium, and 10% DMSO. Chill at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12848,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Aspirate the supernatant from the pelleted cells, and resuspend the cell pellet in 1 mL of freezing medium for each well lifted (~3 \u00d7 106 cells/mL).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12998,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dispense 1 mL of the cell suspension to a cryopreservation vial (1 vial for each well of 6-well plate).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13102,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the vials in isopropanol-jacketed freezing containers (Mr. Frosty) and place at \u221280\u00b0C overnight.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13208,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The next day, transfer the vials to long-term storage at cryogenic temperatures below \u2212130\u00b0C.143",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13308,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "With traditional PSC cryopreservation, initial viability following a thaw tends to be very low and it may take up to 2 weeks for even a single colony to appear on the plate. When freezing PSCs as a dense single-cell suspension using StemPro and conditioned medium (see below), thawing viability is greatly improved, although there is still some noticeable cell death. We have found that the use of the apoptosis-blocking Y27632 ROCK inhibitor is not necessary for successful cryopreservation using the method described below (see Note 7). ",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13848,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.6. Thawing Cells in StemPro Complete Medium",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13894,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove a vial from the liquid nitrogen.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13934,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Rapidly thaw in a 37\u00b0C water bath. Gently swirl the vial in the water, being careful not to submerge the cap or get the water near the cap threads. Thawing should take about 60 s. Any unnecessary time the cells spend in DMSO-containing medium at room temperature will result in increased cell death.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14235,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spray the vial with 70% alcohol, wipe with a tissue, and allow to air dry briefly in the tissue culture hood.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14345,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the contents of the tube to a 15-mL conical tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14404,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Slowly and drop wise, add 10 mL of fresh StemPro complete medium to the cells while swirling the tube to promote even mixing. Do not add the medium along the side of the tube \u2013 this will result in a medium gradient forming. Instead, have the drops of media fall directly vertical into the tube. Gently triturate once or twice before capping the tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14757,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge the cells at 150 \u00d7 g for 5 min at room temperature, and aspirate the supernatant.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14851,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pellet in 2 mL of fresh StemPro complete medium and seed onto one well of a Matrigel-coated plate.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14964,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Feed and observe daily.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14988,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Begin passaging with Accutase when the cells reach confluence (see Notes 8 and 9).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15071,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title"
+            },
+            "text": "4. Notes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15080,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": " Accutase: The exact formulation of Accutase is proprietary, but it is known to contain proteases and collagenases of non-mammalian and nonbacterial origin. It was originally devel-oped by Innovative Cell Technologies of San Diego, CA and is distributed by several vendors, including Thermo Fisher-Hyclone, Sigma, and Millipore. We have found no functional differences between the different brands of Accutase.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15491,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Matrigel: Matrigel is an undefined mixture of extracellular matrix proteins isolated from the Engelbreth-Holm-Swarm (EHS) mouse sarcoma cell line. It is a solid when stored at \u221220\u00b0C and a liquid when thawed and stored at 4\u00b0C, but at 15\u00b0C it turns to a colloid that is difficult to manipulate. For this reason, when diluting, pipetting, and coating plates with Matrigel, it must be worked with very quickly and it must be kept cold.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15928,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Do not worry about any MEFs that are carried over during the initial transition \u2013 they will die off and disappear. Use a higher passaging ratio than you would normally use (i.e., if you normally passage cells 1 well to 6 wells, passage to only 2 or 3 wells).144 A.E. Stover and P.H. Schwartz",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16222,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Accutase passaging of PSCs on Matrigel: Although Accutase is relatively gentle to cells compared to harsher enzymes such as trypsin, it reacts with cells extremely quickly, and exposure to the enzyme must be kept to a minimum. When performed properly, lifting cells with Accutase can take as little as 1 min (this can vary with culture density). Second, although the manufacturers of Accutase claim that the enzyme(s) self-digest and do not require inactivation, we have found that Accutase still needs to be either diluted or completely removed after it has served its purpose. In other words, although Accutase passaging is easy, it must be done carefully and quickly.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16893,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Temperature is another variable that affects Accutase per-formance. Some laboratories use room-temperature (25\u00b0C) Accutase to passage their cells. This has the overall effect of slowing down the reaction, meaning digestion can take up to 10 min. In addition, the cells will tend to come up in clusters rather than as single cells, perhaps due to incomplete digestion of the attachment proteins.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17289,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "A further consideration is the appearance of the cells once they have been passaged with Accutase. The cultures may appear differentiated to researchers used to standard culture morphologies \u2013 they typically have large amounts of membranous material surrounding them, and the individual cells will appear abnormally large and phase dark. However, close observation of the cells should show that the cells are still grouping together, and rarely appear alone even when recently seeded as single cells. They will attain a high nucleus-to-cytoplasm ratio as they expand, and the nuclei should have prominent nucleoli. Several days after passaging (if not the next day), it should be obvious at low magnification that the cells are organized as colonies, and not as single cells (see Fig. 1). We typically passage cells when they first form a monolayer that covers the entire surface area of the well/ dish, or slightly beforehand.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18219,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Seeding density: The cells migrate to form colonies and, if the seeding density is low, they will have difficulty doing this. Under-seeded plates can eventually recover, but will experience more differentiation and apoptosis than normal. Over-seeded plates, on the other hand, will simply need to be passaged sooner.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18536,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Cell concentration: In our experience, one confluent well generates 3\u20136 million cells, so it is possible to perform routine 1:6 splits every 5\u20137 days. This should help predict how many Matrigel plates should be prepared in advance of passaging. In addition, it should help predict the rate of expansion, thus helping preparations for experiments involving large numbers of cells. For example, one plate initially containing 3 \u00d7 106 cells, passaged weekly, will generate 3.9 \u00d7 109 cells in 1 month (1,296 plates)!",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 19055,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Cryopreservation: This frozen cell concentration is much greater than the concentration typically used with other cell types (about 1 \u00d7 106 cells). However, the high number of cells is necessary for PSC survival; these cells appear to depend on being able to group together shortly after being seeded, otherwise they differentiate or die. Also, it is not unusual to experience some cell death after any thaw. Increasing the frozen cell concentration tends to ensure a more successful thaw.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 19546,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "A note on aneuploidies: Although we have successfully grown cells in StemPro with accutase passaging for 20+ passages without seeing genetic abnormalities, we have observed some higher passages picking up common PSC trisomies, such as 12 and 17. It needs to be noted, however, that all culture systems (including traditional mechanical passaging) have had reported (either in the literature or in anecdote) incidents of aneuploidies, and some of this may be related to individual laboratories\u2019 handling of their cells. For example, Accutase overexposure and underfeeding may contribute to stress on the cultures, and, over time, select for a subpopulation of cells with both an abnormal karyotype and a proliferative advantage. The exact mechanisms are not yet fully understood. Therefore, it is extremely important to regularly karyotype PSCs grown in any culture system, and to keep reserves of earlier passages banked.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 20470,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "You can easily seed Accutase-passaged cells onto a MEF layer in traditional PSC medium and obtain \u201cnormal\u201d-looking colonies once again. They take on a \u201cnormal\u201d appearance less than 24 h after seeding. Since the seeding densities prescribed in this chapter are for Matrigel-coated plates, we recommend reducing the density to take into account the surface area occupied by feeders. Otherwise, the culture will be very crowded soon after seeding.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 20923,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "References",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 20934,
+            "infons": {
+              "fpage": "7634",
+              "lpage": "8",
+              "name_0": "surname:Martin;given-names:GR",
+              "pub-id_pmid": "6950406",
+              "section_type": "REF",
+              "source": "Proc Natl Acad Sci",
+              "type": "ref",
+              "volume": "78",
+              "year": "1981"
+            },
+            "text": "Isolation of a pluripotent cell line from early mouse embryos cultured in medium conditioned by tera tocarcinoma stem cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 21058,
+            "infons": {
+              "fpage": "154",
+              "lpage": "6",
+              "name_0": "surname:Evans;given-names:MJ",
+              "name_1": "surname:Kaufman;given-names:MH",
+              "pub-id_pmid": "7242681",
+              "section_type": "REF",
+              "source": "Nature",
+              "type": "ref",
+              "volume": "292",
+              "year": "1981"
+            },
+            "text": "Establishment in culture of pluripotential cells from mouse embryos",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 21126,
+            "infons": {
+              "fpage": "1145",
+              "lpage": "7",
+              "name_0": "surname:Thomson;given-names:JA",
+              "name_1": "surname:Itskovitz-Eldor;given-names:J",
+              "name_2": "surname:Shapiro;given-names:SS",
+              "name_3": "surname:Waknitz;given-names:MA",
+              "name_4": "surname:Swiergiel;given-names:JJ",
+              "name_5": "surname:Marshall;given-names:VS",
+              "name_6": "surname:Jones;given-names:JM",
+              "pub-id_pmid": "9804556",
+              "section_type": "REF",
+              "source": "Science",
+              "type": "ref",
+              "volume": "282",
+              "year": "1998"
+            },
+            "text": "Embryonic stem cell lines derived from human blastocysts",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 21183,
+            "infons": {
+              "fpage": "4111",
+              "lpage": "119",
+              "name_0": "surname:Wang;given-names:L",
+              "name_1": "surname:Schultz;given-names:TC",
+              "name_10": "surname:Brimble;given-names:SN",
+              "name_11": "surname:McLean;given-names:A",
+              "name_12": "surname:Galeano;given-names:MJ",
+              "name_13": "surname:Uhl;given-names:EW",
+              "name_14": "surname:D\u2019Amour;given-names:KA",
+              "name_15": "surname:Chesnut;given-names:JD",
+              "name_16": "surname:Rao;given-names:MS",
+              "name_17": "surname:Blau;given-names:A",
+              "name_18": "surname:Robins;given-names:AJ",
+              "name_2": "surname:Sherrer;given-names:ES",
+              "name_3": "surname:Dauphin;given-names:DS",
+              "name_4": "surname:Shin;given-names:S",
+              "name_5": "surname:Nelson;given-names:AM",
+              "name_6": "surname:Ware;given-names:CB",
+              "name_7": "surname:Zhan;given-names:M",
+              "name_8": "surname:Song;given-names:CZ",
+              "name_9": "surname:Chen;given-names:X",
+              "pub-id_pmid": "17761519",
+              "section_type": "REF",
+              "source": "Blood",
+              "type": "ref",
+              "volume": "110",
+              "year": "2007"
+            },
+            "text": "Self-renewal of human embryonic stem cells requires insulin-like growth factor-1 receptor and ERBB2 receptor signaling",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 21302,
+            "infons": {
+              "fpage": "19",
+              "lpage": "20",
+              "name_0": "surname:Mitalipova;given-names:MM",
+              "name_1": "surname:Rao;given-names:RR",
+              "name_2": "surname:Hoyer;given-names:D",
+              "name_3": "surname:Jones;given-names:K",
+              "name_4": "surname:Johnson;given-names:J",
+              "name_5": "surname:Dalton;given-names:S",
+              "name_6": "surname:Meisner;given-names:L",
+              "name_7": "surname:Stice;given-names:SL",
+              "section_type": "REF",
+              "source": "Nature Biotechnology",
+              "type": "ref",
+              "volume": "23",
+              "year": "2005"
+            },
+            "text": "Preserving the genetic integrity of human embryonic stem cell lines",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 21370,
+            "infons": {
+              "fpage": "818",
+              "lpage": "27",
+              "name_0": "surname:Bajpai;given-names:R",
+              "name_1": "surname:Lesperance;given-names:J",
+              "name_2": "surname:Kim;given-names:M",
+              "name_3": "surname:Terskikh;given-names:AV",
+              "pub-id_pmid": "18157870",
+              "section_type": "REF",
+              "source": "Mol Reprod Dev",
+              "type": "ref",
+              "volume": "75",
+              "year": "2008"
+            },
+            "text": "Efficient propagation of single cells Accutase-dissociated human embryonic stem cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 21456,
+            "infons": {
+              "file": "nihms-468092-f0001.jpg",
+              "id": "F1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Growth progression and morphology of hESCs when plated as single cells. (a) Despite being seeded as single cells, Accutase-passaged cells will quickly migrate to form small colonies with lots of obvious membranous material (shown with a 10\u00d7 objective at day 1 after eeding). (b) After 2 days, the colonies have gradually grown larger and begun to fuse. (c) After 4\u20135 days, the small colonies have expanded so that the entire area of the cell culture well is essentially one large, monolayer colony. This is when the cells should be passaged to avoid cell death from underfeeding the dense culture. (d) At 40\u00d7 magnification, dense Stempro cells appear very similar to traditional feeder-grown colonies. Note: The presence of small numbers of floating cells is normal. Larger numbers indicate an underfed culture.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

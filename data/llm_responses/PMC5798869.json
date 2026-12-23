@@ -1,0 +1,299 @@
+[
+  {
+    "ingredient_name": "BSK-II medium",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "One liter BSK-II medium containing 6% normal rabbit serum (complete BSK-II medium)."
+  },
+  {
+    "ingredient_name": "normal rabbit serum",
+    "category": "Biological samples",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "6%",
+    "unit": "%",
+    "evidence_text": "One liter BSK-II medium containing 6% normal rabbit serum (complete BSK-II medium)."
+  },
+  {
+    "ingredient_name": "PBS (Phosphate-Buffered Saline)",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "PBS (Phosphate-Buffered Saline), pH 7.4, chilled at 4 °C."
+  },
+  {
+    "ingredient_name": "BugBuster Reagent",
+    "category": "Reagents",
+    "supplier": "Novagen",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "BugBuster Reagent (Novagen, Billerica, MA), supplied at a 10× concentration. Dilute to 1× concentration in PBS, and store at room temperature."
+  },
+  {
+    "ingredient_name": "Lysonase Bioprocessing Reagent",
+    "category": "Reagents",
+    "supplier": "Novagen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Lysonase Bioprocessing Reagent (Novagen), purchased as a ready-to-use solution, contains a combination of rLysozyme Solution and Benzonase Nuclease."
+  },
+  {
+    "ingredient_name": "rLysozyme Solution",
+    "category": "Enzymes",
+    "supplier": "Novagen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Lysonase Bioprocessing Reagent (Novagen), purchased as a ready-to-use solution, contains a combination of rLysozyme Solution and Benzonase Nuclease."
+  },
+  {
+    "ingredient_name": "Benzonase Nuclease",
+    "category": "Enzymes",
+    "supplier": "Novagen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Lysonase Bioprocessing Reagent (Novagen), purchased as a ready-to-use solution, contains a combination of rLysozyme Solution and Benzonase Nuclease."
+  },
+  {
+    "ingredient_name": "Protease Inhibitor Cocktail",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Protease Inhibitor Cocktail prepared according to the manufacturer's instructions."
+  },
+  {
+    "ingredient_name": "Protein A/G Plus Agarose Resin",
+    "category": "Resins",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Protein A/G Plus Agarose Resin, designed by covalent immobilization of a purified recombinant A/G fusion protein onto crosslinked agarose bead resin."
+  },
+  {
+    "ingredient_name": "Control Agarose Resin",
+    "category": "Resins",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Control Agarose Resin (unconjugated agarose resin)."
+  },
+  {
+    "ingredient_name": "20× Coupling Buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "20× Coupling Buffer (pH 7.2), comprised of 10 mM sodium phosphate and 150 mM sodium chloride. Diluted with ultrapure water to 1× strength."
+  },
+  {
+    "ingredient_name": "sodium phosphate",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10 mM",
+    "unit": "mM",
+    "evidence_text": "20× Coupling Buffer (pH 7.2), comprised of 10 mM sodium phosphate and 150 mM sodium chloride."
+  },
+  {
+    "ingredient_name": "sodium chloride",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "150 mM",
+    "unit": "mM",
+    "evidence_text": "20× Coupling Buffer (pH 7.2), comprised of 10 mM sodium phosphate and 150 mM sodium chloride."
+  },
+  {
+    "ingredient_name": "DSS (disuccinimidyl suberate)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2.5 mM",
+    "unit": "mM",
+    "evidence_text": "DSS (disuccinimidyl suberate) crosslinker compound supplied as aliquots of solid powder. DSS and subsequently dissolved in DMSO (dimethyl sulfoxide) immediately before use."
+  },
+  {
+    "ingredient_name": "DMSO (dimethyl sulfoxide)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "DSS and subsequently dissolved in DMSO (dimethyl sulfoxide) immediately before use."
+  },
+  {
+    "ingredient_name": "IP Lysis/Wash Buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol."
+  },
+  {
+    "ingredient_name": "Tris",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "25 mM",
+    "unit": "mM",
+    "evidence_text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol."
+  },
+  {
+    "ingredient_name": "NaCl",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "150 mM",
+    "unit": "mM",
+    "evidence_text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol."
+  },
+  {
+    "ingredient_name": "EDTA",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1 mM",
+    "unit": "mM",
+    "evidence_text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol."
+  },
+  {
+    "ingredient_name": "NP-40",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "15",
+    "unit": "",
+    "evidence_text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol."
+  },
+  {
+    "ingredient_name": "glycerol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5%",
+    "unit": "%",
+    "evidence_text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol."
+  },
+  {
+    "ingredient_name": "100× conditioning buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "100× conditioning buffer (pH 7.4), diluted to 1× concentration before use."
+  },
+  {
+    "ingredient_name": "Elution buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Elution buffer comprised of primary amines in a low pH solution."
+  },
+  {
+    "ingredient_name": "Pierce crosslink immunoprecipitation (IP) kit",
+    "category": "Laboratory kits",
+    "supplier": "Thermo Scientific",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Pierce crosslink immunoprecipitation (IP) kit (Thermo Scientific, Waltham, MA). The kit is stored at 4 °C at all times."
+  },
+  {
+    "ingredient_name": "ultrapure water",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Use ultrapure water to dilute the buffers from the kit."
+  },
+  {
+    "ingredient_name": "Laemmli buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 50 μl of Laemmli buffer and loosen the screw cap prior to incubation in a dry bath at 99 °C for 7 min."
+  },
+  {
+    "ingredient_name": "5× nonreducing sample buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "Add 5× nonreducing sample buffer and 1 M DTT to elution#1 to make a final concentration of 1× sample buffer with 100 mM DTT."
+  },
+  {
+    "ingredient_name": "DTT",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1 M",
+    "unit": "M",
+    "evidence_text": "Add 5× nonreducing sample buffer and 1 M DTT to elution#1 to make a final concentration of 1× sample buffer with 100 mM DTT."
+  },
+  {
+    "ingredient_name": "SDS-PAGE gel",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Load between 8–10 μl of elution #1 and elution #2 on 10% or 12% SDS-PAGE gels to separate the eluted fraction for membrane transfer and subsequent immunoblot analysis."
+  },
+  {
+    "ingredient_name": "spin columns",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Spin columns."
+  },
+  {
+    "ingredient_name": "Screw caps for spin columns",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Screw caps for spin columns."
+  },
+  {
+    "ingredient_name": "Bottom plugs for spin columns",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Bottom plugs for spin columns."
+  },
+  {
+    "ingredient_name": "Two milliliter volume microcentrifuge collection tubes",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Two milliliter volume microcentrifuge collection tubes."
+  }
+]

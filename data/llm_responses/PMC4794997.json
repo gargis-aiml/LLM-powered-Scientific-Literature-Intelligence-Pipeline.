@@ -1,0 +1,164 @@
+[
+  {
+    "ingredient_name": "IHC horizontal staining tray",
+    "category": "Consumables",
+    "supplier": "Thermo Scientific",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "IHC horizontal staining tray (Thermo Scientific, Waltham, MA)."
+  },
+  {
+    "ingredient_name": "Vertical staining tubs and racks",
+    "category": "Consumables",
+    "supplier": "Simport",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Vertical staining tubs and racks (Simport)."
+  },
+  {
+    "ingredient_name": "Citrate buffer, pH 6.0",
+    "category": "Buffers",
+    "supplier": "DAKO",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Citrate buffer, pH 6.0 (DAKO Carpinteria, CA) for antigen retrieval, stored at 4°C."
+  },
+  {
+    "ingredient_name": "Phosphate-buffered saline (PBS)",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "150 mM NaCl, 25 mM NaPO4",
+    "unit": "mM",
+    "evidence_text": "Phosphate-buffered saline (PBS): 150 mM NaCl, 25 mM NaPO4, pH 7.4. Stored at room temperature."
+  },
+  {
+    "ingredient_name": "DAKO Envision+ IHC Kit",
+    "category": "Laboratory kits",
+    "supplier": "DAKO",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "DAKO Envision+ IHC Kit (DAKO) provides the peroxidase blocking solution (0.03% H2O2), the secondary antibody polymer (either mouse or rabbit or dual), and the 3,3′-diaminobenzidine (DAB) substrate solution."
+  },
+  {
+    "ingredient_name": "peroxidase blocking solution",
+    "category": "Reagents",
+    "supplier": "DAKO",
+    "catalog_number": "",
+    "concentration": "0.03%",
+    "unit": "%",
+    "evidence_text": "DAKO Envision+ IHC Kit (DAKO) provides the peroxidase blocking solution (0.03% H2O2)"
+  },
+  {
+    "ingredient_name": "3,3′-diaminobenzidine (DAB) substrate solution",
+    "category": "Reagents",
+    "supplier": "DAKO",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "DAKO Envision+ IHC Kit (DAKO) provides the peroxidase blocking solution (0.03% H2O2), the secondary antibody polymer (either mouse or rabbit or dual), and the 3,3′-diaminobenzidine (DAB) substrate solution"
+  },
+  {
+    "ingredient_name": "Mouse Anti-Cytokeratin AE1/AE3",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1:50",
+    "unit": "dilution",
+    "evidence_text": "Mouse Anti-Cytokeratin AE1/AE3 diluted 1:50 in Zymed Antibody Diluent (Invitrogen, Carlsbad, CA)."
+  },
+  {
+    "ingredient_name": "Zymed Antibody Diluent",
+    "category": "Reagents",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Mouse Anti-Cytokeratin AE1/AE3 diluted 1:50 in Zymed Antibody Diluent (Invitrogen, Carlsbad, CA)."
+  },
+  {
+    "ingredient_name": "DAB Enhancer",
+    "category": "Reagents",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "DAB Enhancer (Invitrogen) stored at room temperature."
+  },
+  {
+    "ingredient_name": "Deionized water (diH2O)",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Deionized water (diH2O). Stored at room temperature."
+  },
+  {
+    "ingredient_name": "70% ethanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "70",
+    "unit": "%",
+    "evidence_text": "Graded alcohols (70, 95, and 100% ethanol). Stored at room temperature."
+  },
+  {
+    "ingredient_name": "95% ethanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "95",
+    "unit": "%",
+    "evidence_text": "Graded alcohols (70, 95, and 100% ethanol). Stored at room temperature."
+  },
+  {
+    "ingredient_name": "100% ethanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "100",
+    "unit": "%",
+    "evidence_text": "Graded alcohols (70, 95, and 100% ethanol). Stored at room temperature."
+  },
+  {
+    "ingredient_name": "Xylenes",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Xylenes for drying and dewaxing formalin-fixed, paraffin-embedded (FFPE) tissue. Stored at room temperature."
+  },
+  {
+    "ingredient_name": "Goat Anti-Mouse antibody with Alexa Fluor® 488",
+    "category": "Antibodies",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Reagents from IHC protocol described above, plus secondary Goat Anti-Mouse antibody with Alexa Fluor® 488 (Invitrogen)."
+  },
+  {
+    "ingredient_name": "CapSur® Macro LCM caps",
+    "category": "Consumables",
+    "supplier": "Life Technologies",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CapSur® Macro LCM caps (Life Technologies, Carlsbad, CA)."
+  },
+  {
+    "ingredient_name": "positively charged glass slides",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The tissue is then placed on positively charged glass slides."
+  }
+]

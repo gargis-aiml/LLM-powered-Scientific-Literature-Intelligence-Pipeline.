@@ -1,0 +1,1404 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260204",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC7928199",
+        "infons": {
+          "license": "CC BY"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1007/s10096-021-04203-8",
+              "article-id_pmc": "PMC7928199",
+              "article-id_pmid": "33660134",
+              "article-id_publisher-id": "4203",
+              "fpage": "1309",
+              "issue": "6",
+              "kwd": "SARS-CoV-2 COVID-19 Cross-reactivity Serology Automated Western immunoblotting",
+              "license": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+              "lpage": "1317",
+              "name_0": "surname:Edouard;given-names:Sophie",
+              "name_1": "surname:Jaafar;given-names:Rita",
+              "name_2": "surname:Orain;given-names:Nicolas",
+              "name_3": "surname:Parola;given-names:Philippe",
+              "name_4": "surname:Colson;given-names:Philippe",
+              "name_5": "surname:La Scola;given-names:Bernard",
+              "name_6": "surname:Fournier;given-names:Pierre-Edouard",
+              "name_7": "surname:Raoult;given-names:Didier",
+              "name_8": "surname:Drancourt;given-names:Michel",
+              "section_type": "TITLE",
+              "title": "Keywords",
+              "type": "front",
+              "volume": "40",
+              "year": "2021"
+            },
+            "text": "Automated Western immunoblotting detection of anti-SARS-CoV-2 serum antibodies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 79,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "ELISA and chemiluminescence serological assays for COVID-19 are currently incorporating only one or two SARS-CoV-2 antigens. We developed an automated Western immunoblotting as a complementary serologic assay for COVID-19. The JessTM Simple Western system, an automated capillary-based assay, was used, incorporating an inactivated SARS-CoV-2 lineage 20a strain as the source of antigen, and total immunoglobulins (IgG, IgM, IgA) detection. In total, 602 sera were tested including 223 from RT-PCR-confirmed COVID-19 patients, 76 from patients diagnosed with seasonal HCoVs and 303 from coronavirus-negative control sera. We also compared this assay with the EUROIMMUN\u00ae SARS-CoV-2 IgG ELISA kit. Among 223 sera obtained from RT-PCR-confirmed COVID-19 patients, 180/223 (81%) exhibited reactivity against the nucleocapsid and 70/223 (31%) against the spike protein. Nucleocapsid reactivity was further detected in 9/76 (14%) samples collected from patients diagnosed with seasonal HCoVs and in 15/303 (5%) coronavirus-negative control samples. In the subset of sera collected more than 2 weeks after the onset of symptoms, the sensitivity was 94% and the specificity 93%, the latter value probably reflecting cross-reactivity of SARS-CoV-2 with other coronaviruses. The automated Western immunoblotting presented a substantial agreement (90%) with the compared ELISA (Cohen\u2019s Kappa=0.64). Automated Western immunoblotting may be used as a second line test to monitor exposure of people to HCoVs including SARS-CoV-2.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1598,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Supplementary Information",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1624,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "The online version contains supplementary material available at 10.1007/s10096-021-04203-8.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1716,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Introduction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1729,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "To date, seven coronaviruses have been reported as human pathogens, including four seasonal coronaviruses (Alphacoronavirus 229E and NL63 and Betacoronavirus HKU1 and OC43) here referred to as HCoVs, which are associated with causing mild-to-severe upper and lower respiratory tract infections. Two other betacoronaviruses that caused severe acute respiratory syndrome in 2002 in China (SARS-CoV) and the Middle East Respiratory Syndrome in 2012 in Saudi Arabia (MERS-CoV) and the Betacoronavirus SARS-CoV-2 that is the agent of the COVID-19 pandemic have been demonstrated to infect a variety of animals and humans. The latter is phylogenetically closely related to HCoV-HKU1 and presents a high sequence homology with SARS-CoV.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2459,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Serological assays used to explore exposure to seasonal HCoVs have previously indicated cross-immunity between all coronaviruses. SARS-CoV-2 exhibits several antigens eliciting a serological response in COVID-19 patients, including spike glycoprotein, its N-terminal (S1), and C-terminal (S2) subunits as well as nucleocapsid. Most of routinely used serological COVID-19 assays incorporated only one recombinant protein. Second generation assays are combining two antigens to increase sensitivity and mostly specificity.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2980,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "We developed an automated Western immunoblotting (AWB) assay in order to characterize serological responses to SARS-CoV-2 and the potential cross-reactivity with HCoVs.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3149,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Patients and methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3170,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Serum sample collections",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3195,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "A first set of 27 serum samples from 27 different patients with RT-PCR-documented COVID-19, collected between March and April 2020, at least 2 weeks after the onset of symptoms were incorporated as a positive control group. All of them presented with an IgG titer \u2265 1:100 using in-house indirect immunofluorescence assay (IFA). Of these, 16 serum samples were used for conventional immunoblotting including 3 samples exhibiting low (1:200), moderate (1:800), and high (1:3200) IgG titers using IFA that were used to fix optimal conditions to be used for AWB (antigen, serum, and secondary antibodies concentrations). One serum collected in 2018, before the onset of COVID-19 (having a negative RT-PCR for HCoVs on homologous respiratory specimen), was included as negative control.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3979,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "As for AWB, 223 serum samples (including the 27 serum samples described above) collected from 223 different RT-PCR-confirmed COVID-19 patients between March and September 2020 were incorporated as a positive control group. Twenty-seven of these sera were tested for antibodies to the recombinant S1 protein by EUROIMMUN\u00ae SARS-CoV-2 IgG ELISA (Euroimmun, Bussy Saint-Martin, France) performed using the Elispeed DUO system (Euroimmun) according to the manufacturer\u2019s recommendations. The ratio (AUC sample/AUC calibrator) was interpreted as follows: <0.8 negative; \u22650.8 to <1.0 undetermined; \u22651.1 positive. We considered undetermined results as negative for statistical analyses. A negative control group (37 serum samples) consisted of (i) 10 serum samples obtained less than 5 days after the onset of symptoms in patients presenting high viral loads of SARS-CoV-2 (Ct values < 20) collected in March and April 2020; (ii) 14 sera from asymptomatic healthcare workers largely exposed to the virus but exhibiting negative results for RT-PCR and serology by IFA for SARS-CoV-2 during follow-up collected in March and April 2020; and (iii) 13 sera from patients collected between April and December 2019 before the pandemic and harboring negative RT-PCR results for the 4 HCoVs in their nasopharyngeal specimens. These 37 serum samples were also all tested by ELISA. A third group of 76 serum samples was retrieved from patients diagnosed with seasonal coronavirus infections (HCoV-NL63 (n=19), HCoV-OC43 (n=21), HCoV-229E (n=8), and HCoV-HKU1 (n=28)) between April and December 2019 an and were collected at least 2 weeks after the diagnosis, of which 45 were also tested by ELISA. A fourth group of 266 sera was collected between January 2018 and February 2020 from children and adults admitted in surgery departments (n=145) and other medical units (=121) before the pandemic, of which 88 serum samples were also tested by ELISA; their HCoVs status was unknown. Altogether, 197 sera tested by ELISA included 27 sera from COVID-19-positive patients and 170 from COVID-19-negative patients. Serum samples were collected from patients visiting four university hospitals in Marseille, France. They were stored frozen at \u221230\u00b0C and were tested retrospectively. No sample was collected specifically for this study which was approved by our institution\u2019s ethics committee under No.2020-024.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6373,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Virus growth, purification, and concentration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6419,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The SARS-CoV-2 IHUMI2 strain (lineage 20a) was used as antigen as previously described. One liter of infected cells was collected and clarified by centrifugation at 700g for 10 min and by filtering the supernatant through a 0.45-\u03bcm pore-sized filter (VWR, Radnor, PA, USA) and further a 0.2-\u03bcm pore-sized filter (Thermo Fisher Scientific, Waltham, MA, USA ). Virions were then aggregated by overnight precipitation at 4\u00b0C with 10% polyethylene glycol 8000 white flake type (PEG-8000, BioUltra, SIGMA-ALDRICH, USA) and 2.2% crystalline NaCl, with gentle swirling. Precipitated virus particles were then centrifuged at 10,000g for 30 min using a SORVALL Evolution centrifuge with SLA-3000 Recent 1 fixed angle rotor pre-cooled at 4\u00b0C (Kendro Laboratory Products, Newtown, CT, USA). The pellet was resuspended with HEPES-saline (0.9% NaCl, 10 mL of 1 M HEPES, 990 mL purified water) previously vacuum-sterilized through a 0.2-\u03bcm pore size membrane, swirled in the cold HEPES-saline until dissolution to avoid using pipetting as it may hurt viral spikes at this step. The resuspended pellet was then treated with a 30% sucrose cushion in 25 \u00d7 89 mm centrifuge tubes (Ultra-Clear, BECKMAN COULTER, CA, USA). Final purification was achieved by ultracentrifugation at 100,000g for 90 min at 4\u00b0C followed by two 30-min washes with Hanks Balanced Salt Solution using SORVALL Discovery 90SE with Surespin 630 rotor (Kendro Laboratory Products). The final pellet was resuspended in 400 \u03bcL of HEPES-buffered saline and heat-inactivated at 65\u00b0C for 1h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7968,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Conventional Western immunoblotting",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8004,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "SARS-CoV-2 antigens diluted to 0.5 mg/mL were mixed (v/v) with 2X Laemmli Sample Buffer (Bio-Rad, Hercules, CA, USA) before a heating step of 5 min at 95\u00b0C. This preparation and a ladder were dispensed in wells shaped in a 5 % polyacrylamide stacking gel. The protein separation was then performed in a 10% polyacrylamide separating gel with a Mini Trans-blot cell device (Bio-Rad) at 160 V for 90 min. After transferring proteins from the gel to a 0.45-\u03bcm-pore size nitrocellulose membrane (Bio-Rad) at 100 V and 15\u00b0C for 90 min, the membrane was left at 4\u00b0C overnight with 5% non-fat milk powder in Tris buffered saline (TBS) with 0.5% Tween 20 (Euromedex, Souffelweyersheim, France). Blocked strips were incubated with sera diluted at 1:50 for 60 min. Three washes of 10 min were performed before a 90-min incubation of the strips with goat peroxidase-conjugated anti-human IgG/IgM/IgA (Jackson ImmunoResearch, Ely, UK) diluted 1:1000. Three washes of 10 min with TBS buffer with 0.5% Tween 20 were made. Strips were put in contact with ECL Western Blotting Substrate (Promega, Madison, WI, USA) and the reaction with secondary antibody peroxydases was revealed with a Fusion Fx chemiluminescence imaging system and analyzed with the Fusion software (Vilber, Marne-la-Vall\u00e9e, France).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9297,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Automated Western immunoblotting",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9330,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The JessTM Simple Western system (ProteinSimple, San Jose CA, USA,) is an automated capillary-based size separation and nano-immunoassay system. To quantify the absolute serological response to viral antigens, we followed the manufacturer\u2019s standard method for 12-230-kDa Jess separation module (SM-W004). The SARS-CoV-2 antigen (1 \u03bcg/\u03bcL) was mixed with 0.1X Sample buffer and Fluorescent 5X Master mix (ProteinSimple) to achieve a final concentration of 0.25 \u03bcg/\u03bcL in the presence of fluorescent molecular weight markers and 400 mM dithiothreitol (ProteinSimple). This preparation was denatured at 95\u00b0C for 5 min. Ladder (12-230-kDa PS-ST01EZ) and SARS-CoV-2 proteins were separated in capillaries as they migrated through a separation matrix at 375 volts. A ProteinSimple proprietary photoactivated capture chemistry was used to immobilize separated viral proteins on the capillaries. Patients\u2019 sera diluted at a 1:2 were added and incubated for 60 min. After a wash step, goat HRP-conjugated anti-human IgG/IgM/IgA antibodies (Jackson ImmunoResearch) diluted 1:500 were added for 30 min. The chemiluminescent revelation was established with peroxyde/luminol-S (ProteinSimple). Digital image of chemiluminescence of the capillary was captured with Compass Simple Western software (version 4.1.0, Protein Simple) that calculated automatically heights (chemiluminescence intensity), area, and signal/noise ratio. Results could be visualized as electropherograms representing peak of chemiluminescence intensity and as lane view from signal of chemiluminescence detected in the capillary. An internal system control was included in each run.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10980,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Statistical analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11001,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "ROC curves were performed using XL stat. The agreement rate and Cohen\u2019s Kappa value were determined for agreement between ELISA and AWB. For data comparisons and statistical analyses, the Fisher\u2019s exact test, Chi-squared test, Mann-Whitney test, and standard statistical software (GraphPad Prism v7) were used. A p value < 0.05 was considered statistically significant.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11375,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "title_1"
+            },
+            "text": "Results",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11383,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "title_2"
+            },
+            "text": "Fixing automated Western immunoblotting parameters",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11434,
+            "infons": {
+              "file": "Tab1.xml",
+              "id": "Tab1",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Automated Western immunoblotting results of 27 sera from COVID-19-positive patients and 37 sera from negative controls used to fix automated Western immunoblotting parameters (results expressed as median with 25 and 75 percentile)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11665,
+            "infons": {
+              "file": "Tab1.xml",
+              "id": "Tab1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th/><th colspan=\"4\">Negative controls (<italic>n</italic>=37)</th><th rowspan=\"2\">Sera from COVID-19-positive patients (<italic>n</italic>=27)</th></tr><tr><th/><th>Early sera from COVID-19-positive patients (<italic>n</italic>=10)</th><th>Sera from negative HCoVs patients collected before the pandemic (<italic>n</italic>=13)</th><th>Sera from healthcare workers highly exposed to SARS-CoV-2 (<italic>n</italic>=14)</th><th>All <italic>(n</italic>=37)</th></tr></thead><tbody><tr><td colspan=\"6\">Nucleocapsid (56 kDa)</td></tr><tr><td>\u00a0\u00a0S/N ratio</td><td>44 (29.98\u201364.4)</td><td>62.1 (33\u201378.7)</td><td>49.85 (34.95\u201370.95)</td><td>49.85 (34.95\u201370.95)</td><td>421 (214.1\u2013666.8)</td></tr><tr><td>\u00a0\u00a0Height</td><td>6511 (5674\u20137729)</td><td>8854 (6428\u201312,995)</td><td>4934 (4397\u20135605)</td><td>6100 (4586\u20139813)</td><td>64,065 (32,338\u2013121,517)</td></tr><tr><td>\u00a0\u00a0Area</td><td>82,169 (65588\u201394,895)</td><td>124,541 (84495\u2013147,319)</td><td>67,780 (61427\u201376,234)</td><td>79,634 (66110\u2013128,111)</td><td>839,470 (524,393\u20131,597,656)</td></tr><tr><td colspan=\"6\">Spike (217 kDa)</td></tr><tr><td>\u00a0\u00a0S/N ratio</td><td>0</td><td>0</td><td>0</td><td>0</td><td>27.9 (0\u201343.1)</td></tr><tr><td>\u00a0\u00a0Height</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3174 (0\u20138621)</td></tr><tr><td>\u00a0\u00a0Area</td><td>0</td><td>0</td><td>0</td><td>0</td><td>40,699 (0\u2013182,108)</td></tr></tbody></table>\n"
+            },
+            "text": "\tNegative controls (n=37)\tSera from COVID-19-positive patients (n=27)\t \t\tEarly sera from COVID-19-positive patients (n=10)\tSera from negative HCoVs patients collected before the pandemic (n=13)\tSera from healthcare workers highly exposed to SARS-CoV-2 (n=14)\tAll (n=37)\t \tNucleocapsid (56 kDa)\t \t\u00a0\u00a0S/N ratio\t44 (29.98\u201364.4)\t62.1 (33\u201378.7)\t49.85 (34.95\u201370.95)\t49.85 (34.95\u201370.95)\t421 (214.1\u2013666.8)\t \t\u00a0\u00a0Height\t6511 (5674\u20137729)\t8854 (6428\u201312,995)\t4934 (4397\u20135605)\t6100 (4586\u20139813)\t64,065 (32,338\u2013121,517)\t \t\u00a0\u00a0Area\t82,169 (65588\u201394,895)\t124,541 (84495\u2013147,319)\t67,780 (61427\u201376,234)\t79,634 (66110\u2013128,111)\t839,470 (524,393\u20131,597,656)\t \tSpike (217 kDa)\t \t\u00a0\u00a0S/N ratio\t0\t0\t0\t0\t27.9 (0\u201343.1)\t \t\u00a0\u00a0Height\t0\t0\t0\t0\t3174 (0\u20138621)\t \t\u00a0\u00a0Area\t0\t0\t0\t0\t40,699 (0\u2013182,108)\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12469,
+            "infons": {
+              "file": "Tab1.xml",
+              "id": "Tab1",
+              "section_type": "TABLE",
+              "type": "table_foot"
+            },
+            "text": "S/N signal/noise",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12486,
+            "infons": {
+              "file": "Tab2.xml",
+              "id": "Tab2",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Sensitivity and specificity of automated Western immunoblotting determined with 27 sera from COVID-19-positive patients and 37 sera from non COVID-19 patients",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12645,
+            "infons": {
+              "file": "Tab2.xml",
+              "id": "Tab2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th><italic>n</italic>=64</th><th>AUC</th><th>Youden index</th><th>Optimal cut-off value</th><th>Sensitivity (%)</th><th>Specificity (%)</th><th>True positive (number)</th><th>True negative (number)</th><th>False positive (number)</th><th>False negative (number)</th></tr></thead><tbody><tr><td colspan=\"10\">Nucleocapsid</td></tr><tr><td>\u00a0\u00a0S/N</td><td>0.975</td><td>0.907</td><td>110.4</td><td>96.3</td><td>94.6</td><td>26</td><td>35</td><td>2</td><td>1</td></tr><tr><td>\u00a0\u00a0Height</td><td>0.982</td><td>0.885</td><td>249</td><td>88.9</td><td>100</td><td>24</td><td>37</td><td>0</td><td>3</td></tr><tr><td>\u00a0\u00a0Area</td><td>0.970</td><td>0.885</td><td>287</td><td>88.9</td><td>100</td><td>24</td><td>37</td><td>0</td><td>3</td></tr><tr><td colspan=\"10\">Spike</td></tr><tr><td>\u00a0\u00a0S/N</td><td>0.833</td><td>0.667</td><td>0</td><td>66.7</td><td>100</td><td>18</td><td>37</td><td>0</td><td>9</td></tr><tr><td>\u00a0\u00a0Height</td><td>0.833</td><td>0.667</td><td>0</td><td>66.7</td><td>100</td><td>18</td><td>37</td><td>0</td><td>9</td></tr><tr><td>\u00a0\u00a0Area</td><td>0.833</td><td>0.667</td><td>0</td><td>66.7</td><td>100</td><td>18</td><td>37</td><td>0</td><td>9</td></tr></tbody></table>\n"
+            },
+            "text": "n=64\tAUC\tYouden index\tOptimal cut-off value\tSensitivity (%)\tSpecificity (%)\tTrue positive (number)\tTrue negative (number)\tFalse positive (number)\tFalse negative (number)\t \tNucleocapsid\t \t\u00a0\u00a0S/N\t0.975\t0.907\t110.4\t96.3\t94.6\t26\t35\t2\t1\t \t\u00a0\u00a0Height\t0.982\t0.885\t249\t88.9\t100\t24\t37\t0\t3\t \t\u00a0\u00a0Area\t0.970\t0.885\t287\t88.9\t100\t24\t37\t0\t3\t \tSpike\t \t\u00a0\u00a0S/N\t0.833\t0.667\t0\t66.7\t100\t18\t37\t0\t9\t \t\u00a0\u00a0Height\t0.833\t0.667\t0\t66.7\t100\t18\t37\t0\t9\t \t\u00a0\u00a0Area\t0.833\t0.667\t0\t66.7\t100\t18\t37\t0\t9\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13116,
+            "infons": {
+              "file": "Tab2.xml",
+              "id": "Tab2",
+              "section_type": "TABLE",
+              "type": "table_foot"
+            },
+            "text": "AUC area under the curve",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13141,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Protein profiles of the purified SARS-CoV-2 antigen and uninfected Vero cells were verified on silver-stained 2-D gels. As expected, the viral-specific and major-dominant proteins were N, S, S1, and S2 proteins at 42, 170, 110, and 90 kDa, respectively. All 16 serum samples collected from 16 different COVID-19 patients exhibited reactivity against the nucleocapsid and spike proteins. Parameter optimization to translate these data on AWB included an antigen concentration of 0.25 \u03bcg/\u03bcL, a serum dilution at 1:2, and a secondary antibody dilution of 1:500 (data not shown). In these conditions, AWB of positive serum samples yielded a prominent 56-kDa band interpreted as the nucleocapsid and a 217-kDa band interpreted as the spike protein (Fig. S1). Higher molecular weight values observed with AWB than with SDS-PAGE were due to the different composition of gels in the capillaries. In total, the 16 sera from COVID-19 patients tested with conventional and AWB gave similar results except that AWB failed to detect the spike protein in one sample. Furthermore, AWB yielded significantly higher S/N ratios, peak height, and area under curve for the nucleocapsid (p < 0.0001) and spike proteins (p < 0.0001) in the 27 serum samples from COVID-19 patients than in 37 serum samples collected in negative control patients (Table 1). The S/N ratio presented higher Youden Index for nucleocapsid detection, being therefore interpreted as the most pertinent parameter to interpret AWB results. Optimal threshold for the S/N ratio of 110.4 conferred a 96.3% sensitivity and 94.6% specificity for the nucleocapsid detection. Determination of a cut-off to interpret results of spike protein was not useful and could be based only on presence/absence of signal with sensitivity to 66.7% and 100% specificity (Table 2). Therefore, we further used the presence of antibodies to the nucleocapsid with S/N ratio \u2265 110.4 and/or to the spike protein, as criteria to define a positive AWB.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15121,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "title_2"
+            },
+            "text": "Automated Western immunoblotting results",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15162,
+            "infons": {
+              "file": "Tab3.xml",
+              "id": "Tab3",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Results of automated Western immunoblotting including the 602 sera tested",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15236,
+            "infons": {
+              "file": "Tab3.xml",
+              "id": "Tab3",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th/><th colspan=\"4\">Negative controls</th><th rowspan=\"2\">Sera from patients diagnosed with others HCoVs (<italic>n</italic>=76)</th><th rowspan=\"2\">Sera collected before the pandemic from patients with unknown status for HCoVs (<italic>n</italic>=266)</th><th rowspan=\"2\">Sera from COVID-19-positive patients (<italic>n</italic>=223)</th><th rowspan=\"2\">Total (<italic>n</italic>=602)</th></tr><tr><th/><th>Early sera from COVID-19-positive patients (<italic>n</italic>=10)</th><th>Sera from negative HCoVs patients collected before the pandemic (<italic>n</italic>=13)</th><th>Sera from healthcare workers highly exposed to SARS-CoV-2 (<italic>n</italic>=14)</th><th>All (<italic>n</italic>=37)</th></tr></thead><tbody><tr><td colspan=\"9\">Positive sera</td></tr><tr><td>\u00a0\u00a0Nucleocapsid reactivity</td><td>1 (10%)</td><td>0</td><td>2 (14%)</td><td>3 (8%)</td><td>9 (12%)</td><td>12 (4.5%)</td><td>180 (81%)</td><td>204 (34%)</td></tr><tr><td>\u00a0\u00a0Spike reactivity</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2 (3%)</td><td>0</td><td>67 (30%)</td><td>69 (11%)</td></tr><tr><td>\u00a0\u00a0Total</td><td>1 (10%)</td><td>0</td><td>2 (14%)</td><td>3 (8%)</td><td>11 (14.5%)</td><td>12 (4.5%)</td><td>181 (81%)</td><td>207 (34%)</td></tr></tbody></table>\n"
+            },
+            "text": "\tNegative controls\tSera from patients diagnosed with others HCoVs (n=76)\tSera collected before the pandemic from patients with unknown status for HCoVs (n=266)\tSera from COVID-19-positive patients (n=223)\tTotal (n=602)\t \t\tEarly sera from COVID-19-positive patients (n=10)\tSera from negative HCoVs patients collected before the pandemic (n=13)\tSera from healthcare workers highly exposed to SARS-CoV-2 (n=14)\tAll (n=37)\t \tPositive sera\t \t\u00a0\u00a0Nucleocapsid reactivity\t1 (10%)\t0\t2 (14%)\t3 (8%)\t9 (12%)\t12 (4.5%)\t180 (81%)\t204 (34%)\t \t\u00a0\u00a0Spike reactivity\t0\t0\t0\t0\t2 (3%)\t0\t67 (30%)\t69 (11%)\t \t\u00a0\u00a0Total\t1 (10%)\t0\t2 (14%)\t3 (8%)\t11 (14.5%)\t12 (4.5%)\t181 (81%)\t207 (34%)\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15903,
+            "infons": {
+              "file": "10096_2021_4203_Fig1_HTML.jpg",
+              "id": "Fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "a Overall results of automated Western immunoblotting of 602 sera and b results of comparison with commercially available ELISA in 197 sera",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16043,
+            "infons": {
+              "file": "10096_2021_4203_Fig2_HTML.jpg",
+              "id": "Fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Signal/noise ratio for the detection of nucleocapsid with automated Western immunoblotting (a) in 602 sera collected from 6 different groups of patients, (b) in 76 sera collected from non-COVID-19, HCoVs infected patients, and (c) in 342 sera collected before the COVID-19 pandemic, classified by age-group",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16350,
+            "infons": {
+              "file": "10096_2021_4203_Fig3_HTML.jpg",
+              "id": "Fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Automated Western immunoblotting detection of anti-SARS-CoV-2 antibodies: positive and negative sera according to delay after the onset of symptoms. The curve represents the proportion of positive sera (%)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16556,
+            "infons": {
+              "file": "Tab4.xml",
+              "id": "Tab4",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Comparison between automated Western immunoblotting and commercial SARS-CoV-2 IgG ELISA on 197 sera",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16656,
+            "infons": {
+              "file": "Tab4.xml",
+              "id": "Tab4",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th/><th>AWB IgT number (%)</th><th>ELISA IgG number (%)</th></tr></thead><tbody><tr><td>Sera from COVID-19 positive patients (<italic>n</italic>=27)</td><td>27 (100)</td><td>22 (81)</td></tr><tr><td>Sera from negative control group (<italic>n</italic>=37)</td><td>3 (8)</td><td>0</td></tr><tr><td>\u00a0\u00a0Early sera from COVID-19 positive patients (<italic>n</italic>=10)</td><td>1 (10)</td><td>0</td></tr><tr><td>\u00a0\u00a0Sera from healthcare workers highly exposed to SARS-CoV-2 (<italic>n</italic>=14)</td><td>2 (14)</td><td>0</td></tr><tr><td>\u00a0\u00a0Sera from negative HCoVs patients collected before the pandemic (<italic>n</italic>=13)</td><td>0</td><td>0</td></tr><tr><td>Sera from patients diagnosed with other HCoVs (<italic>n</italic>=45)</td><td>6 (13)</td><td>0</td></tr><tr><td>Sera collected before the pandemic from patients with unknown status for HCoVs (<italic>n</italic>=88)</td><td>5 (6)</td><td>6 (7)</td></tr></tbody></table>\n"
+            },
+            "text": "\tAWB IgT number (%)\tELISA IgG number (%)\t \tSera from COVID-19 positive patients (n=27)\t27 (100)\t22 (81)\t \tSera from negative control group (n=37)\t3 (8)\t0\t \t\u00a0\u00a0Early sera from COVID-19 positive patients (n=10)\t1 (10)\t0\t \t\u00a0\u00a0Sera from healthcare workers highly exposed to SARS-CoV-2 (n=14)\t2 (14)\t0\t \t\u00a0\u00a0Sera from negative HCoVs patients collected before the pandemic (n=13)\t0\t0\t \tSera from patients diagnosed with other HCoVs (n=45)\t6 (13)\t0\t \tSera collected before the pandemic from patients with unknown status for HCoVs (n=88)\t5 (6)\t6 (7)\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17203,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "AWB yielded 395/602 (66%) negative and 207/602 (34%) positive serum samples (Table 3), giving an 81% sensitivity as 181/223 COVID-19 patients were positive (nucleocapsid detected in 180/223 (76%) and spike in 67/223 (30%), respectively), and a 93% specificity as 26/379 (7%) non-COVID-19 patients were positive; applying above-reported cut-off criteria (Figs. 1 and 2a). Accordingly, positive (PPV) and negative predictive values (NPV) were of 87% and 89%, respectively. Sera from COVID-19 patients were collected with a median of 13 days (range 0 to 165) after the onset of symptoms. Sensitivity was 54% among sera collected less than 10 days after the onset of symptoms and increased to 94% among sera collected more than 10 days after the onset of symptoms (Fig. 3). AWB had a 90% agreement with the herein compared ELISA assay (Cohen\u2019s Kappa=0.64) as the latter was positive in 22/27 (81.5%) COVID-19 patients and 6/170 (3.5%) non-COVID-19 patients, yielding a sensitivity of 81.5% and specificity of 97% (Table 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18225,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Detailing false-positive AWB, antibodies to the nucleocapsid were detected in 3/37 (8%) negative control serum samples. Also, 9/76 (14%) of serum sampled from patients diagnosed with seasonal HCoVs reacted with the nucleocapsid which was detected in 5/28 (18%) of patients with HCoV-HKU1, 2/19 (10.5%) with HCoV-NL63, 2/21 (9.5%) with HCoV-OC43, but in none of HCoV-229E patients (Fig. 2b). In addition, one HCoV-HKU1 serum and one HCoV-NL63 serum reacted against the spike protein, increasing the number of total cross-reactions to 11/76 (14.5%) for this group. Among 266 serums sampled before the COVID-19 epidemic in France, albeit of unknown status for HCoVs, 12/266 (4.5%) reacted against the nucleocapsid but none against the spike protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18972,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Most cross-reactivities were detected in 46\u201365-year-old patients (7/63) and more than 65-year-old (4/43) patients (Fig. 2c). Cross-reactivity was more prevalent in subjects > 21 years (15/173) than in children \u2264 15 years (6/126) but this difference was not significant (p = 0.25, Fisher\u2019s exact test).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19280,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Discussion",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19291,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "An AWB, incorporating whole SARS-CoV-2 viral particles, was demonstrated to be efficient in detecting specific antibodies against SARS-CoV-2 dual nucleocapsid and spike proteins, achieving a 87% PPV and a 89% NPV for COVID-19, in the population tested in this study. Accordingly, dual nucleocapsid and spike protein detections exhibited 81% sensitivity and 93% specificity. Indeed, the spike protein was detected in only two non-COVID-19 patients whereas the nucleocapsid protein was detected in 24 non-COVID-19 patients, including 11 patients diagnosed with HCoVs. In our study, AWB results were consistent with results obtained using a commercially available ELISA incorporating recombinant spike-1 protein. The serological observations obtained in this study therefore indicated that it is worth developing next generation serological assays incorporating both the nucleocapsid and the spike proteins, in order to achieve almost 100% sensitivity and 100% specificity of SARS-CoV-2 infection, which is not the situation with first generation, commercially available serological assays.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20379,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "It should be noted that cross-reactivity was more prevalent in patients infected with other betacoronaviruses (accounting for 31% of cross-reactivity) than in patients infected with alphacoronaviruses (accounting for 12% of cross-reactivity), being mainly supported by SARS-CoV-2 nucleocapsid (in 92% of cross-reacting serum samples), and mostly found in adult patients older than 46 years (accounting for 52% of sera with cross-reactivity). Our observations are consistent with previous reports that cross-reactions were observed with nucleocapsid while serological assays incorporating the spike protein have been reported to be more specific but less sensitive. Cross-reactivity has been described between endemic coronaviruses and SARS-CoV-2. Several studies reported the presence of antibodies reacting with SARS-CoV-2 spike and nucleocapsid proteins in serum sampled before the pandemic and in HCoVs patients.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21295,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "In a few previous reports of the described AWB, a recombinant protein was used as the antigen whereas we used purified virus antigen directly produced in the biosafety level 3 laboratory. This fact could explain in part the important difference of sensitivity for the spike protein compared to the nucleocapsid, in our assay. Thereby, serum dilution was a critical parameter as the spike protein was detected only for a low, 1:2 dilution of serum. Nevertheless, the herein described AWB assay demonstrated a better standardization and reproducibility than conventional Western immunoblotting, proved to be user-friendly, and enabled analyzing 24 serum samples in less than 4 h. Result interpretation was not only based on presence/absence and intensity of bands but a chemiluminescent image was automatically analyzed with software allowing noise reduction. The \u201cvirtual image\u201d of reactions present in the capillaries could be represented by peaks on electropherogram or lane views.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22282,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "In conclusion, the herein described AWB may be incorporated as a first line serological test for the diagnosis of exposure to SARS-CoV-2 if limited series have to be investigated, or as a second-line assay to confirm or exclude the diagnosis of COVID-19 as also previously suggested by others, especially in patients with negative, doubtful, and discrepant RT-PCR results, and may be used to measure past exposition to the virus.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22712,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_1"
+            },
+            "text": "Supplementary Information",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22738,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "footnote"
+            },
+            "text": "Publisher\u2019s note",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22757,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "footnote"
+            },
+            "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22876,
+            "infons": {
+              "section_type": "AUTH_CONT",
+              "type": "title"
+            },
+            "text": "Author contribution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22896,
+            "infons": {
+              "section_type": "AUTH_CONT",
+              "type": "paragraph"
+            },
+            "text": "Michel Drancourt and Didier Raoult conceptualized and supervised the study. Sophie Edouard, Michel Drancourt, and Philippe Colson interpreted and analyzed the data. Rita Jaafar and Nicolas Orain performed the experiments. Philippe Parola was the clinician in charge of the patients. Bernard La Scola and Pierre-Edouard Fournier supervised antigen production and molecular analyses. Sophie Edouard and Michel Drancourt wrote the initial draft of the manuscript. All authors amended and agreed to the publication of this version of the manuscript.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23442,
+            "infons": {
+              "section_type": "ACK_FUND",
+              "type": "title"
+            },
+            "text": "Funding",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23450,
+            "infons": {
+              "section_type": "ACK_FUND",
+              "type": "paragraph"
+            },
+            "text": "This work was supported by IHU M\u00e9diterran\u00e9e Infection, Marseille, France. RJ benefits from a PhD grant by fondation Mediterran\u00e9e Infection, Marseille, France. This study was funded by ANR-15-CE36-0004-01 and by ANR \u201cInvestissements d\u2019Avenir\u201d M\u00e9diterran\u00e9e Infection 10-IAHU-03.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23738,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title"
+            },
+            "text": "Data availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23756,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "All relevant data are made available in the manuscript and supplementary files.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23836,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title"
+            },
+            "text": "Declarations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23849,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title"
+            },
+            "text": "Ethics approval and consent to participate",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23892,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "The study was performed in accordance with the ethical standards as laid down in the 1964 Declaration of Helsinki and its later amendments. The non-interventional retrospective and anonymized nature of this study was approved by the Ethical Committee of the IHU M\u00e9diterran\u00e9e Infection under no. 2020-024.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24199,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Not applicable.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24215,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title"
+            },
+            "text": "Consent for publication",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24239,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Not applicable.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24255,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "title"
+            },
+            "text": "Conflict of interest",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24276,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "paragraph"
+            },
+            "text": "The authors declare no competing interests.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24320,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "References",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24331,
+            "infons": {
+              "fpage": "355",
+              "lpage": "368",
+              "name_0": "surname:Zimmermann;given-names:P",
+              "name_1": "surname:Curtis;given-names:N",
+              "pub-id_doi": "10.1097/INF.0000000000002660",
+              "pub-id_pmid": "32310621",
+              "section_type": "REF",
+              "source": "Pediatr Infect Dis J",
+              "type": "ref",
+              "volume": "39",
+              "year": "2020"
+            },
+            "text": "Coronavirus infections in children including COVID-19: an overview of the epidemiology, clinical features, diagnosis, treatment and prevention options in children",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24494,
+            "infons": {
+              "fpage": "536",
+              "lpage": "544",
+              "pub-id_doi": "10.1038/s41564-020-0695-z",
+              "pub-id_pmid": "32123347",
+              "section_type": "REF",
+              "source": "Nat Microbiol",
+              "type": "ref",
+              "volume": "5",
+              "year": "2020"
+            },
+            "text": "The species severe acute respiratory syndrome-related coronavirus: classifying 2019-nCoV and naming it SARS-CoV-2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24608,
+            "infons": {
+              "fpage": "727",
+              "lpage": "733",
+              "name_0": "surname:Zhu;given-names:N",
+              "name_1": "surname:Zhang;given-names:D",
+              "name_10": "surname:Niu;given-names:P",
+              "name_11": "surname:Zhan;given-names:F",
+              "name_12": "surname:Ma;given-names:X",
+              "name_13": "surname:Wang;given-names:D",
+              "name_14": "surname:Xu;given-names:W",
+              "name_15": "surname:Wu;given-names:G",
+              "name_16": "surname:Gao;given-names:GF",
+              "name_17": "surname:Tan;given-names:W",
+              "name_2": "surname:Wang;given-names:W",
+              "name_3": "surname:Li;given-names:X",
+              "name_4": "surname:Yang;given-names:B",
+              "name_5": "surname:Song;given-names:J",
+              "name_6": "surname:Zhao;given-names:X",
+              "name_7": "surname:Huang;given-names:B",
+              "name_8": "surname:Shi;given-names:W",
+              "name_9": "surname:Lu;given-names:R",
+              "pub-id_doi": "10.1056/NEJMoa2001017",
+              "pub-id_pmid": "31978945",
+              "section_type": "REF",
+              "source": "N Engl J Med",
+              "type": "ref",
+              "volume": "382",
+              "year": "2020"
+            },
+            "text": "A novel coronavirus from patients with pneumonia in China, 2019",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24672,
+            "infons": {
+              "fpage": "409",
+              "lpage": "414",
+              "name_0": "surname:Maache;given-names:M",
+              "name_1": "surname:Komurian-Pradel;given-names:F",
+              "name_10": "surname:Paranhos-Baccal\u00e0;given-names:G",
+              "name_2": "surname:Rajoharison;given-names:A",
+              "name_3": "surname:Perret;given-names:M",
+              "name_4": "surname:Berland;given-names:J-L",
+              "name_5": "surname:Pouzol;given-names:S",
+              "name_6": "surname:Bagnaud;given-names:A",
+              "name_7": "surname:Duverger;given-names:B",
+              "name_8": "surname:Xu;given-names:J",
+              "name_9": "surname:Osuna;given-names:A",
+              "pub-id_doi": "10.1128/CVI.13.3.409-414.2006",
+              "pub-id_pmid": "16522785",
+              "section_type": "REF",
+              "source": "Clin Vaccine Immunol",
+              "type": "ref",
+              "volume": "13",
+              "year": "2006"
+            },
+            "text": "False-positive results in a recombinant severe acute respiratory syndrome-associated coronavirus (SARS-CoV) nucleocapsid-based western blot assay were rectified by the use of two subunits (S1 and S2) of spike for detection of antibody to SARS-CoV",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24919,
+            "infons": {
+              "fpage": "5885",
+              "lpage": "5888",
+              "name_0": "surname:Woo;given-names:PCY",
+              "name_1": "surname:Lau;given-names:SKP",
+              "name_2": "surname:Wong;given-names:BHL",
+              "name_3": "surname:Chan;given-names:K-H",
+              "name_4": "surname:Hui;given-names:W-T",
+              "name_5": "surname:Kwan;given-names:GSW",
+              "name_6": "surname:Peiris;given-names:JSM",
+              "name_7": "surname:Couch;given-names:RB",
+              "name_8": "surname:Yuen;given-names:K-Y",
+              "pub-id_doi": "10.1128/JCM.42.12.5885-5888.2004",
+              "pub-id_pmid": "15583332",
+              "section_type": "REF",
+              "source": "J Clin Microbiol",
+              "type": "ref",
+              "volume": "42",
+              "year": "2004"
+            },
+            "text": "False-positive results in a recombinant severe acute respiratory syndrome-associated coronavirus (SARS-CoV) nucleocapsid enzyme-linked immunosorbent assay due to HCoV-OC43 and HCoV-229E rectified by Western blotting with recombinant SARS-CoV spike polypeptide",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25179,
+            "infons": {
+              "fpage": "2033",
+              "lpage": "2037",
+              "name_0": "surname:Che;given-names:X-Y",
+              "name_1": "surname:Qiu;given-names:L-W",
+              "name_2": "surname:Liao;given-names:Z-Y",
+              "name_3": "surname:Wang;given-names:Y",
+              "name_4": "surname:Wen;given-names:K",
+              "name_5": "surname:Pan;given-names:Y-X",
+              "name_6": "surname:Hao;given-names:W",
+              "name_7": "surname:Mei;given-names:Y-B",
+              "name_8": "surname:Cheng;given-names:VCC",
+              "name_9": "surname:Yuen;given-names:K-Y",
+              "pub-id_doi": "10.1086/430355",
+              "pub-id_pmid": "15897988",
+              "section_type": "REF",
+              "source": "J Infect Dis",
+              "type": "ref",
+              "volume": "191",
+              "year": "2005"
+            },
+            "text": "Antigenic cross-reactivity between severe acute respiratory syndrome-associated coronavirus and human coronaviruses 229E and OC43",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25309,
+            "infons": {
+              "fpage": "206",
+              "lpage": "213",
+              "name_0": "surname:Burbelo;given-names:PD",
+              "name_1": "surname:Riedo;given-names:FX",
+              "name_2": "surname:Morishima;given-names:C",
+              "name_3": "surname:Rawlings;given-names:S",
+              "name_4": "surname:Smith;given-names:D",
+              "name_5": "surname:Das;given-names:S",
+              "name_6": "surname:Strich;given-names:JR",
+              "name_7": "surname:Chertow;given-names:DS",
+              "name_8": "surname:Davey;given-names:RT",
+              "name_9": "surname:Cohen;given-names:JI",
+              "pub-id_doi": "10.1093/infdis/jiaa273",
+              "pub-id_pmid": "32427334",
+              "section_type": "REF",
+              "source": "J Infect Dis",
+              "type": "ref",
+              "volume": "222",
+              "year": "2020"
+            },
+            "text": "Sensitivity in detection of antibodies to nucleocapsid and spike proteins of severe acute respiratory syndrome coronavirus 2 in patients with coronavirus disease 2019",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25476,
+            "infons": {
+              "fpage": "CD013652",
+              "name_0": "surname:Deeks;given-names:JJ",
+              "name_1": "surname:Dinnes;given-names:J",
+              "name_10": "surname:Harris;given-names:IM",
+              "name_11": "surname:Price;given-names:MJ",
+              "name_12": "surname:Dittrich;given-names:S",
+              "name_13": "surname:Emperador;given-names:D",
+              "name_14": "surname:Hooft;given-names:L",
+              "name_15": "surname:Leeflang;given-names:MM",
+              "name_16": "surname:Van den Bruel;given-names:A",
+              "name_2": "surname:Takwoingi;given-names:Y",
+              "name_3": "surname:Davenport;given-names:C",
+              "name_4": "surname:Spijker;given-names:R",
+              "name_5": "surname:Taylor-Phillips;given-names:S",
+              "name_6": "surname:Adriano;given-names:A",
+              "name_7": "surname:Beese;given-names:S",
+              "name_8": "surname:Dretzke;given-names:J",
+              "name_9": "surname:Ferrante di Ruffano;given-names:L",
+              "pub-id_pmid": "32584464",
+              "section_type": "REF",
+              "source": "Cochrane Database Syst Rev",
+              "type": "ref",
+              "volume": "6",
+              "year": "2020"
+            },
+            "text": "Antibody tests for identification of current and past infection with SARS-CoV-2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25556,
+            "infons": {
+              "fpage": "778",
+              "lpage": "785",
+              "name_0": "surname:Guo;given-names:L",
+              "name_1": "surname:Ren;given-names:L",
+              "name_10": "surname:Zhang;given-names:L",
+              "name_11": "surname:Han;given-names:L",
+              "name_12": "surname:Dang;given-names:S",
+              "name_13": "surname:Xu;given-names:Y",
+              "name_14": "surname:Yang;given-names:Q-W",
+              "name_15": "surname:Xu;given-names:S-Y",
+              "name_16": "surname:Zhu;given-names:H-D",
+              "name_17": "surname:Xu;given-names:Y-C",
+              "name_18": "surname:Jin;given-names:Q",
+              "name_19": "surname:Sharma;given-names:L",
+              "name_2": "surname:Yang;given-names:S",
+              "name_20": "surname:Wang;given-names:L",
+              "name_21": "surname:Wang;given-names:J",
+              "name_3": "surname:Xiao;given-names:M",
+              "name_4": "surname:Chang;given-names:D",
+              "name_5": "surname:Yang;given-names:F",
+              "name_6": "surname:Dela Cruz;given-names:CS",
+              "name_7": "surname:Wang;given-names:Y",
+              "name_8": "surname:Wu;given-names:C",
+              "name_9": "surname:Xiao;given-names:Y",
+              "pub-id_doi": "10.1093/cid/ciaa310",
+              "pub-id_pmid": "32198501",
+              "section_type": "REF",
+              "source": "Clin Infect Dis",
+              "type": "ref",
+              "volume": "71",
+              "year": "2020"
+            },
+            "text": "Profiling early humoral response to diagnose novel coronavirus disease (COVID-19)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25638,
+            "infons": {
+              "fpage": "1102",
+              "lpage": "1104",
+              "name_0": "surname:Liu;given-names:Z-L",
+              "name_1": "surname:Liu;given-names:Y",
+              "name_2": "surname:Wan;given-names:L-G",
+              "name_3": "surname:Xiang;given-names:T-X",
+              "name_4": "surname:Le;given-names:A-P",
+              "name_5": "surname:Liu;given-names:P",
+              "name_6": "surname:Peiris;given-names:M",
+              "name_7": "surname:Poon;given-names:LLM",
+              "name_8": "surname:Zhang;given-names:W",
+              "pub-id_doi": "10.1093/clinchem/hvaa137",
+              "pub-id_pmid": "32521002",
+              "section_type": "REF",
+              "source": "Clin Chem",
+              "type": "ref",
+              "volume": "66",
+              "year": "2020"
+            },
+            "text": "Antibody profiles in mild and severe cases of COVID-19",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25693,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Lynch KL, Whitman JD, Lacanienta NP, Beckerdite EW, Kastner SA, Shy BR, Goldgof GM, Levine AG, Bapat SP, Stramer SL, Esensten JH, Hightower AW, Bern C, Wu AHB (2020) Magnitude and kinetics of anti-SARS-CoV-2 antibody responses and their relationship to disease severity. Clin Infect Dis. 10.1093/cid/ciaa979",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26001,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Amrane S, Tissot-Dupont H, Doudier B, Eldin C, Hocquart M, Mailhe M, Dudouet P, Ormi\u00e8res E, Ailhaud L, Parola P, Lagier J-C, Brouqui P, Zandotti C, Ninove L, Luciani L, Boschi C, La Scola B, Raoult D, Million M, Colson P, Gautret P (2020) Rapid viral diagnosis and ambulatory management of suspected COVID-19 cases presenting at the infectious diseases referral hospital in Marseille, France, - January 31st to March 1st, 2020: A respiratory virus snapshot. Travel Med Infect Dis 36:101632. 10.1016/j.tmaid.2020.101632",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26521,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Edouard S, Colson P, Melenotte C, Di Pinto F, Thomas L, La Scola B, Million M, Tissot-Dupont H, Gautret P, Stein A, Brouqui P, Parola P, Lagier J-C, Raoult D, Drancourt M (2020) Evaluating the serological status of COVID-19 patients using an indirect immunofluorescent assay, France. Eur J Clin Microbiol Infect Dis:1\u201311. 10.1007/s10096-020-04104-2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26872,
+            "infons": {
+              "fpage": "104480",
+              "name_0": "surname:Kohmer;given-names:N",
+              "name_1": "surname:Westhaus;given-names:S",
+              "name_2": "surname:R\u00fchl;given-names:C",
+              "name_3": "surname:Ciesek;given-names:S",
+              "name_4": "surname:Rabenau;given-names:HF",
+              "pub-id_doi": "10.1016/j.jcv.2020.104480",
+              "pub-id_pmid": "32505777",
+              "section_type": "REF",
+              "source": "J Clin Virol",
+              "type": "ref",
+              "volume": "129",
+              "year": "2020"
+            },
+            "text": "Brief clinical evaluation of six high-throughput SARS-CoV-2 IgG antibody assays",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26952,
+            "infons": {
+              "fpage": "175",
+              "lpage": "183",
+              "name_0": "surname:Meyer;given-names:B",
+              "name_1": "surname:Drosten;given-names:C",
+              "name_2": "surname:M\u00fcller;given-names:MA",
+              "pub-id_doi": "10.1016/j.virusres.2014.03.018",
+              "pub-id_pmid": "24670324",
+              "section_type": "REF",
+              "source": "Virus Res",
+              "type": "ref",
+              "volume": "194",
+              "year": "2014"
+            },
+            "text": "Serological assays for emerging coronaviruses: challenges and pitfalls",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27023,
+            "infons": {
+              "fpage": "1620",
+              "name_0": "surname:Ou;given-names:X",
+              "name_1": "surname:Liu;given-names:Y",
+              "name_10": "surname:Xiang;given-names:Z",
+              "name_11": "surname:Mu;given-names:Z",
+              "name_12": "surname:Chen;given-names:X",
+              "name_13": "surname:Chen;given-names:J",
+              "name_14": "surname:Hu;given-names:K",
+              "name_15": "surname:Jin;given-names:Q",
+              "name_16": "surname:Wang;given-names:J",
+              "name_17": "surname:Qian;given-names:Z",
+              "name_2": "surname:Lei;given-names:X",
+              "name_3": "surname:Li;given-names:P",
+              "name_4": "surname:Mi;given-names:D",
+              "name_5": "surname:Ren;given-names:L",
+              "name_6": "surname:Guo;given-names:L",
+              "name_7": "surname:Guo;given-names:R",
+              "name_8": "surname:Chen;given-names:T",
+              "name_9": "surname:Hu;given-names:J",
+              "pub-id_doi": "10.1038/s41467-020-15562-9",
+              "pub-id_pmid": "32221306",
+              "section_type": "REF",
+              "source": "Nat Commun",
+              "type": "ref",
+              "volume": "11",
+              "year": "2020"
+            },
+            "text": "Characterization of spike glycoprotein of SARS-CoV-2 on virus entry and its immune cross-reactivity with SARS-CoV",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27137,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Marien J, Michiels J, Heyndrickx L, Kerkhof K, Foque N, Widdowson M-A, Desombere I, Jansens H, Van Esbroeck M, Arien KK (2020) Evaluating SARS-CoV-2 spike and nucleocapsid proteins as targets for IgG antibody detection in severe and mild COVID-19 cases using a Luminex bead-based assay. medRxiv preprint 2020. 10.1101/2020.07.25.20161943",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27475,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Van Elslande J, Decru B, Jonckheere S, Van Wijngaerden E, Houben E, Vandecandelaere P, Indevuyst C, Depypere M, Desmet S, Andr\u00e9 E, Van Ranst M, Lagrou K, Vermeersch P (2020) Antibody response against SARS-CoV-2 spike protein and nucleoprotein evaluated by four automated immunoassays and three ELISAs. Clin Microbiol Infect. 10.1016/j.cmi.2020.07.038",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27827,
+            "infons": {
+              "fpage": "4704",
+              "name_0": "surname:Huang;given-names:AT",
+              "name_1": "surname:Garcia-Carreras;given-names:B",
+              "name_10": "surname:Etienne;given-names:V",
+              "name_11": "surname:Rodriguez-Barraquer;given-names:I",
+              "name_12": "surname:Lessler;given-names:J",
+              "name_13": "surname:Salje;given-names:H",
+              "name_14": "surname:Burke;given-names:DS",
+              "name_15": "surname:Wesolowski;given-names:A",
+              "name_16": "surname:Cummings;given-names:DAT",
+              "name_2": "surname:Hitchings;given-names:MDT",
+              "name_3": "surname:Yang;given-names:B",
+              "name_4": "surname:Katzelnick;given-names:LC",
+              "name_5": "surname:Rattigan;given-names:SM",
+              "name_6": "surname:Borgert;given-names:BA",
+              "name_7": "surname:Moreno;given-names:CA",
+              "name_8": "surname:Solomon;given-names:BD",
+              "name_9": "surname:Trimmer-Smith;given-names:L",
+              "pub-id_doi": "10.1038/s41467-020-18450-4",
+              "pub-id_pmid": "32943637",
+              "section_type": "REF",
+              "source": "Nat Commun",
+              "type": "ref",
+              "volume": "11",
+              "year": "2020"
+            },
+            "text": "A systematic review of antibody mediated immunity to coronaviruses: kinetics, correlates of protection, and association with severity",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27961,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Khan S, Nakajima R, Jain A, de Assis RR, Jasinskas A, Obiero JM, Adenaiye O, Tai S, Hong F, Milton DK, Davies H, Felgner PL, Prometheus Study Group (2020) Analysis of serologic cross-reactivity between common human coronaviruses and SARS-CoV-2 using coronavirus antigen microarray. BioRxiv Prepr Serv Biol. 10.1101/2020.03.24.006544",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28294,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Ng KW, Faulkner N, Cornish GH, Rosa A, Harvey R, Hussain S, Ulferts R, Earl C, Wrobel AG, Benton DJ, Roustan C, Bolland W, Thompson R, Agua-Doce A, Hobson P, Heaney J, Rickman H, Paraskevopoulou S, Houlihan CF, Thomson K, Sanchez E, Shin GY, Spyer MJ, Joshi D, O\u2019Reilly N, Walker PA, Kjaer S, Riddell A, Moore C, Jebson BR, Wilkinson M, Marshall LR, Rosser EC, Radziszewska A, Peckham H, Ciurtin C, Wedderburn LR, Beale R, Swanton C, Gandhi S, Stockinger B, McCauley J, Gamblin SJ, McCoy LE, Cherepanov P, Nastouli E, Kassiotis G (2020) Preexisting and de novo humoral immunity to SARS-CoV-2 in humans. Science. 10.1126/science.abe1107",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28932,
+            "infons": {
+              "fpage": "27",
+              "lpage": "32",
+              "name_0": "surname:Yeh;given-names:H-Y",
+              "name_1": "surname:Serrano;given-names:KV",
+              "name_2": "surname:Acosta;given-names:AS",
+              "name_3": "surname:Buhr;given-names:RJ",
+              "pub-id_doi": "10.1016/j.mimet.2016.01.007",
+              "pub-id_pmid": "26784737",
+              "section_type": "REF",
+              "source": "J Microbiol Methods",
+              "type": "ref",
+              "volume": "122",
+              "year": "2016"
+            },
+            "text": "Production of recombinant Salmonella flagellar protein, FlgK, and its uses in detection of anti-Salmonella antibodies in chickens by automated capillary immunoassay",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29097,
+            "infons": {
+              "fpage": "3537",
+              "lpage": "3545",
+              "name_0": "surname:Fourier;given-names:A",
+              "name_1": "surname:Dorey;given-names:A",
+              "name_2": "surname:Perret-Liaudet;given-names:A",
+              "name_3": "surname:Quadrio;given-names:I",
+              "pub-id_doi": "10.1007/s12035-017-0607-2",
+              "pub-id_pmid": "28509083",
+              "section_type": "REF",
+              "source": "Mol Neurobiol",
+              "type": "ref",
+              "volume": "55",
+              "year": "2018"
+            },
+            "text": "Detection of CSF 14-3-3 protein in sporadic Creutzfeldt-Jakob disease patients using a new automated capillary Western assay",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29222,
+            "infons": {
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "Kodani M, Martin M, de Castro VL, Drobeniuc J, Kamili S (2019) An automated immunoblot method for detection of IgG antibodies to hepatitis C virus: a potential supplemental antibody confirmatory assay. J Clin Microbiol 57:e01567\u201318. 10.1128/JCM.01567-18",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29478,
+            "infons": {
+              "fpage": "115148",
+              "name_0": "surname:Pavia;given-names:C",
+              "name_1": "surname:Wormser;given-names:G",
+              "pub-id_doi": "10.1016/j.diagmicrobio.2020.115148",
+              "pub-id_pmid": "32920452",
+              "section_type": "REF",
+              "source": "Diagn Microbiol Infect Dis",
+              "type": "ref",
+              "volume": "98",
+              "year": "2020"
+            },
+            "text": "COVID-19: is there a role for Western blots and skin testing for determining immunity and development of a vaccine?",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

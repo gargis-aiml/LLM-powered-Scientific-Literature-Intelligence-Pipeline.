@@ -1,0 +1,218 @@
+[
+  {
+    "ingredient_name": "isoflurane",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Male C57Bl/6 mice between 8–10 weeks of age were anesthetized with isoflurane."
+  },
+  {
+    "ingredient_name": "H1N1 influenza virus",
+    "category": "Biological sample",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "250 PFU",
+    "unit": "PFU",
+    "evidence_text": "Animals were treated with 250 PFU of either heat inactivated or active H1N1 influenza virus intranasally"
+  },
+  {
+    "ingredient_name": "Ketamine",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "100",
+    "unit": "mg/kg",
+    "evidence_text": "animals were anesthetized with 100mg/kg of Ketamine and 10mg/kg of Xylazine"
+  },
+  {
+    "ingredient_name": "Xylazine",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "mg/kg",
+    "evidence_text": "animals were anesthetized with 100mg/kg of Ketamine and 10mg/kg of Xylazine"
+  },
+  {
+    "ingredient_name": "LPS derived from Salmonella Enteroca",
+    "category": "Reagent",
+    "supplier": "Sigma Aldrich",
+    "catalog_number": "",
+    "concentration": "12.5",
+    "unit": "μg",
+    "evidence_text": "animals were treated intranasally with 12.5μg of LPS derived from Salmonella Enteroca purchased from Sigma Aldrich (St. Louis, MO) in 50ul of PBS"
+  },
+  {
+    "ingredient_name": "PBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "animals were treated intranasally with 12.5μg of LPS derived from Salmonella Enteroca purchased from Sigma Aldrich (St. Louis, MO) in 50ul of PBS"
+  },
+  {
+    "ingredient_name": "matrigel",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "50",
+    "unit": "%",
+    "evidence_text": "Met-1 cells were grafted in 50% matrigel."
+  },
+  {
+    "ingredient_name": "E0771 cells",
+    "category": "Cell line",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "0.2x106 E0771 or 1x106 Met-1 cells were grafted orthotopically into the axial mammary fat pad"
+  },
+  {
+    "ingredient_name": "Met-1 cells",
+    "category": "Cell line",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "0.2x106 E0771 or 1x106 Met-1 cells were grafted orthotopically into the axial mammary fat pad"
+  },
+  {
+    "ingredient_name": "heparin",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1000",
+    "unit": "U/ml",
+    "evidence_text": "Mice were treated with 50ul of 1000U/ml s.c. heparin"
+  },
+  {
+    "ingredient_name": "Collagenase A",
+    "category": "Enzyme",
+    "supplier": "Roche",
+    "catalog_number": "",
+    "concentration": "1.5",
+    "unit": "mg/ml",
+    "evidence_text": "Lung was inflated with digestion solution containing 1.5mg/ml of Collagenase A (Roche) and 0.4mg/ml DNaseI (Roche) in HBSS plus 5% fetal bovine serum and 10mM HEPES"
+  },
+  {
+    "ingredient_name": "DNaseI",
+    "category": "Enzyme",
+    "supplier": "Roche",
+    "catalog_number": "",
+    "concentration": "0.4",
+    "unit": "mg/ml",
+    "evidence_text": "Lung was inflated with digestion solution containing 1.5mg/ml of Collagenase A (Roche) and 0.4mg/ml DNaseI (Roche) in HBSS plus 5% fetal bovine serum and 10mM HEPES"
+  },
+  {
+    "ingredient_name": "HBSS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "digestion solution containing 1.5mg/ml of Collagenase A (Roche) and 0.4mg/ml DNaseI (Roche) in HBSS plus 5% fetal bovine serum and 10mM HEPES"
+  },
+  {
+    "ingredient_name": "fetal bovine serum",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "%",
+    "evidence_text": "digestion solution containing 1.5mg/ml of Collagenase A (Roche) and 0.4mg/ml DNaseI (Roche) in HBSS plus 5% fetal bovine serum and 10mM HEPES"
+  },
+  {
+    "ingredient_name": "HEPES",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "mM",
+    "evidence_text": "digestion solution containing 1.5mg/ml of Collagenase A (Roche) and 0.4mg/ml DNaseI (Roche) in HBSS plus 5% fetal bovine serum and 10mM HEPES"
+  },
+  {
+    "ingredient_name": "ACK RBC lysis solution",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The resulting cell suspensions were strained through a 70um cell strainer and treated with ACK RBC lysis solution."
+  },
+  {
+    "ingredient_name": "BSA",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "%",
+    "evidence_text": "pelleted, washed in PBS with 1% BSA, and enumerated with Turk's solution"
+  },
+  {
+    "ingredient_name": "Turk's solution",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "pelleted, washed in PBS with 1% BSA, and enumerated with Turk's solution"
+  },
+  {
+    "ingredient_name": "Aqua Live/Dead viability dye",
+    "category": "Dye",
+    "supplier": "Life Technologies",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "2x106 cells per sample were stained with Aqua Live/Dead viability dye (Life Technologies) according the manufacturer's instructions"
+  },
+  {
+    "ingredient_name": "normal mouse serum",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "%",
+    "evidence_text": "Cells were then incubated in blocking solution containing 5% normal mouse serum, 5% normal rat serum, and 1% FcBlock (eBiosciences, San Diego, CA) in PBS"
+  },
+  {
+    "ingredient_name": "normal rat serum",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "%",
+    "evidence_text": "Cells were then incubated in blocking solution containing 5% normal mouse serum, 5% normal rat serum, and 1% FcBlock (eBiosciences, San Diego, CA) in PBS"
+  },
+  {
+    "ingredient_name": "FcBlock",
+    "category": "Reagent",
+    "supplier": "eBiosciences",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "%",
+    "evidence_text": "Cells were then incubated in blocking solution containing 5% normal mouse serum, 5% normal rat serum, and 1% FcBlock (eBiosciences, San Diego, CA) in PBS"
+  },
+  {
+    "ingredient_name": "paraformaldehyde",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.4",
+    "unit": "%",
+    "evidence_text": "cells were washed and fixed with 0.4% paraformaldehyde in PBS"
+  },
+  {
+    "ingredient_name": "Jenner-Giemsa Stain Kit",
+    "category": "Laboratory kit",
+    "supplier": "ENG Scientific Inc",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The collected cells were stained with a Jenner-Giemsa Stain Kit (ENG Scientific Inc, Clifton, NJ) and examined by light microscopy"
+  }
+]

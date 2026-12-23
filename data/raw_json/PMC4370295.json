@@ -1,0 +1,1815 @@
+[
+  {
+    "source": "PMC",
+    "date": "20210102",
+    "key": "pmc.key",
+    "infons": {},
+    "documents": [
+      {
+        "id": "4370295",
+        "infons": {
+          "license": "author_manuscript"
+        },
+        "passages": [
+          {
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1016/B978-0-12-420119-4.00002-1",
+              "article-id_manuscript": "NIHMS669915",
+              "article-id_pmc": "4370295",
+              "article-id_pmid": "24674059",
+              "fpage": "13",
+              "license": "\n          This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.\n        ",
+              "lpage": "26",
+              "name_0": "surname:Gerace;given-names:Erica",
+              "name_1": "surname:Moazed;given-names:Danesh",
+              "section_type": "TITLE",
+              "type": "front",
+              "volume": "541",
+              "year": "2015"
+            },
+            "text": "Coimmunoprecipitation of Proteins from Yeast",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 45,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "This protocol outlines a procedure for testing whether two proteins interact. A target protein will be immunoprecipitated using an antibody that recognizes it (or a tagged version of the protein). The immunoprecipitated material will be separated by SDS-PAGE and analyzed by Western blotting to assess the presence of a candidate interacting protein(s).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 399,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "1. THEORY",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 409,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This protocol is ideal for testing specific protein\u2013protein interactions. It is necessary to know the potential binding partners and be able to detect those partners by Western blot. Therefore, some prior knowledge of the protein is required for making the most of this technique. However, coimmunoprecipitation with the target protein does not indicate that the two proteins interact directly. Another molecule (protein, DNA, RNA, etc.) may bridge the interaction. Conversely, a positive interaction does provide information that the two proteins are physically connected in some fashion.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 1001,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "If there is little information on the target protein, such as association with a particular cellular pathway that provides clues of potential binding partners, it may be necessary to choose another assay to better evaluate protein\u2013protein interactions. Specifically, mass spectrometry-based proteomics approaches are preferable for identifying unknown interaction partners. However, because the procedure described in this section uses an antibody to pull down the protein of interest, the large amount of IgG present in the resulting eluate would interfere with proteomics approaches such as mass spectrometry to identify interactors. For such mass spectrometry-based analysis, we recommend a different method of protein affinity purification, using selective elution of proteins from TAP or FLAG tag affinity resins (see Affinity Purification of Protein Complexes Using TAP Tags and Affinity Pull-down of Proteins using anti-FLAG M2 Agarose Beads, respectively).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 1968,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This protocol outlines preparation of lysates from yeast, specifically Saccharomyces cerevisiae and Schizosaccharomyces pombe. Powerful genetic approaches in these yeasts allow easy tests of the requirement(s) for particular protein\u2013protein interactions using lysates from strains containing knock-out mutations or point mutations of the gene of interest. In general, binding conditions can be altered to further characterize any observed interaction, such as adding ethidium bromide to disrupt DNA bridges. Overall, this is a simple but effective technique to address protein\u2013protein interaction and/or to characterize the requirements for specific interactions.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2636,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "2. EQUIPMENT",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2649,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge (refrigerated)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2675,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Microcentrifuge (refrigerated)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2706,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "End-over-end rotator",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2727,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Heat block",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2738,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Bead beater (e.g., BioSpec Mini-beadbeater-8)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2784,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spectrophotometer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2802,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "SDS-PAGE gel rig",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2819,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Micropipettors",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2834,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pipettor tips",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2848,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "0.5-mm Glass beads (BioSpec)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2877,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1.7-ml polypropylene microcentrifuge tubes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2920,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1.7-ml low-retention microcentrifuge tubes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2963,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "2-ml screw-capped microcentrifuge tubes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3003,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "5-ml polypropylene round-bottom tubes (e.g., Falcon)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3056,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "21-gauge needles",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3073,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Disposable cuvettes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3093,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "3. MATERIALS",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3106,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "HEPES",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3112,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Magnesium acetate (MgOAc)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3138,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "EDTA",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3143,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "EGTA",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3148,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Sodium acetate (NaOAc)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3171,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Glycerol",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3180,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dithiothreitol (DTT)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3201,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Nonidet P40 (NP-40)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3221,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Complete EDTA-free Protease Inhibitor Cocktail tablets (Roche)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3284,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Phenylmethylsulfonyl fluoride (PMSF)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3321,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Protein A-Sepharose (GE Healthcare)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3357,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Protein or tag-specific antibody",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3390,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Bradford reagent",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3407,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Bromophenol blue",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3424,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Sodium dodecyl sulfate (SDS)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3453,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Tris base",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3463,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.1. Solutions & buffers",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3488,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Step 1 2\u00d7 Lysis buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3512,
+            "infons": {
+              "file": "T1.xml",
+              "id": "T1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"rows\"><thead><tr><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Component</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Final concentration</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Stock</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Amount</th></tr></thead><tbody><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Na-HEPES, pH 7.5</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">10 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">NaOAc, pH 7.5</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">400 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">3 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">13.3 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">EDTA</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">0.5 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">40 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">EGTA</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">0.5 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">40 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">MgOAc</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">10 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Glycerol</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">10%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">50%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">20 ml</td></tr></tbody></table>\n"
+            },
+            "text": "Component\tFinal concentration\tStock\tAmount\t \tNa-HEPES, pH 7.5\t100 mM\t1 M\t10 ml\t \tNaOAc, pH 7.5\t400 mM\t3 M\t13.3 ml\t \tEDTA\t2 mM\t0.5 M\t40 \u03bcl\t \tEGTA\t2 mM\t0.5 M\t40 \u03bcl\t \tMgOAc\t10 mM\t1 M\t1 ml\t \tGlycerol\t10%\t50%\t20 ml\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3727,
+            "infons": {
+              "file": "T1.xml",
+              "id": "T1",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Add water to 100 ml",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3747,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1\u00d7 Lysis buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3764,
+            "infons": {
+              "file": "T2.xml",
+              "id": "T2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"rows\"><thead><tr><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Component</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Final concentration</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Stock</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Amount</th></tr></thead><tbody><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2\u00d7 Lysis Buffer</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1\u00d7</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2\u00d7</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">15 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">NP-40</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">0.25%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">10%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">750 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">DTT</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">3 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">PMSF</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">300 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Protease Inhibitor Cocktail (Roche)</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\"/><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\"/><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 tablet</td></tr></tbody></table>\n"
+            },
+            "text": "Component\tFinal concentration\tStock\tAmount\t \t2\u00d7 Lysis Buffer\t1\u00d7\t2\u00d7\t15 ml\t \tNP-40\t0.25%\t10%\t750 ml\t \tDTT\t3 mM\t1 M\t100 \u03bcl\t \tPMSF\t1 mM\t100 mM\t300 \u03bcl\t \tProtease Inhibitor Cocktail (Roche)\t\t\t1 tablet\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3967,
+            "infons": {
+              "file": "T2.xml",
+              "id": "T2",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Add water to 30 ml",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3986,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Step 2 2\u00d7 SDS Sample buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4015,
+            "infons": {
+              "file": "T3.xml",
+              "id": "T3",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"rows\"><thead><tr><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Component</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Final concentration</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Stock</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Amount</th></tr></thead><tbody><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Tris\u2013HCl, pH 6.8</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">SDS</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">4%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">25%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">160 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Glycerol</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">20%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">50%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">400 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">DTT</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">200 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">200 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">PMSF</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">20 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Bromophenol blue</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">0.2%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\"/><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2 mg</td></tr></tbody></table>\n"
+            },
+            "text": "Component\tFinal concentration\tStock\tAmount\t \tTris\u2013HCl, pH 6.8\t100 mM\t1 M\t100 \u03bcl\t \tSDS\t4%\t25%\t160 \u03bcl\t \tGlycerol\t20%\t50%\t400 \u03bcl\t \tDTT\t200 mM\t1 M\t200 \u03bcl\t \tPMSF\t2 mM\t100 mM\t20 \u03bcl\t \tBromophenol blue\t0.2%\t\t2 mg\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4230,
+            "infons": {
+              "file": "T3.xml",
+              "id": "T3",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Add water to 1 ml",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4248,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Step 4 Wash buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4267,
+            "infons": {
+              "file": "T4.xml",
+              "id": "T4",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"rows\"><thead><tr><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Component</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Final concentration</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Stock</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Amount</th></tr></thead><tbody><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2\u00d7 Lysis buffer</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1\u00d7</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">2\u00d7</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">15 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">NP-40</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">0.25%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">10%</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">750 ml</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">DTT</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">3 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 M</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 \u03bcl</td></tr><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">PMSF</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">1 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">100 mM</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">300 \u03bcl</td></tr></tbody></table>\n"
+            },
+            "text": "Component\tFinal concentration\tStock\tAmount\t \t2\u00d7 Lysis buffer\t1\u00d7\t2\u00d7\t15 ml\t \tNP-40\t0.25%\t10%\t750 ml\t \tDTT\t3 mM\t1 M\t100 \u03bcl\t \tPMSF\t1 mM\t100 mM\t300 \u03bcl\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4421,
+            "infons": {
+              "file": "T4.xml",
+              "id": "T4",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Add water to 30 ml",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4440,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "4. PROTOCOL",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4452,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "4.1. Duration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4466,
+            "infons": {
+              "file": "T5.xml",
+              "id": "T5",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"rows\"><thead><tr><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Preparation</th><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">About 1 day</th></tr></thead><tbody><tr><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">Protocol</td><td align=\"left\" valign=\"middle\" rowspan=\"1\" colspan=\"1\">About 4\u20136 h</td></tr></tbody></table>\n"
+            },
+            "text": "Preparation\tAbout 1 day\t \tProtocol\tAbout 4\u20136 h\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4518,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "4.2. Preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4535,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Grow 250 ml of yeast cells to an OD600 = 1\u20132. Pellet cells and wash once with 1\u00d7 TBS. For each strain, flash-freeze 0.5 g of cells in each of two 2-ml screw-capped tubes (total of 1 g for each strain). Pellets should be weighed just prior to freezing and the weight of each pellet noted (e.g., 0.46 g) for Step 1.1. Tubes can be stored at \u221280 \u00b0C until ready to start the experiment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4924,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "An \u2018untagged\u2019 control strain should be included in each set of IPs as a control for background binding. If a tagged version of the protein will be immunoprecipitated, simply include an isogenic strain expressing the protein without the tag. If an antibody to an endogenous protein is being used, then use a strain with a deletion of the gene encoding this protein. In the case that the knockout is inviable or does not exist, it will be necessary to set up a no antibody control to assess background binding by the beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5450,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "See Fig. 2.1 for the flowchart of the complete protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5507,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "5. STEP 1 PREPARATION OF WHOLE CELL LYSATES",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5551,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "5.1. Overview",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5565,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Preparation of cell lysates to be added to each IP reaction. Cell pellets are thawed, lysed by bead beating, and then cleared by centrifugation to remove cell debris.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5732,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "5.2. Duration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5746,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "35 min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5753,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To the frozen pellets, add 0.1 ml of ice-cold, freshly prepared 1\u00d7 Lysis Buffer for each 0.1 g of cells. Thaw the cells by gently flicking and inverting the tubes. Once completely thawed, keep all tubes on ice.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5965,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 400 \u03bcl of 0.5-mm glass beads to each tube. Pulse the tubes in a bead beating instrument (we use a BioSpec Mini-beadbeater-8) for 45 s at homogenizing intensity. Place all tubes on ice for 5 min before a second 45-s pulse. Again, place the tubes on ice.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6223,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Puncture the bottom of each tube with a 21-gauge needle. Carefully place each punctured tube into an appropriately sized collection tube, such as a 5-ml polypropylene round-bottom tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6409,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin all samples for 5 min in a refrigerated centrifuge (such as Eppendorf 5702R or Sorvall RC5C) at 200\u00d7g.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6518,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Gently resuspend the flow-through with a pipettor and transfer the entire volume to a 1.7-ml microcentrifuge tube. The flow-throughs from identical strains can be combined into one microcentrifuge tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6721,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin the tubes in a refrigerated microcentrifuge for 5 min at full speed (~20 000\u00d7g).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6808,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pipet the resulting supernatants into clean microcentrifuge tubes. This is the whole cell lysate.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6906,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "See Fig. 2.2 for the flowchart of Step 1.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6948,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "6. STEP 2 NORMALIZATION OF CELL LYSATES",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6988,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "6.1. Overview",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7002,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cell lysates from Step 1 need to be normalized by protein concentration prior to being used for the IP, to ensure equal amounts of protein are added to each IP sample.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7170,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Following Step 1 of this protocol, the resulting protein concentration for each lysate should be around 25\u201350 mg ml\u22121. The dilutions and subsequent amounts added to the IP suggested here are based on concentrations in this range.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7404,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "6.2. Duration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7418,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "25 min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7425,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Prepare the Bradford reagent or equivalent protein concentration assay reagent as described by the manufacturer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7538,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Make a 1:20 dilution of each whole cell lysate obtained in Step 1.7 in water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7616,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Prepare three cuvettes of prepared Bradford or protein assay reagent for each strain and add to each an increasing amount of diluted lysate. For example, add 3 \u03bcl, 4 \u03bcl, and 5 \u03bcl. Also prepare blanks by adding equivalent amounts of lysis buffer diluted 1:20 in water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7887,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Measure the OD595 (or as described for chosen assay reagent) for each sample.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7965,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Calculate the relative protein concentration of each sample based on averaged OD595 reading and adjust all samples to the same concentration by adding 1\u00d7 lysis buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8134,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "6.3. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8143,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Use a dilution factor that is appropriate for the given assay reagent to be used to ensure that OD readings lie within the linear range.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8280,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "See Fig. 2.3 for the flowchart of Step 2.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8322,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "7. STEP 3 COIMMUNOPRECIPITATION",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8354,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.1. Overview",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8368,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This is the step in which the cell lysates will be incubated with the antibody and beads to immunoprecipitate the target protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8498,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.2. Duration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8512,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "2 h 20 min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8523,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For each immunoprecipitation, remove 30 \u03bcl of the 50% slurry of protein A-Sepharose (15 \u03bcl of packed beads) and place in a low-retention microcentrifuge tube. Wash the beads 5 times in 1\u00d7 Lysis Buffer. Gently resuspend the total volume of beads in 1 ml lysis buffer by pipetting. Between each wash, spin the tubes in a microcentrifuge at 500\u00d7g for 1 min and carefully remove the wash with a pipettor.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8928,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the washed beads in 210 \u03bcl of 1\u00d7 Lysis Buffer per IP sample. Add the appropriate amount of antibody for each immunoprecipitation as recommended by the supplier. Mix thoroughly by gently pipetting.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9137,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Label a 1.7-ml low-retention microcentrifuge tube for each IP sample. Dispense 200 \u03bcl of the bead/antibody slurry into each of the labeled tubes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9284,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 500 \u03bcl of whole cell lysate to each IP tube (all normalized to the same concentration as described in Step 2). The combined volume of beads and lysate should be 700 \u03bcl for each tube. Save the remaining lysate to test protein levels as described in Step 3.6.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9548,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place all samples on an end-over-end rotator (or equivalent) at 4 \u00b0C for 2 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9627,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In a microcentrifuge tube, add 50 \u03bcl of freshly prepared 2\u00d7 Sample Buffer and 50 \u03bcl of the normalized lysate used for the IP in Step 3.4. This is the \u2018Input\u2019 to be analyzed in Step 5.3.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9820,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.3. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9829,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For most antibodies, we use in the range of 2\u20135 \u03bcg per IP.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9891,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.4. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9900,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "When working with Sepharose or agarose beads, always cut the pipettor tip prior to pipetting the beads. Otherwise, the beads will clog the tip during pipetting, leading to the uptake of more buffer and less beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10114,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.5. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10123,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Make sure to resuspend the beads before each pipetting to prevent the beads from settling and leading to unequal bead volumes in different IP tubes. To confirm equal bead volumes, the tubes can be spun briefly at 500\u00d7g to visually compare packed bead volumes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10384,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.6. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10393,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Be gentle with the Sepharose beads. Never spin the beads at >500\u00d7g, and always resuspend the beads by gently pipetting, never vortexing.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10531,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.7. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10540,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Using a vacuum aspirator during bead washing can lead to accidental bead loss. Therefore, use a pipettor instead.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10654,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.8. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10663,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Prior to Step 1, it is possible to wash the beads and add the antibody to the washed beads, as described in Steps 3.1 and 3.2. The resulting slurry can be placed on an end-over-end rotator at 4 \u00b0C during the lysate preparation to prebind the antibody to the protein A-Sepharose. However, because the IgG-protein A interaction is so strong, these interactions will be made quite efficiently during the 2-h binding step of the IP; therefore, prebinding is not required.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11132,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "7.9. Note",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11142,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "TAP tag constructs used for yeast often include a protein A component. In this case, IgG-Sepharose beads (GE Healthcare) need to be used instead of protein A conjugated beads. In addition, the IP can only be conducted in one direction. For instance, looking for an interaction between a TAP-tagged protein and a Myc-tagged protein can only be done by immunoprecipitating the TAP-tagged protein with IgG. In the other direction, the addition of the anti-Myc antibody will result in the immunoprecipitation of the TAP-tagged protein regardless of its binding to the Myc-tagged protein. Keep this in mind when designing co-IP experiments with protein A-tagged proteins.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11809,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "See Fig. 2.4 for the flowchart of Step 3.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11851,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "8. STEP 4 WASH AND ELUTE THE IMMUNOPRECIPITATES",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11899,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "8.1. Overview",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11913,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "After the beads have been incubated with the lysate, they are collected and washed 4 times. The immunoprecipitated proteins are eluted in sample buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12066,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "8.2. Duration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12080,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "30 min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12087,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin the samples in a microcentrifuge at 500\u00d7g, 4 \u00b0C, for 2 min. Gently remove as much of the supernanant as possible with a pipette. Save 50 \u03bcl of the supernant and mix with 50 \u03bcl of 2\u00d7 sample buffer (Unbound supernatant). Save aliquots at \u221220 \u00b0C and analyze by Western blotting to assess IP efficiency (see Step 5.3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12415,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 1 ml of ice-cold wash buffer to each tube and resuspend all the beads by gently inverting each tube several times. Make sure all the beads have been fully resuspended in the wash buffer. Spin all tubes at 500\u00d7g for 1 min in a microcentrifuge at 4 \u00b0C. Then gently remove the supernatant with a pipettor.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12724,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Repeat wash 1 time.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12744,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 1 ml of wash buffer to each tube, and with a cut pipette tip, gently resuspend the beads and transfer them to a new, chilled 1.7-ml low-retention tube. Spin all tubes at 500\u00d7g for 1 min in a microcentrifuge at 4 \u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12966,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash one more time as in Step 4.2.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13001,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin the tubes again briefly to make sure any excess wash buffer does not remain on the sides of the tubes. Use a P20 pipettor to remove all the excess wash buffer, making sure not to remove any of the beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13210,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To elute, add 50 \u03bcl of 1\u00d7 SDS Sample Buffer to each tube and vortex briefly. Place all tubes on a heat block at 65 \u00b0C, incubate for 10 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13353,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Vortex each tube for 30 s. Spin the samples in a microcentrifuge at full speed (~20 000\u00d7g) for 1 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13456,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove 30 \u03bcl from each tube with a pipetor and place in a fresh 1.7-ml tube. These are the eluted IP samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13567,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "8.3. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13576,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Proceed through the washes as quickly as possible.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13627,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "8.4. Tip",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13636,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "It is possible to use a vacuum aspirator to remove all the buffer after each wash, which will decrease background binding. However, to prevent accidental bead loss, attach a 26 5/8-gauge needle (B\u2013D, Sub Q) to the end of the aspirator and hold the flat end of the needle against the side of the tube while aspirating.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13956,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "See Fig. 2.5 for the flowchart of Step 4.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13998,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "9. STEP 5 ANALYSIS OF IMMUNOPRECIPITATIONS",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14041,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "9.1. Overview",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14055,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The immunoprecipitated protein(s) are separated by SDS-PAGE and then analyzed by Western blotting. The \u2018Input\u2019 and \u2018Unbound supernatant\u2019 samples are included to assess immunoprecipitation efficiency.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14263,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "9.2. Duration",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14277,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1\u20132 days",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14288,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pour two polyacrylamide gels and fractionate the samples on them (see One-dimensional SDS-Polyacrylamide Gel Electrophoresis (1D SDS-PAGE)). Transfer the separated proteins to PVDF membranes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14480,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Set up two Western blots, one to look at the protein which was immunoprecipitated, the second to look for the potentially interacting protein (see Western Blotting using Chemiluminescent Substrates). Depending on protein expression level and IP efficiency (see below), the amount of each Input and IP sample to load on the gel will need to be adjusted. The Input samples should have equal amounts of each protein, indicating that equal amounts of protein were used for each IP.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14958,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To test the efficiency of the IP, SDS-PAGE, and Western blotting can be performed on the Input samples and an aliquot of the Unbound supernatant (saved in Step 4.1). This allows an assessment of the amount of the target protein that was immunodepleted. Load equal amounts of Input and Unbound lysate samples and compare them by Western blotting. If only a small percentage of the target protein is immunoprecipitated, binding conditions may need to be adjusted. For example, the salt concentration can be increased (up to 500 mM) or decreased (as low as 130 mM).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15521,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Further troubleshooting:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15546,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In the case that there is a lot of nonspecific background binding, for example, the Western blot reveals that the protein of interest is present in the untagged IP sample, repeat the immunoprecipitation, but perform the wash steps more carefully (see Tips in Step 4). It is also possible to perform more stringent washes by increasing the salt concentration of the wash buffer up to 500 mM.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15937,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "If the protein of interest does not appear to interact with the target protein, the interaction may be salt-labile and decreasing the salt concentration in the lysis buffer may allow detection of an interaction. Salt concentration can be reduced to between 50 and 130 mM, but this will also increase nonspecific interactions.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16263,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For weakly interacting proteins, it may be necessary to perform several immunoprecipitations, varying salt concentration or washes, until optimal conditions are identified.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16436,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "           Referenced Protocols in Methods Navigator         ",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16498,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Affinity Purification of Protein Complexes Using TAP Tags.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16557,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Affinity Pull-down of Proteins using anti-FLAG M2 Agarose Beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16622,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "One-dimensional SDS-Polyacrylamide Gel Electrophoresis (1D SDS-PAGE).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16692,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Western Blotting using Chemiluminescent Substrates.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16744,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "Referenced Literature",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16766,
+            "infons": {
+              "fpage": "6958",
+              "lpage": "6962",
+              "name_0": "surname:Lai;given-names:JS",
+              "name_1": "surname:Herr;given-names:W",
+              "pub-id_pmid": "1495986",
+              "section_type": "REF",
+              "source": "Proceedings of the National Academy of Sciences of the United States of America",
+              "type": "ref",
+              "volume": "89",
+              "year": "1992"
+            },
+            "text": "Ethidium bromide provides a simple tool for identifying genuine DNA-independent protein associations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16867,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title"
+            },
+            "text": "Related Literature",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16886,
+            "infons": {
+              "name_0": "surname:Gerace;given-names:EL",
+              "name_1": "surname:Halic;given-names:M",
+              "name_2": "surname:Moazed;given-names:D",
+              "section_type": "REF",
+              "source": "Molecular Cell",
+              "type": "ref",
+              "year": "2010"
+            },
+            "text": "The methyltransferase activity of Clr4Suv39h triggers RNAi independently of histone H3K9 methylation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16987,
+            "infons": {
+              "file": "nihms669915f1.jpg",
+              "id": "F1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Flowchart of the complete protocol, including preparation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17046,
+            "infons": {
+              "file": "nihms669915f2.jpg",
+              "id": "F2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Flowchart of Step 1.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17067,
+            "infons": {
+              "file": "nihms669915f3.jpg",
+              "id": "F3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Flowchart of Step 2.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17088,
+            "infons": {
+              "file": "nihms669915f4.jpg",
+              "id": "F4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Flowchart of Step 3.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17109,
+            "infons": {
+              "file": "nihms669915f5.jpg",
+              "id": "F5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Flowchart of Step 4.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

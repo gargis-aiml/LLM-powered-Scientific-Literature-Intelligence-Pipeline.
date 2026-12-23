@@ -1,0 +1,271 @@
+BioC JSON Schema Report
+================================================================================
+
+root[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].bioctype
+Occurs in : 11 files
+Sample    : BioCCollection
+--------------------------------------------------------------------------------
+root[].date
+Occurs in : 17 files
+Sample    : 20260214
+--------------------------------------------------------------------------------
+root[].documents
+Occurs in : 17 files
+Sample    : [{'bioctype': 'BioCDocument', 'id': 'PMC11078693', 'infons': {'license': 'CC BY'}, 'passages': [{'bioctype': 'BioCPassag
+--------------------------------------------------------------------------------
+root[].documents[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].documents[].annotations
+Occurs in : 17 files
+Sample    : []
+--------------------------------------------------------------------------------
+root[].documents[].annotations[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].documents[].bioctype
+Occurs in : 11 files
+Sample    : BioCDocument
+--------------------------------------------------------------------------------
+root[].documents[].id
+Occurs in : 17 files
+Sample    : PMC11078693
+--------------------------------------------------------------------------------
+root[].documents[].infons
+Occurs in : 17 files
+Sample    : {'license': 'CC BY'}
+--------------------------------------------------------------------------------
+root[].documents[].infons.license
+Occurs in : 17 files
+Sample    : CC BY
+--------------------------------------------------------------------------------
+root[].documents[].passages
+Occurs in : 17 files
+Sample    : [{'bioctype': 'BioCPassage', 'offset': 0, 'infons': {'article-id_doi': '10.1016/j.xpro.2024.103060', 'article-id_pii': '
+--------------------------------------------------------------------------------
+root[].documents[].passages[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].documents[].passages[].annotations
+Occurs in : 17 files
+Sample    : []
+--------------------------------------------------------------------------------
+root[].documents[].passages[].annotations[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].documents[].passages[].bioctype
+Occurs in : 11 files
+Sample    : BioCPassage
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons
+Occurs in : 17 files
+Sample    : {'article-id_doi': '10.1016/j.xpro.2024.103060', 'article-id_pii': 'S2666-1667(24)00225-9', 'article-id_pmc': 'PMC110786
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.alt-title
+Occurs in : 1 files
+Sample    : Flow Cytometric Analysis of Immune Cells in Non-Lymphoid Tissues
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.article-id_doi
+Occurs in : 17 files
+Sample    : 10.1016/j.xpro.2024.103060
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.article-id_manuscript
+Occurs in : 6 files
+Sample    : NIHMS425713
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.article-id_pii
+Occurs in : 6 files
+Sample    : S2666-1667(24)00225-9
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.article-id_pmc
+Occurs in : 17 files
+Sample    : PMC11078693
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.article-id_pmid
+Occurs in : 14 files
+Sample    : 38700979
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.article-id_publisher-id
+Occurs in : 11 files
+Sample    : 103060
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.elocation-id
+Occurs in : 8 files
+Sample    : 103060
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.fpage
+Occurs in : 9 files
+Sample    : 14
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.issue
+Occurs in : 11 files
+Sample    : 2
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.journal-title
+Occurs in : 1 files
+Sample    : Proteome Science
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.kwd
+Occurs in : 14 files
+Sample    : Cell Biology Cell culture High-Throughput Screening Immunology Microbiology Antibody
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.license
+Occurs in : 17 files
+Sample    : This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.lpage
+Occurs in : 9 files
+Sample    : 14
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_0
+Occurs in : 17 files
+Sample    : surname:Osei-Amponsa;given-names:Vasty
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_1
+Occurs in : 17 files
+Sample    : surname:Magidson;given-names:Valentin
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_10
+Occurs in : 1 files
+Sample    : surname:Monserrat;given-names:Jorge
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_11
+Occurs in : 1 files
+Sample    : surname:Pfeifer;given-names:Verena
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_12
+Occurs in : 1 files
+Sample    : surname:Pichler;given-names:Josefa
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_13
+Occurs in : 1 files
+Sample    : surname:Prietl;given-names:Barbara
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_14
+Occurs in : 1 files
+Sample    : surname:Sourij;given-names:Harald
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_15
+Occurs in : 1 files
+Sample    : surname:Uras;given-names:Chiara R.M.
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_16
+Occurs in : 1 files
+Sample    : surname:Vlah;given-names:Sara
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_17
+Occurs in : 1 files
+Sample    : surname:Fenoglio;given-names:Daniela
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_2
+Occurs in : 14 files
+Sample    : surname:Walters;given-names:Kylie J.
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_3
+Occurs in : 11 files
+Sample    : surname:Duenas;given-names:Melanie
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_4
+Occurs in : 9 files
+Sample    : surname:Fernandez;given-names:Marco
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_5
+Occurs in : 8 files
+Sample    : surname:Gatti;given-names:Arianna
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_6
+Occurs in : 6 files
+Sample    : surname:Giron;given-names:Sergio Haro
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_7
+Occurs in : 4 files
+Sample    : surname:Rio;given-names:Irene Martinez
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_8
+Occurs in : 3 files
+Sample    : surname:Massanella;given-names:Marta
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.name_9
+Occurs in : 1 files
+Sample    : surname:Jiménez;given-names:Diego J.
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.notes
+Occurs in : 1 files
+Sample    : All relevant data are within the paper and its Supporting Information files.
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.section_type
+Occurs in : 17 files
+Sample    : TITLE
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.title
+Occurs in : 9 files
+Sample    : Subject areas
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.type
+Occurs in : 17 files
+Sample    : front
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.volume
+Occurs in : 17 files
+Sample    : 5
+--------------------------------------------------------------------------------
+root[].documents[].passages[].infons.year
+Occurs in : 17 files
+Sample    : 2024
+--------------------------------------------------------------------------------
+root[].documents[].passages[].offset
+Occurs in : 17 files
+Sample    : 0
+--------------------------------------------------------------------------------
+root[].documents[].passages[].relations
+Occurs in : 17 files
+Sample    : []
+--------------------------------------------------------------------------------
+root[].documents[].passages[].relations[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].documents[].passages[].sentences
+Occurs in : 17 files
+Sample    : []
+--------------------------------------------------------------------------------
+root[].documents[].passages[].sentences[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].documents[].passages[].text
+Occurs in : 17 files
+Sample    : Protocol for cytoskeleton staining of the semi-adherent multiple myeloma cell line RPMI 8226 by immunofluorescence
+--------------------------------------------------------------------------------
+root[].documents[].relations
+Occurs in : 17 files
+Sample    : []
+--------------------------------------------------------------------------------
+root[].documents[].relations[]
+Occurs in : 17 files
+Sample    : 
+--------------------------------------------------------------------------------
+root[].infons
+Occurs in : 17 files
+Sample    : {}
+--------------------------------------------------------------------------------
+root[].key
+Occurs in : 17 files
+Sample    : pmc.key
+--------------------------------------------------------------------------------
+root[].source
+Occurs in : 17 files
+Sample    : PMC
+--------------------------------------------------------------------------------
+root[].version
+Occurs in : 11 files
+Sample    : 1.0
+--------------------------------------------------------------------------------

@@ -1,0 +1,3355 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260131",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC9184801",
+        "infons": {
+          "license": "CC BY-NC-ND"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1016/j.xpro.2022.101449",
+              "article-id_pii": "S2666-1667(22)00329-X",
+              "article-id_pmc": "PMC9184801",
+              "article-id_publisher-id": "101449",
+              "elocation-id": "101449",
+              "issue": "2",
+              "kwd": "Plant sciences Molecular Biology Protein Biochemistry Protein expression and purification",
+              "license": "This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+              "name_0": "surname:V\u00e9lez-Berm\u00fadez;given-names:Isabel Cristina",
+              "name_1": "surname:Salazar-Henao;given-names:Jorge Enrique",
+              "name_2": "surname:Riera;given-names:Marta",
+              "name_3": "surname:Caparros-Ruiz;given-names:David",
+              "name_4": "surname:Schmidt;given-names:Wolfgang",
+              "section_type": "TITLE",
+              "title": "Subject areas",
+              "type": "front",
+              "volume": "3",
+              "year": "2022"
+            },
+            "text": "Protein and antibody purification followed by immunoprecipitation of MYB and GATA zinc finger-type maize proteins with magnetic beads",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 134,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Summary",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 142,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Co-immunoprecipitation (Co-IP) is a widely used and powerful approach for studying protein-protein interactions in vivo. Here, we describe a protocol for antibody purification and immobilization followed by immunoprecipitation from plant tissue extracts using magnetic beads. The protocol has been used to detect regulators in the Zea mays phenylpropanoid pathway. The protocol is amenable to a variety of downstream assays, including western blotting and mass spectrometry.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 617,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "For complete details on the use and execution of this protocol, please refer to.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 698,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Graphical abstract",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 717,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Highlights",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 728,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Protein expression and purification of MBP fusions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 779,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Affinity purification of antibodies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 815,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Immunoprecipitation from maize cell extracts with magnetic beads",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 880,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Amenable to downstream assays like mass spec and western blot",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 942,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Publisher\u2019s note: Undertaking any experimental protocol requires adherence to local institutional guidelines for laboratory safety and ethics.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1087,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Co-immunoprecipitation (Co-IP) is a widely used and powerful approach for studying protein-protein interactions in vivo. Here, we describe a protocol for antibody purification and immobilization followed by immunoprecipitation from plant tissue extracts using magnetic beads. The protocol has been used to detect regulators in the Zea mays phenylpropanoid pathway. The protocol is amenable to a variety of downstream assays, including western blotting and mass spectrometry.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1562,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Before you begin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1579,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Reagent preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1599,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 2\u20134 h",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1615,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: This protocol has been successfully used for transiently expressed proteins in tobacco and Arabidopsis. Here, we describe the specific steps for maize.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1773,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare LB, 50% glucose, column buffer, the rich broth, and autoclave.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1844,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: The glucose should not be autoclaved for more than 15\u00a0min to avoid degradation and release of toxic substances.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1963,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: We used the pMAL purification system (NEB #E8200S).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2025,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: Inoculate 500\u00a0mL of rich broth for the purification of each protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2101,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare stocks of antibiotics and IPTG.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2141,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: For this protocol we prepared a stock of 50\u00a0mg/mL of Ampicillin, the antibiotics can vary according with the vectors used. The IPTG should be prepared to a stock of 0.1 M. Both reagents can be sterilized with a 0.22\u00a0\u03bcm filter.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2377,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: The antibiotics depend on the selection of the plasmid-encode genes used for the protein expression.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2484,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Streak a single colony of the bacteria carrying the plasmid in a LB\u00a0+ antibiotic plate and incubate for 18\u00a0h at 37\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2605,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The day before the start of the experiment (day 0):",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2657,
+            "infons": {
+              "section_type": "TABLE",
+              "type": "title_1"
+            },
+            "text": "Key resources table",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2677,
+            "infons": {
+              "file": "undtbl14.xml",
+              "id": "undtbl14",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table xmlns:xlink=\"http://www.w3.org/1999/xlink\" frame=\"hsides\" rules=\"groups\"><thead><tr><th>REAGENT or RESOURCE</th><th>SOURCE</th><th>IDENTIFIER</th></tr></thead><tbody><tr><td colspan=\"3\"><bold>Antibodies</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Rabbit polyclonal anti-ZmMYB11. Working dilution: 1:100</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0025\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td>Rabbit polyclonal anti-ZmZML2. Working dilution: 1:100</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0030\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td>ECL Rabbit IgG, HRP-linked whole Ab from donkey</td><td>GE Healthcare</td><td>NA934</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Bacterial and virus strains</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>ECOS\u2122 21 Competent Cells</td><td>Yeastern Biotech</td><td>Cat#FYE207-40VL</td></tr><tr><td>Rosetta\u2122(DE3) Competent Cells</td><td>Novagen</td><td>Cat#70954</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Biological samples</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Maize (<italic>Zea mays</italic>) B73 leaves (9\u00a0days old)</td><td>USDA</td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://npgsweb.ars-grin.gov/gringlobal/search\" id=\"intref0035\">https://npgsweb.ars-grin.gov/gringlobal/search</ext-link></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Chemicals, peptides, and recombinant proteins</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>BD\u00a0Difco\u2122 Dehydrated Culture Media: LB Broth, Miller (Luria-Bertani)</td><td>BD\u00a0Difco</td><td>Cat#BD 244620</td></tr><tr><td>BD\u00a0Difco\u2122 Dehydrated Culture Media: LB Agar, Miller (Luria-Bertani)</td><td>BD\u00a0Difco</td><td>Cat#BD 244520</td></tr><tr><td>D-(+)-Glucose</td><td>Sigma-Aldrich</td><td>Cat#G8270</td></tr><tr><td>Bacto\u2122 Tryptone</td><td>Thermo Fisher Scientific</td><td>Cat#211669</td></tr><tr><td>Yeast Extract</td><td>Merck</td><td>Cat#70161</td></tr><tr><td>Sodium chloride (NaCl)</td><td>Merck</td><td>Cat#7647-14-5</td></tr><tr><td>Ampicillin</td><td>Sigma-Aldrich</td><td>Cat# A9393</td></tr><tr><td>Phenylmethylsulfonyl fluoride (PMSF)</td><td>Merck</td><td>Cat#11359061001</td></tr><tr><td>Isopropyl \u03b2-D-thiogalactoside, Isopropyl \u03b2-D-1-thiogalactopyranoside (IPTG)</td><td>Merck</td><td>Cat#I6758</td></tr><tr><td>cOmplete, EDTA-free protease inhibitor cocktail (1 unit/25\u00d7)</td><td>Roche</td><td>Cat# 11873580001</td></tr><tr><td>Bradford Reagent</td><td>Merck</td><td>Cat#B6916-500ML</td></tr><tr><td>Amylose Resin</td><td>Biolabs</td><td>Cat#E8021S</td></tr><tr><td>D-(+)-Maltose monohydrate</td><td>Sigma-Aldrich</td><td>Cat# M9171</td></tr><tr><td>Trizma\u00ae hydrochloride solution (pH 7.4)</td><td>Sigma-Aldrich</td><td>Cat#T2194-1L</td></tr><tr><td>UltraPure\u2122 1\u00a0M Tris-HCI, pH 8.0</td><td>Invitrogen</td><td>Cat#15568025</td></tr><tr><td>Tris-HCl (pH 6.8)</td><td>Abcam</td><td>Cat#ab286853</td></tr><tr><td>UltraPure\u2122 0.5\u00a0M EDTA, pH 8.0</td><td>Invitrogen</td><td>Cat#15575020</td></tr><tr><td>Nupage 4\u201312 Bis-Tris Gel</td><td>Thermo Fisher Scientific</td><td>Cat#NP0335B0X</td></tr><tr><td>Ponceau S Solution</td><td>Abcam</td><td>Cat#ab270042</td></tr><tr><td>Bovine Serum Albumin (BSA)</td><td>Sigma-Aldrich</td><td>Cat# A2153</td></tr><tr><td>PBS - Phosphate-Buffered Saline (10\u00d7) pH 7.4, RNase-free</td><td>Invitrogen</td><td>Cat# AM9625</td></tr><tr><td>TWEEN\u00ae 20</td><td>Sigma-Aldrich</td><td>Cat#P1379</td></tr><tr><td>Glycine</td><td>Sigma-Aldrich</td><td>Cat#G7126</td></tr><tr><td>Hydrochloric acid</td><td>Sigma-Aldrich</td><td>Cat#320331</td></tr><tr><td>Sodium hydroxide solution</td><td>Sigma-Aldrich</td><td>Cat#2105</td></tr><tr><td>Dynabeads Protein A</td><td>Invitrogen</td><td>Cat#10001D</td></tr><tr><td>MG-132, 10\u00a0mM (1\u00a0mL in DMSO)</td><td>Selleckchem</td><td>Cat#S2619</td></tr><tr><td>DL-Dithiothreitol solution</td><td>Sigma-Aldrich</td><td>Cat#43816</td></tr><tr><td>IGEPAL\u00ae CA-630</td><td>Sigma-Aldrich</td><td>Cat#I8896</td></tr><tr><td>2-Mercaptoethanol</td><td>Sigma-Aldrich</td><td>Cat#M6250</td></tr><tr><td>Glycerol</td><td>Sigma-Aldrich</td><td>Cat#G5516</td></tr><tr><td>Sodium dodecyl sulfate solution, Molecular Biology Grade (10% w/v)</td><td>Promega</td><td>Cat#V6551</td></tr><tr><td>Bromophenol Blue sodium salt</td><td>Sigma-Aldrich</td><td>Cat#B5525</td></tr><tr><td>PageRuler\u2122 Prestained Protein Ladder, 10\u2013180\u00a0kDa</td><td>Thermo Fisher Scientific</td><td>Cat#26616</td></tr><tr><td>NuPAGE\u2122 MES SDS Running Buffer (20\u00d7)</td><td>Thermo Fisher Scientific</td><td>Cat# NP0002</td></tr><tr><td>Methanol</td><td>Merck</td><td>Cat#106009</td></tr><tr><td>Autoclaved distilled water</td><td>n/a</td><td>N/A</td></tr><tr><td>Liquid nitrogen</td><td>n/a</td><td>N/A</td></tr><tr><td>Recombinant ZmMYB11-MBP</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0040\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td>Recombinant ZmZML2-MBP</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0045\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Critical commercial assays</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>pMAL\u2122 Protein Fusion &amp; Purification System</td><td>New England Biolabs</td><td>Cat#E8200S</td></tr><tr><td>Trans-Blot Turbo RTA Mini 0.2\u00a0\u03bcm PVDF Transfer Kit, for 40 blots</td><td>Bio-Rad</td><td>Cat#170-4272</td></tr><tr><td>Dynabeads\u2122 Co-Immunoprecipitation Kit</td><td>Invitrogen</td><td>Cat#14321D</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Deposited data</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Raw and analyzed data</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0050\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Recombinant DNA</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Plasmid: pDONR207</td><td>Invitrogen</td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://www.snapgene.com/resources/plasmid-files/?set=gateway_cloning_vectors&amp;plasmid=pDONR207\" id=\"intref0055\">https://www.snapgene.com/resources/plasmid-files/?set=gateway_cloning_vectors&amp;plasmid=pDONR207</ext-link></td></tr><tr><td>Plasmid: pDESTTH1</td><td><xref rid=\"bib4\" ref-type=\"bibr\">Hammarstr\u00f6m et\u00a0al., 2002</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2373440/\" id=\"intref0060\">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2373440/</ext-link></td></tr><tr><td>Full-length cDNA encoding ZmMYB11</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0065\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td>Full-length cDNA encoding ZmZML2</td><td><xref rid=\"bib5\" ref-type=\"bibr\">V\u00e9lez-Berm\u00fadez et\u00a0al., 2015</xref></td><td><ext-link ext-link-type=\"uri\" xlink:href=\"https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\" id=\"intref0070\">https://academic.oup.com/plcell/article/27/11/3245/6096690?login=false</ext-link></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Other</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Safe lock tubes 2.0\u00a0mL</td><td>Eppendorf</td><td>Cat#30120094</td></tr><tr><td>Eppendorf\u00ae\u00a0LoBind microcentrifuge tubes</td><td>Merck</td><td>Cat#EP0030108302-100EA</td></tr><tr><td>Amicon\u00ae\u00a0Ultra-4 centrifugal filter unit</td><td>Millipore</td><td>Cat#UFC805024</td></tr><tr><td>Pipette filter tips, 10\u00a0\u03bcL</td><td>Labcon</td><td>Cat# 1051-800-000-9</td></tr><tr><td>Pipette filter tips, 200\u00a0\u03bcL</td><td>Labcon</td><td>Cat# 1059-800-000-9</td></tr><tr><td>Pipette filter tips, 1000\u00a0\u03bcL</td><td>Labcon</td><td>Cat# 1097-965-008-9</td></tr><tr><td>Eppendorf centrifuge</td><td>Eppendorf</td><td>Cat#5417R</td></tr><tr><td>Trans-Blot Turbo Transfer System</td><td>Bio-Rad</td><td>Cat#1704150</td></tr><tr><td>Econo-Pac chromatography columns</td><td>Bio-Rad</td><td>Cat#732-1010</td></tr><tr><td>Sonicator Ultrasonic Processor</td><td>Misonix, Inc.</td><td>Cat# S-4000</td></tr><tr><td>PowerWave XS2, microplate spectrophotometer</td><td>Agilent Technologies</td><td>N/A</td></tr><tr><td>MF-Millipore\u00ae\u00a0membrane filter, pore size 0.22\u00a0\u03bcm</td><td>Millipore</td><td>Cat#GSWP04700</td></tr><tr><td>Mini gel tank</td><td>Invitrogen</td><td>Cat#A25977</td></tr><tr><td>BioVoltTM power supply</td><td>BioProducts</td><td>Cat#SBE 250</td></tr><tr><td>Cold room</td><td>N/A</td><td>N/A</td></tr><tr><td>Mini heating dry bath incubator, MD-MINI</td><td>Ms major science</td><td>N/A</td></tr><tr><td>DynaMag\u2122-2 magnet</td><td>Invitrogen</td><td>Cat#12321D</td></tr><tr><td>Vortex-Genie 2</td><td>Scientific Industries, Inc.</td><td>Cat#SI-0236</td></tr><tr><td>ELMI Intelli-Mixer\u2122 RM-2L</td><td>ELMI</td><td>N/A</td></tr></tbody></table>\n"
+            },
+            "text": "REAGENT or RESOURCE\tSOURCE\tIDENTIFIER\t \tAntibodies\t \t\t \tRabbit polyclonal anti-ZmMYB11. Working dilution: 1:100\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \tRabbit polyclonal anti-ZmZML2. Working dilution: 1:100\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \tECL Rabbit IgG, HRP-linked whole Ab from donkey\tGE Healthcare\tNA934\t \t\t \tBacterial and virus strains\t \t\t \tECOS\u2122 21 Competent Cells\tYeastern Biotech\tCat#FYE207-40VL\t \tRosetta\u2122(DE3) Competent Cells\tNovagen\tCat#70954\t \t\t \tBiological samples\t \t\t \tMaize (Zea mays) B73 leaves (9\u00a0days old)\tUSDA\thttps://npgsweb.ars-grin.gov/gringlobal/search\t \t\t \tChemicals, peptides, and recombinant proteins\t \t\t \tBD\u00a0Difco\u2122 Dehydrated Culture Media: LB Broth, Miller (Luria-Bertani)\tBD\u00a0Difco\tCat#BD 244620\t \tBD\u00a0Difco\u2122 Dehydrated Culture Media: LB Agar, Miller (Luria-Bertani)\tBD\u00a0Difco\tCat#BD 244520\t \tD-(+)-Glucose\tSigma-Aldrich\tCat#G8270\t \tBacto\u2122 Tryptone\tThermo Fisher Scientific\tCat#211669\t \tYeast Extract\tMerck\tCat#70161\t \tSodium chloride (NaCl)\tMerck\tCat#7647-14-5\t \tAmpicillin\tSigma-Aldrich\tCat# A9393\t \tPhenylmethylsulfonyl fluoride (PMSF)\tMerck\tCat#11359061001\t \tIsopropyl \u03b2-D-thiogalactoside, Isopropyl \u03b2-D-1-thiogalactopyranoside (IPTG)\tMerck\tCat#I6758\t \tcOmplete, EDTA-free protease inhibitor cocktail (1 unit/25\u00d7)\tRoche\tCat# 11873580001\t \tBradford Reagent\tMerck\tCat#B6916-500ML\t \tAmylose Resin\tBiolabs\tCat#E8021S\t \tD-(+)-Maltose monohydrate\tSigma-Aldrich\tCat# M9171\t \tTrizma\u00ae hydrochloride solution (pH 7.4)\tSigma-Aldrich\tCat#T2194-1L\t \tUltraPure\u2122 1\u00a0M Tris-HCI, pH 8.0\tInvitrogen\tCat#15568025\t \tTris-HCl (pH 6.8)\tAbcam\tCat#ab286853\t \tUltraPure\u2122 0.5\u00a0M EDTA, pH 8.0\tInvitrogen\tCat#15575020\t \tNupage 4\u201312 Bis-Tris Gel\tThermo Fisher Scientific\tCat#NP0335B0X\t \tPonceau S Solution\tAbcam\tCat#ab270042\t \tBovine Serum Albumin (BSA)\tSigma-Aldrich\tCat# A2153\t \tPBS - Phosphate-Buffered Saline (10\u00d7) pH 7.4, RNase-free\tInvitrogen\tCat# AM9625\t \tTWEEN\u00ae 20\tSigma-Aldrich\tCat#P1379\t \tGlycine\tSigma-Aldrich\tCat#G7126\t \tHydrochloric acid\tSigma-Aldrich\tCat#320331\t \tSodium hydroxide solution\tSigma-Aldrich\tCat#2105\t \tDynabeads Protein A\tInvitrogen\tCat#10001D\t \tMG-132, 10\u00a0mM (1\u00a0mL in DMSO)\tSelleckchem\tCat#S2619\t \tDL-Dithiothreitol solution\tSigma-Aldrich\tCat#43816\t \tIGEPAL\u00ae CA-630\tSigma-Aldrich\tCat#I8896\t \t2-Mercaptoethanol\tSigma-Aldrich\tCat#M6250\t \tGlycerol\tSigma-Aldrich\tCat#G5516\t \tSodium dodecyl sulfate solution, Molecular Biology Grade (10% w/v)\tPromega\tCat#V6551\t \tBromophenol Blue sodium salt\tSigma-Aldrich\tCat#B5525\t \tPageRuler\u2122 Prestained Protein Ladder, 10\u2013180\u00a0kDa\tThermo Fisher Scientific\tCat#26616\t \tNuPAGE\u2122 MES SDS Running Buffer (20\u00d7)\tThermo Fisher Scientific\tCat# NP0002\t \tMethanol\tMerck\tCat#106009\t \tAutoclaved distilled water\tn/a\tN/A\t \tLiquid nitrogen\tn/a\tN/A\t \tRecombinant ZmMYB11-MBP\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \tRecombinant ZmZML2-MBP\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \t\t \tCritical commercial assays\t \t\t \tpMAL\u2122 Protein Fusion & Purification System\tNew England Biolabs\tCat#E8200S\t \tTrans-Blot Turbo RTA Mini 0.2\u00a0\u03bcm PVDF Transfer Kit, for 40 blots\tBio-Rad\tCat#170-4272\t \tDynabeads\u2122 Co-Immunoprecipitation Kit\tInvitrogen\tCat#14321D\t \t\t \tDeposited data\t \t\t \tRaw and analyzed data\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \t\t \tRecombinant DNA\t \t\t \tPlasmid: pDONR207\tInvitrogen\thttps://www.snapgene.com/resources/plasmid-files/?set=gateway_cloning_vectors&plasmid=pDONR207\t \tPlasmid: pDESTTH1\t\thttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC2373440/\t \tFull-length cDNA encoding ZmMYB11\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \tFull-length cDNA encoding ZmZML2\t\thttps://academic.oup.com/plcell/article/27/11/3245/6096690?login=false\t \t\t \tOther\t \t\t \tSafe lock tubes 2.0\u00a0mL\tEppendorf\tCat#30120094\t \tEppendorf\u00ae\u00a0LoBind microcentrifuge tubes\tMerck\tCat#EP0030108302-100EA\t \tAmicon\u00ae\u00a0Ultra-4 centrifugal filter unit\tMillipore\tCat#UFC805024\t \tPipette filter tips, 10\u00a0\u03bcL\tLabcon\tCat# 1051-800-000-9\t \tPipette filter tips, 200\u00a0\u03bcL\tLabcon\tCat# 1059-800-000-9\t \tPipette filter tips, 1000\u00a0\u03bcL\tLabcon\tCat# 1097-965-008-9\t \tEppendorf centrifuge\tEppendorf\tCat#5417R\t \tTrans-Blot Turbo Transfer System\tBio-Rad\tCat#1704150\t \tEcono-Pac chromatography columns\tBio-Rad\tCat#732-1010\t \tSonicator Ultrasonic Processor\tMisonix, Inc.\tCat# S-4000\t \tPowerWave XS2, microplate spectrophotometer\tAgilent Technologies\tN/A\t \tMF-Millipore\u00ae\u00a0membrane filter, pore size 0.22\u00a0\u03bcm\tMillipore\tCat#GSWP04700\t \tMini gel tank\tInvitrogen\tCat#A25977\t \tBioVoltTM power supply\tBioProducts\tCat#SBE 250\t \tCold room\tN/A\tN/A\t \tMini heating dry bath incubator, MD-MINI\tMs major science\tN/A\t \tDynaMag\u2122-2 magnet\tInvitrogen\tCat#12321D\t \tVortex-Genie 2\tScientific Industries, Inc.\tCat#SI-0236\t \tELMI Intelli-Mixer\u2122 RM-2L\tELMI\tN/A\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7562,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Materials and equipment",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7586,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: We suggest using molecular biology grade reagents and to autoclave and filter all the following buffers.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7697,
+            "infons": {
+              "file": "undtbl1.xml",
+              "id": "undtbl1",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Rich medium, glucose and ampicillin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7733,
+            "infons": {
+              "file": "undtbl1.xml",
+              "id": "undtbl1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Tryptone</td><td>1%</td><td>10 g</td></tr><tr><td>Yeast extract</td><td>0.5%</td><td>5 g</td></tr><tr><td>NaCl</td><td>0.5%</td><td>5 g</td></tr><tr><td>Glucose</td><td>0.2%</td><td>2 g</td></tr><tr><td>ddH2O</td><td>N/A</td><td>999\u00a0mL</td></tr><tr><td>Ampicillin (Stock 100\u00a0\u03bcg/mL)</td><td>100\u00a0\u03bcg/mL</td><td>1\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>1 L</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTryptone\t1%\t10 g\t \tYeast extract\t0.5%\t5 g\t \tNaCl\t0.5%\t5 g\t \tGlucose\t0.2%\t2 g\t \tddH2O\tN/A\t999\u00a0mL\t \tAmpicillin (Stock 100\u00a0\u03bcg/mL)\t100\u00a0\u03bcg/mL\t1\u00a0mL\t \tTotal\tN/A\t1 L\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7937,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Adjust the pH to 5.8 using sodium hydroxide (NaOH). Autoclave for 15\u00a0min and add the ampicillin just before inoculation with 5\u00a0mL culture.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8084,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Sodium hydroxide (NaOH) is a base and caustic substance. It is highly recommended to wear protecting gloves, clothing, eye, and face protection.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8239,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Prepare immediately before use, cOmplete, EDTA-free protease inhibitor cocktail dilute to 1\u00d7 and 1\u00a0M Maltose.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8357,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Column buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8371,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Tris-HCl, pH 7.4 (Stock 1 M)</td><td>20\u00a0mM</td><td>20\u00a0mL</td></tr><tr><td>NaCl</td><td>200\u00a0mM</td><td>11.7 g</td></tr><tr><td>EDTA (Stock 0.5 M)</td><td>1\u00a0mM</td><td>2\u00a0mL</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>Up to 1 L</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>1 L</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTris-HCl, pH 7.4 (Stock 1 M)\t20\u00a0mM\t20\u00a0mL\t \tNaCl\t200\u00a0mM\t11.7 g\t \tEDTA (Stock 0.5 M)\t1\u00a0mM\t2\u00a0mL\t \tddH2O sterile\tN/A\tUp to 1 L\t \tTotal\tN/A\t1 L\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8555,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Sterilize with a 0.22\u00a0\u03bcm filter.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8596,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Elution buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8611,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Maltose (Stock 1 M)</td><td>10\u00a0mM</td><td>1\u00a0mL</td></tr><tr><td>Column buffer</td><td>N/A</td><td>99\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>100\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tMaltose (Stock 1 M)\t10\u00a0mM\t1\u00a0mL\t \tColumn buffer\tN/A\t99\u00a0mL\t \tTotal\tN/A\t100\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8731,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Prepare immediately before use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8769,
+            "infons": {
+              "file": "undtbl4.xml",
+              "id": "undtbl4",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "NuPAGE\u2122 MES SDS running buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8802,
+            "infons": {
+              "file": "undtbl4.xml",
+              "id": "undtbl4",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>NuPAGE\u2122 MES SDS running buffer (20\u00d7)</td><td>1\u00a0\u00d7</td><td>50\u00a0mL</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>950\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>1 L</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tNuPAGE\u2122 MES SDS running buffer (20\u00d7)\t1\u00a0\u00d7\t50\u00a0mL\t \tddH2O sterile\tN/A\t950\u00a0mL\t \tTotal\tN/A\t1 L\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8939,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Prepare immediately before use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8977,
+            "infons": {
+              "file": "undtbl5.xml",
+              "id": "undtbl5",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Transfer buffer BIO-RAD",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9001,
+            "infons": {
+              "file": "undtbl5.xml",
+              "id": "undtbl5",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Transfer buffer BIO-RAD (5\u00d7)</td><td>1\u00a0\u00d7</td><td>100\u00a0mL</td></tr><tr><td>Methanol</td><td>N/A</td><td>100\u00a0mL</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>300\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>500\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTransfer buffer BIO-RAD (5\u00d7)\t1\u00a0\u00d7\t100\u00a0mL\t \tMethanol\tN/A\t100\u00a0mL\t \tddH2O sterile\tN/A\t300\u00a0mL\t \tTotal\tN/A\t500\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9156,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Prepare immediately before use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9194,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Methanol is a wood alcohol highly flammable and toxic. Avoid contact with skin and eyes. Avoid inhalation of vapor and keep away from sources of ignition.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9359,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: For the affinity purification of antibodies, prepare PBS - Phosphate-buffered saline 1\u00d7\u00a0+ 0.1% TWEEN\u00ae 20 and a 0.2\u00a0M of glycine solution adjusted to pH 2.6 with HCl and sterilize with a 0.22\u00a0\u03bcm filter. The 5% bovine serum albumin solution should be freshly made and keeping at 4\u00b0C until use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9664,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Glycine is a proteinogenic amino acid that may cause irritation. Avoid contact with eyes, skin, and clothing.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9784,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Hydrochloric acid also known as muriatic acid, is a corrosive substance and toxic if inhaled. Handle the reagent while under a fume hood, wear a chemical-resistant apron, gloves, and goggles.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9986,
+            "infons": {
+              "file": "undtbl6.xml",
+              "id": "undtbl6",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Washing buffer Dynabeads",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10011,
+            "infons": {
+              "file": "undtbl6.xml",
+              "id": "undtbl6",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>PBS - Phosphate-buffered saline (10\u00d7)</td><td>0.2 M</td><td>10\u00a0mL</td></tr><tr><td>Phenylmethylsulfonyl fluoride (PMSF, Stock 100\u00a0mM)</td><td>1\u00a0mM</td><td>1\u00a0mL</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>Up to 89\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>100\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tPBS - Phosphate-buffered saline (10\u00d7)\t0.2 M\t10\u00a0mL\t \tPhenylmethylsulfonyl fluoride (PMSF, Stock 100\u00a0mM)\t1\u00a0mM\t1\u00a0mL\t \tddH2O sterile\tN/A\tUp to 89\u00a0mL\t \tTotal\tN/A\t100\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10222,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Phenylmethanesulfonyl fluoride is a serine protease inhibitor that can cause acute oral toxicity, skin, and eye irritation. It is recommended to wear protective gloves, googles, clothing, and face protection.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10441,
+            "infons": {
+              "file": "undtbl7.xml",
+              "id": "undtbl7",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "NaCl Solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10455,
+            "infons": {
+              "file": "undtbl7.xml",
+              "id": "undtbl7",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>NaCl</td><td>5 M</td><td>5.85 g</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>Up to 100\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>100\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tNaCl\t5 M\t5.85 g\t \tddH2O sterile\tN/A\tUp to 100\u00a0mL\t \tTotal\tN/A\t100\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10565,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Sterilize with a 0.22\u00a0\u03bcm filter.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10606,
+            "infons": {
+              "file": "undtbl8.xml",
+              "id": "undtbl8",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Extraction buffer (Option A)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10635,
+            "infons": {
+              "file": "undtbl8.xml",
+              "id": "undtbl8",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>IP buffer (Invitrogen Co-IP kit, 10\u00d7)</td><td>1\u00a0\u00d7</td><td>10\u00a0mL</td></tr><tr><td>NaCl</td><td>100\u00a0mM</td><td>0.2925 g</td></tr><tr><td>DL-dithiothreitol (Stock 1 M)</td><td>2\u00a0mM</td><td>0.1\u00a0mL</td></tr><tr><td>MG132 (10\u00a0mM)</td><td>50\u00a0\u03bcM</td><td>0.25\u00a0mL</td></tr><tr><td>cOmplete, EDTA-free protease inhibitor cocktail</td><td>2\u00a0\u00d7</td><td>2 tablets</td></tr><tr><td>Phenylmethylsulfonyl fluoride (PMSF, Stock 100\u00a0mM)</td><td>1\u00a0mM</td><td>0.5\u00a0mL</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>39.15\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>50\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tIP buffer (Invitrogen Co-IP kit, 10\u00d7)\t1\u00a0\u00d7\t10\u00a0mL\t \tNaCl\t100\u00a0mM\t0.2925 g\t \tDL-dithiothreitol (Stock 1 M)\t2\u00a0mM\t0.1\u00a0mL\t \tMG132 (10\u00a0mM)\t50\u00a0\u03bcM\t0.25\u00a0mL\t \tcOmplete, EDTA-free protease inhibitor cocktail\t2\u00a0\u00d7\t2 tablets\t \tPhenylmethylsulfonyl fluoride (PMSF, Stock 100\u00a0mM)\t1\u00a0mM\t0.5\u00a0mL\t \tddH2O sterile\tN/A\t39.15\u00a0mL\t \tTotal\tN/A\t50\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11014,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: DL-dithiothreitol (DTT) is a reducing agent that can cause skin, eye and respiratory irritation. It is advised to wear appropriate protective equipment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11177,
+            "infons": {
+              "file": "undtbl9.xml",
+              "id": "undtbl9",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Extraction buffer (Option B)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11206,
+            "infons": {
+              "file": "undtbl9.xml",
+              "id": "undtbl9",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Tris-HCl, pH 7.4 (Stock 1 M)</td><td>50\u00a0mM</td><td>2.5\u00a0mL</td></tr><tr><td>NaCl (Stock 5 M)</td><td>150\u00a0mM</td><td>1.5\u00a0mL</td></tr><tr><td>IGEPAL-CA-630</td><td>0.75%</td><td>0.375\u00a0mL</td></tr><tr><td>MG132 (10\u00a0mM)</td><td>50\u00a0\u03bcM</td><td>0.25\u00a0mL</td></tr><tr><td>cOmplete, EDTA-free protease inhibitor cocktail</td><td>2\u00a0\u00d7</td><td>2 tablets</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>45.375\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>50\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTris-HCl, pH 7.4 (Stock 1 M)\t50\u00a0mM\t2.5\u00a0mL\t \tNaCl (Stock 5 M)\t150\u00a0mM\t1.5\u00a0mL\t \tIGEPAL-CA-630\t0.75%\t0.375\u00a0mL\t \tMG132 (10\u00a0mM)\t50\u00a0\u03bcM\t0.25\u00a0mL\t \tcOmplete, EDTA-free protease inhibitor cocktail\t2\u00a0\u00d7\t2 tablets\t \tddH2O sterile\tN/A\t45.375\u00a0mL\t \tTotal\tN/A\t50\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11507,
+            "infons": {
+              "file": "undtbl10.xml",
+              "id": "undtbl10",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Washing buffer 1",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11524,
+            "infons": {
+              "file": "undtbl10.xml",
+              "id": "undtbl10",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Tris-HCl, pH 7.4 (Stock 1 M)</td><td>50\u00a0mM</td><td>2.5\u00a0mL</td></tr><tr><td>NaCl (Stock 5 M)</td><td>150\u00a0mM</td><td>1.5\u00a0mL</td></tr><tr><td>IGEPAL-CA-630</td><td>0.25%</td><td>0.125\u00a0mL</td></tr><tr><td>MG132 (10\u00a0mM)</td><td>50\u00a0\u03bcM</td><td>0.25\u00a0mL</td></tr><tr><td>cOmplete, EDTA-free protease inhibitor cocktail</td><td>2\u00a0\u00d7</td><td>2 tablets</td></tr><tr><td>ddH2O sterile</td><td>N/A</td><td>43.125\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>50\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTris-HCl, pH 7.4 (Stock 1 M)\t50\u00a0mM\t2.5\u00a0mL\t \tNaCl (Stock 5 M)\t150\u00a0mM\t1.5\u00a0mL\t \tIGEPAL-CA-630\t0.25%\t0.125\u00a0mL\t \tMG132 (10\u00a0mM)\t50\u00a0\u03bcM\t0.25\u00a0mL\t \tcOmplete, EDTA-free protease inhibitor cocktail\t2\u00a0\u00d7\t2 tablets\t \tddH2O sterile\tN/A\t43.125\u00a0mL\t \tTotal\tN/A\t50\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11825,
+            "infons": {
+              "file": "undtbl11.xml",
+              "id": "undtbl11",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Washing buffer 2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11842,
+            "infons": {
+              "file": "undtbl11.xml",
+              "id": "undtbl11",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Tris-HCl, pH 7.4 (Stock 1 M)</td><td>20\u00a0mM</td><td>1\u00a0mL</td></tr><tr><td>ddH<sub>2</sub>O sterile</td><td>N/A</td><td>49\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>50\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTris-HCl, pH 7.4 (Stock 1 M)\t20\u00a0mM\t1\u00a0mL\t \tddH2O sterile\tN/A\t49\u00a0mL\t \tTotal\tN/A\t50\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11970,
+            "infons": {
+              "file": "undtbl12.xml",
+              "id": "undtbl12",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "1.5\u00d7 Sample buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11990,
+            "infons": {
+              "file": "undtbl12.xml",
+              "id": "undtbl12",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>Tris-HCl, pH 6.8 (Stock 1 M)</td><td>62.5\u00a0mM</td><td>3.125\u00a0mL</td></tr><tr><td>2-Mercaptoethanol (14.3\u00a0M)</td><td>2\u00a0mM</td><td>0.00699\u00a0mL</td></tr><tr><td>Glycerol</td><td>10%</td><td>5\u00a0mL</td></tr><tr><td>Sodium dodecyl sulfate solution, molecular biology grade (10% w/v)</td><td>2%</td><td>10\u00a0mL</td></tr><tr><td>Bromophenol Blue sodium salt</td><td>0.01%</td><td>0.005 g</td></tr><tr><td>ddH<sub>2</sub>O sterile</td><td>N/A</td><td>31.868\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>50\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tTris-HCl, pH 6.8 (Stock 1 M)\t62.5\u00a0mM\t3.125\u00a0mL\t \t2-Mercaptoethanol (14.3\u00a0M)\t2\u00a0mM\t0.00699\u00a0mL\t \tGlycerol\t10%\t5\u00a0mL\t \tSodium dodecyl sulfate solution, molecular biology grade (10% w/v)\t2%\t10\u00a0mL\t \tBromophenol Blue sodium salt\t0.01%\t0.005 g\t \tddH2O sterile\tN/A\t31.868\u00a0mL\t \tTotal\tN/A\t50\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12321,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: 2-Mercaptoethanol is very toxic; wear protective gloves, clothing, eye, and face protection, and manipulate the reagent as well the buffer under a chemical hood.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12493,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Sodium dodecyl sulfate (SDS) is an organic compound that can cause skin, eye, and respiratory irritation. Avoid inhalation of dusts, substance contact, and keep away from heat and sources of ignition.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12704,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Step-by-step method details",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12732,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Protein expression and purification\u20143\u00a0days",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12778,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This first part of the protocol is an optimization of the pMAL\u2122 Protein Fusion & Purification System protocol (NEB #E8200S). pMAL is one of the most used systems for the purification of fusion proteins. An advantage of this method is the fact that maltose-binding protein (MBP) binds to a positively charged resin at pH 5.5, where most other proteins do not bind. Moreover, the MBP-fusion protein can be purified in a one-step MBP affinity purification with high quality. This step is critical since the resultant purified protein will be used for the second step of this protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13362,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Pre-culture",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13374,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 10\u00a0min; day 1",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13397,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: For this protocol we used the pDESTH1 vector (Ampicillin resistant).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13472,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 5\u00a0mL LB medium, 0.2% glucose, and 10\u00a0\u03bcL Ampicillin (stock 50\u00a0mg/ mL) to a culture tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13568,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Inoculate with a single bacterial colony from the agar plate (from day 0).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13643,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Culture at 37\u00b0C and shake for 16 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13680,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The LB medium can be stored at 20\u00b0C\u201325\u00b0C for 1\u00a0month. 50% glucose can be stored at 4\u00b0C for 6\u00a0months and Ampicillin should be store at -20 for up to 6\u00a0months.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13852,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Protein induction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13870,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 5\u20136 h; day 2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13893,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In an Erlenmeyer flask, inoculate 500\u00a0mL of rich medium glucose (0.2%) and Ampicillin (100\u00a0\u03bcg/ mL) with 5\u00a0mL of a culture of cells grown for 16\u00a0h containing the fusion plasmid. Mix well and measure the starting OD of the culture.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14128,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The rich medium can be stored at 20\u00b0C\u201325\u00b0C for up to 1\u00a0month.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14201,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Glucose is necessary in the growth medium to repress the maltose genes on the chromosome of the E. coli host, one of which is an amylase that can degrade the amylose on the affinity resin.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14396,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "After 2 h, measure the optical density (OD) of the culture A600 \u223c 0.5 (2\u00a0\u00d7\u00a0108 cells/mL), add IPTG to a final concentration of 1\u00a0mM, and incubate the culture at 37\u00b0C for 3 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14578,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: IPTG can be stored at \u221220\u00b0C in dark for up to 9\u00a0months.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14644,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The time and temperature until the OD of the culture reach an optical density of 0.5 can vary with the host strain and the stability of the protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14799,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Divide the induced culture to two 500\u00a0mL polypropylene bottles (e.g., Beckman Coulter), centrifuge the culture at 4,000\u00a0\u00d7\u00a0g for 20\u00a0min at 4\u00b0C, discard the supernatant, resuspend the pellets in 25\u00a0mL column buffer (500\u00a0mL of culture), and freeze the sample for 16\u00a0h at \u221220\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15086,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: To avoid degradation of the protein, add 0.1\u00a0mM PMSF (phenyl methylsulfonyl fluoride) and protease inhibitor cocktail (1\u00d7). Harvest the cells quickly and keep them chilled.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15271,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: PMSF can be stored at \u221220\u00b0C in dark; it should be stable for at least two years. The column buffer can be stored at 4\u00b0C for up to 6\u00a0months.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15422,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pause point: The resuspended pellet can be stored at \u221220\u00b0C for up to one month.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15505,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Protein purification",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15526,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 5\u20136 h; day 3",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15549,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Thaw the sample in cold water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15580,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the sample to a 50\u00a0mL Nalgene centrifuge tube, place in an ice bath, and sonicate in short pulses of 15 s.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15697,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The sonication program parameters used were: amplitude: 37, process time: 2:00\u00a0min, pulse on: 0:15 s, pulse off: 0:15 s, temperature monitoring and shutdown: 115\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15870,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Keep the samples on ice to avoid degradation of the protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15937,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge the sample at 20,000\u00a0\u00d7\u00a0g for 20\u00a0min at 4\u00b0C, keep the supernatant (crude extract), and dilute the crude extract 1:2 with column buffer (total\u00a0= 50\u00a0mL).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16106,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: It is important to add 0.1\u00a0mM of PMSF (phenyl methylsulfonyl fluoride) and protease inhibitor cocktail (1\u00d7) to avoid degradation of the protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16259,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer 3\u00a0mL of amylose resin to a 1.5\u00a0\u00d7\u00a012\u00a0cm polypropylene column.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16334,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The binding capacity of the amylose resin is 2\u20133\u00a0mg fusion protein/mL bed volume.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16425,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the column five times with 15\u00a0mL column buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16479,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Load the diluted crude extract at a flow rate of no more than 1.87\u00a0mL/min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16555,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The flow rate should be 1.87\u00a0mL/minute for a 1.5\u00a0cm column ([50\u00a0\u00d7\u00a0(1.5)2] mL/hour).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16650,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the column with 36\u00a0mL of column buffer at a flow rate of no more than 3.75\u00a0mL/min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16740,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The flow rate should be 3.75\u00a0mL/minute for a 1.5\u00a0cm column ([100\u00a0\u00d7\u00a0(1.5)2] mL/hour).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16836,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Elute the fusion protein with column buffer\u00a0+ 10\u00a0mM maltose and collect 15 fractions of 500\u00a0\u03bcL each.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16941,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The elution buffer (column buffer\u00a0+ 10\u00a0mM maltose) should be prepared fresh.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17026,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The maltose solution can be stored at 4\u00b0C for 3\u00a0days; for long-term storage (6\u00a0months), stock solutions should be stored at \u221220\u00b0C. It is recommended that the maltose solution is prepared and used at the same day.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17251,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Recombinant CPC-MBP fusion protein purification",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17299,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "The figure shows an example of protein purification using the protocol described here. Fractions were analyzed by SDS\u2013PAGE (MW molecular weight markers). E; elution fractions.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17477,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Run 15\u00a0\u03bcL of each elution in an acrylamide gel and quantify using Bradford protein assay, the fractions containing the purified protein (Figure\u00a01).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17628,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "If the concentration is lower than desired, pool the protein-containing fractions and concentrate to about 1\u00a0mg/mL using an Amicon Ultra-0.5 centrifugal filter unit.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17795,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The pore size of the Amicon Ultra centrifugal filter should be selected according to the molecular weight of the purified protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17932,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Immuno-detection of purified ZML2, ZML1-MBP, ZML2-MBP, and MBP proteins using purified antibodies raised against MBP",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18049,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "To validate the quality of the purified protein, three different dilutions (50, 40 and 30\u00a0ng) of two MBP fusion proteins (ZML1-MBP and ZML2-MBP) and MBP alone as a control were loaded in a gel and a western blot was performed using antibodies raised against MBP. The red arrows indicate the presence of the proteins. Adapted from.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18381,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Perform a western blot using 5\u00a0\u03bcg of purified protein to check the quality. A representative western blot is shown in Figure\u00a02.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18512,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pause point: The purified protein can be stored for 1\u00a0day on ice at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18587,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Affinity purification of antibodies\u20142\u00a0days",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18633,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 10\u00a0min; day 4",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18656,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Take 800\u00a0\u03bcg of the purified protein and run on an SDS-PAGE gel.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18722,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: This protocol is an optimization of the protocol provided by Agrisera (https://www.agrisera.com/en/info/affinity-purification-of-antibodies-low-amount-of-antigen-available.html).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18907,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: We suggest using Nupage 4\u201312 Bis-Tris gel 1.5\u00a0mm\u00a0\u00d7\u00a010 wells (Invitrogen, NP0335B0X) and a run time of 38\u00a0min. The sample can be loaded into the lanes 1\u20138. Keep two lanes empty and use the last lane for the protein marker (Figure\u00a03A).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19157,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This second part of the protocol is critical for a successful immunoprecipitation assay. Currently, different protocols for affinity purification of antibodies are available. Here, we offer an inexpensive and accurate method to obtain a pure and intact antibody for the IP experiment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19442,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The BIO-RAD transfer buffer should be stored at 4\u00b0C before use for at least 30\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19534,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: This protocol can be use when the amount of purified protein is at least 230\u00a0\u03bcg.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19623,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the protein onto a membrane.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19661,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: We use the Bio-Rad Trans-Blot Turbo Transfer System. Standard SD protocol, 30\u00a0min, and up to 1.0 A; 25 V.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19774,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Stain the membrane with Ponceau S (Figure\u00a03B).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19822,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Locate the size corresponding to your protein, cut out the band, and mark the protein side (Figure\u00a03C).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19927,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "De-stain the strip with 1\u00d7 PBS-Tween 0.1% and block with 5% BSA (fatty acid-free) in 10\u00a0mL 1\u00d7 PBS for 1\u00a0h at 25\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20047,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: PBS 1\u00d7 can be stored at 20\u00b0C\u201325\u00b0C for up to 1 year. BSA should be prepared immediately before use and stored at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20176,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash (by shaking) the strip 5 times with 10\u00a0mL 1\u00d7 PBS-Tween 0.1%.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20244,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the strip with the antibody serum for 16\u00a0h at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20306,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Since in our case the specific antibody constitutes 1%\u201310% of the total antibody pool, we have used at least 5\u00a0mL of the antibody (if the concentration of the antibody is \u223c1\u00a0mg/mL) and 1\u00a0mg of the antigen (purified protein).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20544,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: 1\u00a0mg of purified protein can theoretically bind around 0.5\u20132\u00a0mg of the specific antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20644,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Since the antibodies have been produced in rabbit, this step is required to obtain a clean antibody for the immunoprecipitation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20779,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove the serum.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20797,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: We suggest storing the antibody at \u221220\u00b0C until validation of the purified antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20890,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the strip twice with 10\u00a0mL 1\u00d7 PBS-Tween 0.1% during 5\u00a0min each time.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20967,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the strip twice with 10\u00a0mL 1\u00d7 PBS during 5\u00a0min each time.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21033,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Measure the last wash with 1\u00d7 PBS spectrophotometrically at A280 to make sure that the optical density it is below 0.1.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21160,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Collect 11 elutions of the purified antibody bound to the strip with 0.2\u00a0M glycine pH 2.6 in 1.5\u00a0mL Eppendorf tubes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21279,
+            "infons": {
+              "file": "undtbl13.xml",
+              "id": "undtbl13",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Elution</th><th>0.2\u00a0M glycine pH 2.6</th><th>1\u00a0M Tris pH 8.0</th><th>Incubation time (minutes)</th></tr></thead><tbody><tr><td>E1</td><td>200\u00a0\u03bcL</td><td>60\u00a0\u03bcL</td><td>15</td></tr><tr><td>E2</td><td>320\u00a0\u03bcL</td><td>96\u00a0\u03bcL</td><td>30</td></tr><tr><td>E3</td><td>200\u00a0\u03bcL</td><td>60\u00a0\u03bcL</td><td>10</td></tr><tr><td>E4</td><td>200\u00a0\u03bcL</td><td>60\u00a0\u03bcL</td><td>10</td></tr><tr><td>E5</td><td>290\u00a0\u03bcL</td><td>87\u00a0\u03bcL</td><td>10</td></tr><tr><td>E6</td><td>385\u00a0\u03bcL</td><td>115.5\u00a0\u03bcL</td><td>10</td></tr><tr><td>E7</td><td>400\u00a0\u03bcL</td><td>120\u00a0\u03bcL</td><td>10</td></tr><tr><td>E8</td><td>405\u00a0\u03bcL</td><td>121.5\u00a0\u03bcL</td><td>10</td></tr><tr><td>E9</td><td>1270\u00a0\u03bcL</td><td>381\u00a0\u03bcL</td><td>10</td></tr><tr><td>E10</td><td>990\u00a0\u03bcL</td><td>297\u00a0\u03bcL</td><td>10</td></tr><tr><td>E11</td><td>1000\u00a0\u03bcL</td><td>300\u00a0\u03bcL</td><td>10</td></tr></tbody></table>\n"
+            },
+            "text": "Elution\t0.2\u00a0M glycine pH 2.6\t1\u00a0M Tris pH 8.0\tIncubation time (minutes)\t \tE1\t200\u00a0\u03bcL\t60\u00a0\u03bcL\t15\t \tE2\t320\u00a0\u03bcL\t96\u00a0\u03bcL\t30\t \tE3\t200\u00a0\u03bcL\t60\u00a0\u03bcL\t10\t \tE4\t200\u00a0\u03bcL\t60\u00a0\u03bcL\t10\t \tE5\t290\u00a0\u03bcL\t87\u00a0\u03bcL\t10\t \tE6\t385\u00a0\u03bcL\t115.5\u00a0\u03bcL\t10\t \tE7\t400\u00a0\u03bcL\t120\u00a0\u03bcL\t10\t \tE8\t405\u00a0\u03bcL\t121.5\u00a0\u03bcL\t10\t \tE9\t1270\u00a0\u03bcL\t381\u00a0\u03bcL\t10\t \tE10\t990\u00a0\u03bcL\t297\u00a0\u03bcL\t10\t \tE11\t1000\u00a0\u03bcL\t300\u00a0\u03bcL\t10\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21644,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The glycine solution can be stored at 20\u00b0C\u201325\u00b0C for up to one month.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21723,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: 1\u00a0M Tris pH 8.0 buffer is used to neutralize the glycine.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21788,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Wash the strip 3 times with 1\u00d7 PBS for 5\u00a0min each time and store samples at \u221220\u00b0C for further use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21898,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Store the elutions at \u221220\u00b0C until use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21940,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pause point: The purified antibody can be stored at \u221220\u00b0C for 1\u00a0month or at \u221280\u00b0C for up to 2 years.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22048,
+            "infons": {
+              "file": "gr4.jpg",
+              "id": "fig4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Immuno-detection of ZmZML2 using the purified antibody raised against this protein",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22131,
+            "infons": {
+              "file": "gr4.jpg",
+              "id": "fig4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(Left) Immunoblot using three different dilutions of the purified recombinant proteins ZML1-MBP, ZML2-MBP, and MBP (50, 40 and 30\u00a0ng). The membrane was hybridized with an antibody raised against ZmZML2, and a band of 80 KDa corresponding to the ZML2-MBP was detected. (Right) Western blot analysis using 50\u00a0\u03bcg of total protein extract from leaves of 9-day-old maize B73 plants hybridized with the purified antibody raised against ZmZML2. The native ZML2 is detected at 28\u00a0kDa. Adapted from.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22626,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Perform a western blot using recombinant protein and total plant protein extract to verify the quality of the different fractions of the purified antibody (Figure\u00a04).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22794,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Representative example of affinity antibody purification",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22851,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(A) Scheme of Bis-Tris gel showing how to load the protein; M indicates the line for the protein marker.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22956,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(B) Ponceau S staining of the membrane after transferring the protein from the gel to visualize the size of the corresponding antigen. Purified protein is indicated by an arrow.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23134,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(C) Membrane after removing the strip containing the protein of interest. The absence of the strip containing the purified protein is indicated by an arrow.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23291,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Immunoprecipitation of protein complexes\u20142\u00a0days",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23342,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 10\u00a0min; day 6",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23365,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Immunoprecipitation is one of the most widely used methods for studying protein-protein interactions. Here, an antibody against a specific target protein is used to detect an immune complex with that target under a particular condition. This part of the protocol details the associated procedures of co-immunoprecipitation and considerations associated with this experiment. The use of a clean and specific secondary antibody is critical for the successful detection of a specific putative partner through western blot analysis.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23894,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Antibody coupling",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23912,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the Dynabeads protein A in a vial.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23957,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Do not vortex the Dynabeads, mix gently by hand.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24012,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer 50\u00a0\u03bcL (1.5\u00a0mg) of Dynabeads protein A into a 2\u00a0mL low-binding protein Eppendorf tube for each immunoprecipitation (antibody), place on the magnet and discard the supernatant.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24200,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the Dynabeads three times with 200\u00a0\u03bcL 1\u00d7 PBS+1\u00a0mM PMSF.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24265,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The washing buffer for Dynabeads should be prepared immediately before use and stored at 4\u00b0C until use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24376,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: During the IP protocol, the Dynabeads should be washed by turning the Eppendorf tubes 4 full turns without removing the tube from the magnet. Discard the supernatant each time, it is important to avoid that the Dynabeads dry out.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24612,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: We suggest using low-binding protein Eppendorf tubes for all the steps involving Dynabeads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24710,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the Dynabeads with the purified antibodies for 16\u00a0h at 60\u00a0rpm rotation at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24801,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The final volume (antibody\u00a0+ 1\u00d7 PBS\u00a0+ 1\u00a0mM PMSF) should be 200\u00a0\u03bcL per 50\u00a0\u03bcL of Dynabeads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24905,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: 50\u00a0\u03bcL of Dynabeads correspond to 1.5 Ab/mg beads for IgG.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24971,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: For an efficient immunoprecipitation the amount of purified antibody is typically between 5 to 7\u00a0\u03bcg/mL of Dynabeads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25096,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Cell lysate and Co-IP",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25118,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 10\u00a0min; day 7",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25141,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Grind 1\u00a0g plant material in liquid nitrogen in a pre-chilled mortal to a fine powder, resuspend in 500\u00a0\u03bcL extraction buffer A or B, and incubate in ice during 30\u00a0min with 5\u00a0min vortex every 5\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25344,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: The extraction buffer (Option A) is supplied in the Dynabeads\u2122 Co-Immunoprecipitation Kit (Invitrogen). In case of selecting this buffer, continue the process using the buffers included in the kit.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25554,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The extraction buffer (Option A) should be prepared immediately before use and stored at 4\u00b0C. IP buffer (Invitrogen Co-IP kit, 10\u00d7) can be stored at 20\u00b0C\u201325\u00b0C according to the manufacturer\u2019s instructions. NaCl can be stored at 20\u00b0C\u201325\u00b0C for up to 28\u00a0days. DL-dithiothreitol (DTT) can be stored at 4\u00b0C for 1 year or indefinitely at \u221220\u00b0C in dark conditions. MG132 can be stored at \u221220\u00b0C for up to 1 year. cOmplete, EDTA-free protease inhibitor cocktail tablets should be stored dry at 4\u00b0C; stock solutions can be stored at 4\u00b0C for 1\u20132\u00a0weeks or at \u221220\u00b0C for at least 12\u00a0weeks. Phenylmethylsulfonyl fluoride can be stored at \u221220\u00b0C for at least two years.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26244,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The extraction buffer B is described in. Buffer B is suitable for proteins that are dynamically transported between nucleus and cytosol in native conditions, and can be used as an alternative to the kit. If your protein has another subcellular localization or some specific conditions, the buffer should be optimized for this purpose.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26585,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The extraction buffer (Option B) should be prepared immediately before use and stored at 4\u00b0C. Tris-HCl, pH 7.4 (Stock 1 M) may be stored at 2\u00b0C\u20138\u00b0C for at least 1 year. NaCl can be stored at 20\u00b0C\u201325\u00b0C for up to 28\u00a0days. IGEPAL-CA-630 can be stored at 8\u00b0C\u201325\u00b0C in a cool and dry area for up to 5 years. MG132 can be stored at \u221220\u00b0C for up to 1 year.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26957,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Liquid nitrogen is a cryogenic that expands 695 times in volume when it vaporizes, has no warning properties such as odor or color, and may cause asphyxiation hazards. Use protective clothing and handle in well-ventilated areas.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27196,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge at 11,200\u00a0\u00d7\u00a0g at 4\u00b0C for 10\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27245,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Collect the supernatant and transfer to a fresh Eppendorf tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27309,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Quantify the total protein from the lysate using a protein assay.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27375,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: We use the Pierce 660\u00a0nm protein assay (Thermo Fisher).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27438,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash twice the Dynabeads-Ab complex with 1\u00d7 PBS\u00a0+ 1\u00a0mM of PMSF during 5\u00a0min each time at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27537,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the Dynabeads-Ab complex with 500\u00a0\u03bcL (1.5\u00a0mg) of the lysate for 3\u00a0h at 4\u00b0C in rotation. Keep 100\u00a0\u03bcL of the lysate for the input.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27682,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Depending on the stability and abundance of the protein complex of interest, you can use 1\u201320\u00a0mg of total protein extract.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27814,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The incubation time for the Dynabeads-Ab complex\u00a0+ lysate depends on the antibody. For purified antibodies, we suggest to incubate 3 h, commercial antibodies should be incubated for 1\u00a0h to avoid background.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28029,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the Dynabeads-Ab complex three times with 200\u00a0\u03bcL washing buffer 1 for 5\u00a0min each time at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28132,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the Dynabeads-Ab-Ag complex once with 200\u00a0\u03bcL washing buffer 2 in rotation at 30\u00a0rpm for 5\u00a0min at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28244,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Washing buffers 1 and 2 should be prepared immediately before use and stored at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28336,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the Dynabeads-Ab-Ag complex on the magnet and discard the supernatant, immediately resuspend in 35\u00a0\u03bcL 1.5\u00d7 sample buffer, and boil at 95\u00b0C for 5\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28497,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: 1.5\u00d7 Sample buffer can be stored at 4\u00b0C for at least 1 year. Tris-HCl, pH 6.8 (Stock 1 M) can be stored at 2\u00b0C\u20138\u00b0C for at least 1 year. 2-mercaptoethanol (14.3 M) can be stored at 2\u00b0C\u20138\u00b0C for at least 3 years. Glycerol 50% can be stored at \u221220\u00b0C for 2\u00a0weeks or indefinitely at \u221280\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28804,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the Dynabeads-Ab-Ag complex on the magnet and recover the supernatant in a fresh Eppendorf tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28907,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: You can collect a second elution of 30\u00a0\u03bcL and recover in another Eppendorf tube (do not mix elutions).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29018,
+            "infons": {
+              "file": "gr5.jpg",
+              "id": "fig5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Co-immuno-precipitation of ZmMYB11 and ZmZML2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29064,
+            "infons": {
+              "file": "gr5.jpg",
+              "id": "fig5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "The presence of ZML2 and MYB11 was detected by immunoblot analyses using ZML2 and MYB11 antibodies. Input extracts from 9-d-old maize leaves were immunoprecipitated with MYB11 antibody, and ZML2 was detected by immunoblot. The presence of MYB11 in the immunoprecipitated samples was detected as a control. Adapted from.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29384,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Use the first elution (35\u00a0\u03bcL) for western blot or mass spectrometry analysis (LC-MS/MS) (Figure\u00a05).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29487,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pause point: The samples can be stored at \u221280\u00b0C until immunoblotting or mass spectrometry analysis.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29590,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Keep 100\u00a0\u03bcL of lysis sample to use as a control for the experiment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29666,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: To avoid background during western blot analysis, we suggest using Clean-Blot\u2122 IP detection reagent (HRP), Thermo Scientific, cat# 21230 for polyclonal antibodies.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29838,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: For mass spectrometry analysis, you can also make the digestion directly in the beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29931,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Store stock solution of sodium dodecyl sulfate solution (10% w/v) at 25\u00b0C for use with a recommended minimum shelf life of 3 years. Bromophenol Blue sodium salt can be stored at 20\u00b0C\u201325\u00b0C for up to 2 years.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30143,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Expected outcomes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30161,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Co-IP is a useful tool to demonstrate protein-protein interactions and interactions between protein complexes. Following this detailed protocol, we were able to identify a novel set of putative interaction partners in Arabidopsis through Co-IP followed by sequencing, and successfully confirmed direct interaction between two proteins in maize using Co-IP experiments followed by western blot analysis. It is highly recommended that the experiments are performed multiple times to standardize the conditions to study the proteins of interest.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30704,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Limitations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30716,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "The main and critical limitation for the Co-IP experiment is the quality of the antibody. We have included here our method for purifying antibodies, which has been successfully employed to purify various custom-made antibodies raised against proteins in maize and Arabidopsis. For Co-IP experiments preceding sequencing, it is critical to standardize the experiment to avoid non-specific binding to the Dynabeads or a low amount or stringency in the washes, which may lead to false positives in the first and false negatives in the second case. In Co-IP experiments that are followed by western blot analysis, it is very important to use highly specific primary and secondary antibodies, since lack of specificity may result in unwanted background signal. If this is the case, we suggest using Clean-Blot\u2122 IP detection reagent (HRP) as a secondary antibody for polyclonal antibodies to avoid the interference with both heavy and light chains of IgG, which can cause problems to resolve western blot with proteins with a molecular weight of 50 or 25\u00a0kDa. For mass spectrometry analysis, we suggest to use the transgenic plant expressing the empty vector as a negative control. If an antibody against the endogenous protein is used, Dynabeads without antibody, or the pre-immune bleed can be used as a negative control.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32037,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Troubleshooting",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32053,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 1",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32063,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Low amount or degradation of the purified protein (steps 15 and 16).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32132,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32152,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Try to use another host strain such as E. coli Rosetta (DE3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32214,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Add glucose to the growth media to avoid degradation of the amylose on the affinity resin.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32305,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Optimize the time and the temperature during expression depending on the stability of the protein and host strain.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32420,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Harvest cells quickly and keep them chilled.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32465,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Add proteinase inhibitors and PMSF. Avoid that the column is running dry.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32539,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32549,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Poor quality of the purified protein (step 17).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32597,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32617,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Avoid loading the column for more than 16 h, increase the number of washing steps, and wash the column at a maximum of 10\u00a0mL/min for a 2.5\u00a0cm column.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32769,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 3",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32779,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Low concentration and quality of the purified antibody (step 30).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32845,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32865,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use at least 222\u00a0\u03bcg of purified protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32908,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use at least 10\u201315\u00a0mL of serum or IgY sample.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32957,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Adjust the elution conditions and time for each specific antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33024,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Do not use glycine older than 1\u00a0month, since the pH may vary.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33087,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Neutralize the glycine with 1\u00a0M Tris pH 8.0. It is also possible to concentrate the antibody using an Amicon Ultra centrifugal filter or a similar device.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33243,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 4",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33253,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Weak or no signal in the Co-IP western blot (step 45).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33308,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33328,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "This problem may be caused by degradation of the proteins during either sampling or grinding.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33422,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "To prevent degradation, the tissue should be stored immediately at \u221280\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33499,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "To solve problems caused by grinding, avoid thawing the tissue before adding the extraction buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33599,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Low concentration of proteins obtained from Arabidopsis or maize during lysis. To solve this problem, keep the samples and buffers at 4\u00b0C and increase the amount of protease inhibitors or MG132. We also suggest using 1\u00a0g of starting material and an amount 1:2 (w/v) of buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33878,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Low affinity or concentration of the antibody. To solve this problem, optimize the required antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33980,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Perform the Co-IPs in a cold room or at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34026,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 5",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34036,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "High background and nonspecific bands in the Co-IP western blot (step 45).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34111,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34131,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use less antibody to prevent binding of non-specific proteins to the beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34207,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Reduce the amount of sample loaded onto the Dynabeads to prevent non-specific binding of proteins to the antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34322,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Reduce the incubation time samples/Dynabeads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34368,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "To avoid degradation of the antibody during the Co-IP, add fresh protease inhibitors and MG132.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34464,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use the Clean-Blot\u2122 IP detection reagent (HRP) during developing the western blot.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34549,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 6",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34559,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "High amount of antibody eluting with the target protein (step 45).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34626,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34646,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Crosslink the antibody with the Dynabeads before running the Co-IP experiment (step 45).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34735,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 7",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34745,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "No eluted target protein detected (step 45).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34790,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solutions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34810,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Increase the amount of antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34843,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Ensure to elute the target proteins from the Dynabeads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34899,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Do not add non-ionic detergents such as NP-40 or Triton X-100 to the lysis buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34982,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use less stringent washing buffer conditions and reduce the number of washing steps.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35067,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_1"
+            },
+            "text": "Resource availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35089,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Lead contact",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35102,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Further information and requests for resources and reagents should be directed to and will be fulfilled by the lead contact, Wolfgang Schmidt (wosh@gate.sinica.edu.tw).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35271,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Materials availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35294,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Unique reagents (i.e., plasmids or purify antibodies) generated in this study can be requested from Wolfgang Schmidt (wosh@gate.sinica.edu.tw).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35438,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "References",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35449,
+            "infons": {
+              "fpage": "e3257",
+              "name_0": "surname:Abraham-Ju\u00e1rez;given-names:M.J.",
+              "section_type": "REF",
+              "source": "Bio Protoc.",
+              "type": "ref",
+              "volume": "101",
+              "year": "2019"
+            },
+            "text": "Western blot in maize",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35471,
+            "infons": {
+              "fpage": "313",
+              "lpage": "321",
+              "name_0": "surname:Hammarstr\u00f6m;given-names:M.",
+              "name_1": "surname:Hellgren;given-names:N.",
+              "name_2": "surname:van Den Berg;given-names:S.",
+              "name_3": "surname:Berglund;given-names:H.",
+              "name_4": "surname:H\u00e4rd;given-names:T.",
+              "pub-id_doi": "10.1110/ps.22102",
+              "pub-id_pmid": "11790841",
+              "section_type": "REF",
+              "source": "Protein Sci.",
+              "type": "ref",
+              "volume": "11",
+              "year": "2002"
+            },
+            "text": "Rapid screening for improved solubility of small human proteins produced as fusion proteins in Escherichia coli",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35583,
+            "infons": {
+              "fpage": "3245",
+              "lpage": "3259",
+              "name_0": "surname:V\u00e9lez-Berm\u00fadez;given-names:I.C.",
+              "name_1": "surname:Salazar-Henao;given-names:J.E.",
+              "name_2": "surname:Fornal\u00e9;given-names:S.",
+              "name_3": "surname:L\u00f3pez-Vidriero;given-names:I.",
+              "name_4": "surname:Franco-Zorrilla;given-names:J.M.",
+              "name_5": "surname:Grotewold;given-names:E.",
+              "name_6": "surname:Gray;given-names:J.",
+              "name_7": "surname:Solano;given-names:R.",
+              "name_8": "surname:Schmidt;given-names:W.",
+              "name_9": "surname:Pag\u00e9s;given-names:M.",
+              "pub-id_doi": "10.1105/tpc.15.00545",
+              "pub-id_pmid": "26566917",
+              "section_type": "REF",
+              "source": "Plant Cell",
+              "type": "ref",
+              "volume": "27",
+              "year": "2015"
+            },
+            "text": "A MYB/ZML complex regulates wound-induced lignin genes in maize",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35647,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_1"
+            },
+            "text": "Data and code availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35674,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "The published article includes the figures generated with this protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

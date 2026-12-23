@@ -1,0 +1,236 @@
+[
+  {
+    "ingredient_name": "0.45-μm pore-sized filter",
+    "category": "Consumables",
+    "supplier": "VWR",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "clarified by centrifugation at 700g for 10 min and by filtering the supernatant through a 0.45-μm pore-sized filter (VWR, Radnor, PA, USA)"
+  },
+  {
+    "ingredient_name": "0.2-μm pore-sized filter",
+    "category": "Consumables",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "further a 0.2-μm pore-sized filter (Thermo Fisher Scientific, Waltham, MA, USA)"
+  },
+  {
+    "ingredient_name": "polyethylene glycol 8000 white flake type",
+    "category": "Chemicals",
+    "supplier": "SIGMA-ALDRICH",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "%",
+    "evidence_text": "10% polyethylene glycol 8000 white flake type (PEG-8000, BioUltra, SIGMA-ALDRICH, USA)"
+  },
+  {
+    "ingredient_name": "crystalline NaCl",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2.2",
+    "unit": "%",
+    "evidence_text": "2.2% crystalline NaCl, with gentle swirling"
+  },
+  {
+    "ingredient_name": "HEPES-saline",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The pellet was resuspended with HEPES-saline (0.9% NaCl, 10 mL of 1 M HEPES, 990 mL purified water)"
+  },
+  {
+    "ingredient_name": "NaCl",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.9",
+    "unit": "%",
+    "evidence_text": "HEPES-saline (0.9% NaCl, 10 mL of 1 M HEPES, 990 mL purified water)"
+  },
+  {
+    "ingredient_name": "HEPES",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "M",
+    "evidence_text": "HEPES-saline (0.9% NaCl, 10 mL of 1 M HEPES, 990 mL purified water)"
+  },
+  {
+    "ingredient_name": "sucrose",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "30",
+    "unit": "%",
+    "evidence_text": "The resuspended pellet was then treated with a 30% sucrose cushion"
+  },
+  {
+    "ingredient_name": "Ultra-Clear centrifuge tubes",
+    "category": "Consumables",
+    "supplier": "BECKMAN COULTER",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "25 × 89 mm centrifuge tubes (Ultra-Clear, BECKMAN COULTER, CA, USA)"
+  },
+  {
+    "ingredient_name": "Hanks Balanced Salt Solution",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "two 30-min washes with Hanks Balanced Salt Solution"
+  },
+  {
+    "ingredient_name": "HEPES-buffered saline",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The final pellet was resuspended in 400 μL of HEPES-buffered saline"
+  },
+  {
+    "ingredient_name": "2X Laemmli Sample Buffer",
+    "category": "Reagents",
+    "supplier": "Bio-Rad",
+    "catalog_number": "",
+    "concentration": "2X",
+    "unit": "",
+    "evidence_text": "SARS-CoV-2 antigens diluted to 0.5 mg/mL were mixed (v/v) with 2X Laemmli Sample Buffer (Bio-Rad, Hercules, CA, USA)"
+  },
+  {
+    "ingredient_name": "nitrocellulose membrane",
+    "category": "Consumables",
+    "supplier": "Bio-Rad",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "transferring proteins from the gel to a 0.45-μm-pore size nitrocellulose membrane (Bio-Rad)"
+  },
+  {
+    "ingredient_name": "non-fat milk powder",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "%",
+    "evidence_text": "the membrane was left at 4°C overnight with 5% non-fat milk powder in Tris buffered saline (TBS) with 0.5% Tween 20"
+  },
+  {
+    "ingredient_name": "Tris buffered saline",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "5% non-fat milk powder in Tris buffered saline (TBS) with 0.5% Tween 20"
+  },
+  {
+    "ingredient_name": "Tween 20",
+    "category": "Chemicals",
+    "supplier": "Euromedex",
+    "catalog_number": "",
+    "concentration": "0.5",
+    "unit": "%",
+    "evidence_text": "Tris buffered saline (TBS) with 0.5% Tween 20 (Euromedex, Souffelweyersheim, France)"
+  },
+  {
+    "ingredient_name": "goat peroxidase-conjugated anti-human IgG/IgM/IgA",
+    "category": "Antibodies",
+    "supplier": "Jackson ImmunoResearch",
+    "catalog_number": "",
+    "concentration": "1:1000",
+    "unit": "",
+    "evidence_text": "90-min incubation of the strips with goat peroxidase-conjugated anti-human IgG/IgM/IgA (Jackson ImmunoResearch, Ely, UK) diluted 1:1000"
+  },
+  {
+    "ingredient_name": "ECL Western Blotting Substrate",
+    "category": "Reagents",
+    "supplier": "Promega",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Strips were put in contact with ECL Western Blotting Substrate (Promega, Madison, WI, USA)"
+  },
+  {
+    "ingredient_name": "0.1X Sample buffer",
+    "category": "Buffers",
+    "supplier": "ProteinSimple",
+    "catalog_number": "",
+    "concentration": "0.1X",
+    "unit": "",
+    "evidence_text": "The SARS-CoV-2 antigen (1 μg/μL) was mixed with 0.1X Sample buffer and Fluorescent 5X Master mix (ProteinSimple)"
+  },
+  {
+    "ingredient_name": "Fluorescent 5X Master mix",
+    "category": "Reagents",
+    "supplier": "ProteinSimple",
+    "catalog_number": "",
+    "concentration": "5X",
+    "unit": "",
+    "evidence_text": "mixed with 0.1X Sample buffer and Fluorescent 5X Master mix (ProteinSimple)"
+  },
+  {
+    "ingredient_name": "dithiothreitol",
+    "category": "Chemicals",
+    "supplier": "ProteinSimple",
+    "catalog_number": "",
+    "concentration": "400",
+    "unit": "mM",
+    "evidence_text": "400 mM dithiothreitol (ProteinSimple)"
+  },
+  {
+    "ingredient_name": "Ladder 12-230-kDa PS-ST01EZ",
+    "category": "Reagents",
+    "supplier": "ProteinSimple",
+    "catalog_number": "PS-ST01EZ",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Ladder (12-230-kDa PS-ST01EZ) and SARS-CoV-2 proteins were separated in capillaries"
+  },
+  {
+    "ingredient_name": "goat HRP-conjugated anti-human IgG/IgM/IgA antibodies",
+    "category": "Antibodies",
+    "supplier": "Jackson ImmunoResearch",
+    "catalog_number": "",
+    "concentration": "1:500",
+    "unit": "",
+    "evidence_text": "goat HRP-conjugated anti-human IgG/IgM/IgA antibodies (Jackson ImmunoResearch) diluted 1:500 were added for 30 min"
+  },
+  {
+    "ingredient_name": "peroxyde/luminol-S",
+    "category": "Reagents",
+    "supplier": "ProteinSimple",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The chemiluminescent revelation was established with peroxyde/luminol-S (ProteinSimple)"
+  },
+  {
+    "ingredient_name": "EUROIMMUN SARS-CoV-2 IgG ELISA",
+    "category": "Laboratory kits",
+    "supplier": "Euroimmun",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "tested for antibodies to the recombinant S1 protein by EUROIMMUN® SARS-CoV-2 IgG ELISA (Euroimmun, Bussy Saint-Martin, France)"
+  },
+  {
+    "ingredient_name": "12-230-kDa Jess separation module",
+    "category": "Consumables",
+    "supplier": "ProteinSimple",
+    "catalog_number": "SM-W004",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "we followed the manufacturer's standard method for 12-230-kDa Jess separation module (SM-W004)"
+  }
+]

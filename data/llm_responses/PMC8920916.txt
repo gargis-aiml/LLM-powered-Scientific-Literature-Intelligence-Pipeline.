@@ -1,0 +1,326 @@
+[
+  {
+    "ingredient_name": "PBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "ice-cold",
+    "unit": "",
+    "evidence_text": "Cells are washed with 10 mL ice-cold PBS."
+  },
+  {
+    "ingredient_name": "lysis buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The cell pellet is lysed by adding an amount of lysis buffer that is 3 times the pellet size (v/v)."
+  },
+  {
+    "ingredient_name": "BCA Protein Assay kit",
+    "category": "Laboratory kits",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The protein concentration is determined using BCA Protein Assay kit."
+  },
+  {
+    "ingredient_name": "Dynabeads® M-270 Epoxy beads",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "mg",
+    "evidence_text": "For each sample, 3 mg of Dynabeads® M-270 Epoxy beads are weighed and transferred into a microcentrifuge tube."
+  },
+  {
+    "ingredient_name": "C1",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "To begin washing the beads, 1 mL of C1 is added and slowly pipetted up and down."
+  },
+  {
+    "ingredient_name": "C2",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "150 μL of C2 is added to each of the tubes."
+  },
+  {
+    "ingredient_name": "normal IgG",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "μg",
+    "evidence_text": "In a separate tube, 50 μg of normal IgG is added, which acts as a negative control."
+  },
+  {
+    "ingredient_name": "HB",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "the beads are washed by adding 800 μL of solution HB and gently pipetting up and down gently at least 10 times."
+  },
+  {
+    "ingredient_name": "LB",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "the beads are washed by adding 800 μL of solution LB and gently pipetting up and down gently at least 10 times."
+  },
+  {
+    "ingredient_name": "SB",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "the beads are washed by adding 800 μL of solution SB and gently pipetting up and down gently at least 10 times."
+  },
+  {
+    "ingredient_name": "PBS + BSA",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "800 μL of PBS + BSA is added to the beads."
+  },
+  {
+    "ingredient_name": "Dynabeads® Antibody Coupling Kit",
+    "category": "Laboratory kits",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The commercially available Dynabeads® Antibody Coupling Kit, which contains 2.8 μm magnetic M-270 Epoxy beads, was used for antibody coupling."
+  },
+  {
+    "ingredient_name": "BW-A buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BW-A buffer is added to the beads and gently pipetted up and down at least 10 times."
+  },
+  {
+    "ingredient_name": "BW-B buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "After removing the tube from the magnet, BW-B buffer is added."
+  },
+  {
+    "ingredient_name": "SE buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "500 μL of an SE buffer is added to the beads."
+  },
+  {
+    "ingredient_name": "acetic acid",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The pH of the sample should be checked with a pH strip and neutralized with acetic acid, if necessary."
+  },
+  {
+    "ingredient_name": "XT Sample Buffer",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "40 μL of the protein immunoprecipitate from step 42 is mixed with 10 μL of XT Sample Buffer (with added XT Reducing Agent)."
+  },
+  {
+    "ingredient_name": "XT Reducing Agent",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "40 μL of the protein immunoprecipitate from step 42 is mixed with 10 μL of XT Sample Buffer (with added XT Reducing Agent)."
+  },
+  {
+    "ingredient_name": "10% Criterion XT Bis-Tris gel",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10%",
+    "unit": "",
+    "evidence_text": "45–50 μL of the samples are loaded on a 10% Criterion XT Bis-Tris gel, and the electrophoresis is stopped when the dye front moves around 2 inches from the base of the well."
+  },
+  {
+    "ingredient_name": "Coomassie Brilliant Blue G-250",
+    "category": "Stains",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Coomassie Brilliant Blue G-250 is used to stain the gel for 2 h."
+  },
+  {
+    "ingredient_name": "InstantBlue Stain Solution",
+    "category": "Stains",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "To save time, instead of Coomassie staining, use InstantBlue Stain Solution."
+  },
+  {
+    "ingredient_name": "HPLC-grade water",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "100 μL of HPLC-grade water is added to each tube containing a gel slice."
+  },
+  {
+    "ingredient_name": "ACN",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "100 μL of (ACN) is added to the gel slices and incubated for 5–10 min."
+  },
+  {
+    "ingredient_name": "tris(2-carboxyethyl)phosphine (TCEP)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "20 mM",
+    "unit": "mM",
+    "evidence_text": "100 μL of TCEP reduction solution is made by combining 10 μL of 20 mM tris(2-carboxyethyl)phosphine (TCEP) with 90 μL of 50 mM ammonium bicarbonate (AmBic)."
+  },
+  {
+    "ingredient_name": "ammonium bicarbonate (AmBic)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "50 mM",
+    "unit": "mM",
+    "evidence_text": "100 μL of TCEP reduction solution is made by combining 10 μL of 20 mM tris(2-carboxyethyl)phosphine (TCEP) with 90 μL of 50 mM ammonium bicarbonate (AmBic)."
+  },
+  {
+    "ingredient_name": "IAA",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "375 mM",
+    "unit": "mM",
+    "evidence_text": "IAA alkylation solution is made by combining 10 μL of 375 mM IAA with 90 μL of 50 mM AmBic."
+  },
+  {
+    "ingredient_name": "trypsin",
+    "category": "Enzymes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "15 ng/μL",
+    "unit": "ng/μL",
+    "evidence_text": "A solution of 15 ng/μL trypsin is added in an amount to cover gel slices (usually between 20-50 μL)."
+  },
+  {
+    "ingredient_name": "AmBic",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "25 mM",
+    "unit": "mM",
+    "evidence_text": "100 μL of 25 mM AmBic is added to each gel slice."
+  },
+  {
+    "ingredient_name": "peptide extraction buffer (PXB)",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Fresh peptide extraction buffer (PXB) is prepared."
+  },
+  {
+    "ingredient_name": "trifluoroacetic acid (TFA)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1%",
+    "unit": "%",
+    "evidence_text": "The dried peptide pellet is resuspended in 100 μL of 0.1% trifluoroacetic acid (TFA) in water."
+  },
+  {
+    "ingredient_name": "Pierce C18 tips",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Purification of peptides to remove salts and detergents is performed using Pierce C18 tips (100 μL bed)."
+  },
+  {
+    "ingredient_name": "formic acid (FA)",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1%",
+    "unit": "%",
+    "evidence_text": "The peptide pellet is resuspended with 0.1% formic acid (FA) in water, so that the final concentration of the peptides is around 500 ng/μL."
+  },
+  {
+    "ingredient_name": "C18 analytical LC column",
+    "category": "Consumables",
+    "supplier": "Thermo Scientific",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Around 1 μg of the peptides are injected into the UltiMate 3000 UHPLC system equipped with C18 analytical LC column (2 μm, 100 Å, 75 μm i.d. × 50 cm, nanoViper, Thermo Scientific)"
+  },
+  {
+    "ingredient_name": "Mobile phase A",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1%",
+    "unit": "%",
+    "evidence_text": "peptides are loaded onto a trap C18 column and washed with Mobile phase A (0.1% formic acid in water), at a flow rate of 4 μL/min."
+  },
+  {
+    "ingredient_name": "Mobile phase B",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "80% ACN/19.9% water/0.1% formic acid",
+    "unit": "%",
+    "evidence_text": "Peptides are separated on the analytical C18 column using a step gradient of 4%–25% Mobile phase B (80% ACN/19.9% water/0.1% formic acid)"
+  },
+  {
+    "ingredient_name": "trap C18 column",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "peptides are loaded onto a trap C18 column and washed with Mobile phase A (0.1% formic acid in water), at a flow rate of 4 μL/min."
+  }
+]

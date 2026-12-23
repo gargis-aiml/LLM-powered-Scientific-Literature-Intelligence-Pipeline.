@@ -1,0 +1,164 @@
+[
+  {
+    "ingredient_name": "Annexin V conjugate solution",
+    "category": "Reagents",
+    "supplier": "Biotium",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "μg per 20 mL",
+    "evidence_text": "we use 10 μg Annexin V to stain 20 mL of cell media"
+  },
+  {
+    "ingredient_name": "aluminum foil",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Cover the flask with aluminum foil to block light exposure"
+  },
+  {
+    "ingredient_name": "1× PBS",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "Keep the remaining adherent cells in the T75 flask in 5 mL of 1× PBS to rinse away the dye"
+  },
+  {
+    "ingredient_name": "RPMI 1640",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Resuspend the cell pellet into 20 mL fresh media (e.g., RPMI 1640)"
+  },
+  {
+    "ingredient_name": "fixation reagent",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add ∼2.73 mL of fixation reagent to 20 mL of cells"
+  },
+  {
+    "ingredient_name": "permeabilizing solution",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Fill each tube with 40 mL of permeabilizing solution at RT"
+  },
+  {
+    "ingredient_name": "formaldehyde",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "4%",
+    "unit": "",
+    "evidence_text": "When 160 mL of permeabilization/quenching buffer is added to ∼23 mL of cells in 4% formaldehyde"
+  },
+  {
+    "ingredient_name": "Tris",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.032",
+    "unit": "moles",
+    "evidence_text": "Tris will react with formaldehyde, rendering it inactive. When 160 mL of permeabilization/quenching buffer is added to ∼23 mL of cells in 4% formaldehyde, the molar amount of Tris (0.032 moles)"
+  },
+  {
+    "ingredient_name": "DAPI solution",
+    "category": "Dyes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "μg/mL",
+    "evidence_text": "Add DAPI solution to a final concentration of 5 μg/mL"
+  },
+  {
+    "ingredient_name": "sodium azide",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.02%",
+    "unit": "",
+    "evidence_text": "the resuspended cells can be stored at 4°C for a few days following addition of sodium azide (e.g. 0.02%)"
+  },
+  {
+    "ingredient_name": "ATTO-643 phalloidin conjugate",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "100",
+    "unit": "nM",
+    "evidence_text": "we use phalloidin at a final concentration 100 nM by a 1:100 dilution of a 10 μM stock solution"
+  },
+  {
+    "ingredient_name": "TUBB4A antibodies",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "μg/mL",
+    "evidence_text": "We immunostained the RPMI 8226 cells with TUBB4A antibodies at a final concentration of 10 μg /mL from 1:30 dilution of a 300 μg /mL stock concentration"
+  },
+  {
+    "ingredient_name": "Biotium CF568 Mix-n-Stain kit",
+    "category": "Laboratory kits",
+    "supplier": "Biotium",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "obtained following the probe conjugation with Biotium CF568 Mix-n-Stain kit according to the manufacturer's instructions"
+  },
+  {
+    "ingredient_name": "RPMI 8226 cells",
+    "category": "Cell lines",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "We immunostained the RPMI 8226 cells with TUBB4A antibodies"
+  },
+  {
+    "ingredient_name": "25 mm cover glass",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Place the 25 mm cover glass with the labeled side up at the bottom of a flat bottom 50 mL tube"
+  },
+  {
+    "ingredient_name": "poly-lysine",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "A small amount of conjugated antibodies will attach to the poly-lysine at glass surface"
+  },
+  {
+    "ingredient_name": "Abdos 3 mL low density polyethylene Pasteur pipette tip",
+    "category": "Consumables",
+    "supplier": "Abdos",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Un-stick the glass from the bottom of the tube with something long and sharp, such as an Abdos 3 mL low density polyethylene Pasteur pipette tip cut with scissors at a sharp angle"
+  },
+  {
+    "ingredient_name": "mounting medium",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "carefully aspirate PBS and slowly add mounting medium in an amount sufficient to cover the cells"
+  }
+]

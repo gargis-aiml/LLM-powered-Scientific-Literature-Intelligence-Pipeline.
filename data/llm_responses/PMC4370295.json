@@ -1,0 +1,227 @@
+[
+  {
+    "ingredient_name": "HEPES",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "HEPES"
+  },
+  {
+    "ingredient_name": "Magnesium acetate (MgOAc)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Magnesium acetate (MgOAc)"
+  },
+  {
+    "ingredient_name": "EDTA",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "EDTA"
+  },
+  {
+    "ingredient_name": "EGTA",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "EGTA"
+  },
+  {
+    "ingredient_name": "Sodium acetate (NaOAc)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Sodium acetate (NaOAc)"
+  },
+  {
+    "ingredient_name": "Glycerol",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Glycerol"
+  },
+  {
+    "ingredient_name": "Dithiothreitol (DTT)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Dithiothreitol (DTT)"
+  },
+  {
+    "ingredient_name": "Nonidet P40 (NP-40)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Nonidet P40 (NP-40)"
+  },
+  {
+    "ingredient_name": "Complete EDTA-free Protease Inhibitor Cocktail tablets",
+    "category": "Reagent",
+    "supplier": "Roche",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Complete EDTA-free Protease Inhibitor Cocktail tablets (Roche)"
+  },
+  {
+    "ingredient_name": "Phenylmethylsulfonyl fluoride (PMSF)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Phenylmethylsulfonyl fluoride (PMSF)"
+  },
+  {
+    "ingredient_name": "Protein A-Sepharose",
+    "category": "Resin",
+    "supplier": "GE Healthcare",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Protein A-Sepharose (GE Healthcare)"
+  },
+  {
+    "ingredient_name": "Protein or tag-specific antibody",
+    "category": "Antibody",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Protein or tag-specific antibody"
+  },
+  {
+    "ingredient_name": "Bradford reagent",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Bradford reagent"
+  },
+  {
+    "ingredient_name": "Bromophenol blue",
+    "category": "Dye",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Bromophenol blue"
+  },
+  {
+    "ingredient_name": "Sodium dodecyl sulfate (SDS)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Sodium dodecyl sulfate (SDS)"
+  },
+  {
+    "ingredient_name": "Tris base",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Tris base"
+  },
+  {
+    "ingredient_name": "0.5-mm Glass beads",
+    "category": "Consumable",
+    "supplier": "BioSpec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "0.5-mm Glass beads (BioSpec)"
+  },
+  {
+    "ingredient_name": "IgG-Sepharose beads",
+    "category": "Resin",
+    "supplier": "GE Healthcare",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "IgG-Sepharose beads (GE Healthcare) need to be used instead of protein A conjugated beads"
+  },
+  {
+    "ingredient_name": "ethidium bromide",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "adding ethidium bromide to disrupt DNA bridges"
+  },
+  {
+    "ingredient_name": "PVDF membranes",
+    "category": "Consumable",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Transfer the separated proteins to PVDF membranes."
+  },
+  {
+    "ingredient_name": "1× TBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "Pellet cells and wash once with 1× TBS."
+  },
+  {
+    "ingredient_name": "1× Lysis Buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "add 0.1 ml of ice-cold, freshly prepared 1× Lysis Buffer for each 0.1 g of cells"
+  },
+  {
+    "ingredient_name": "2× SDS Sample buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2×",
+    "unit": "",
+    "evidence_text": "Step 2 2× SDS Sample buffer"
+  },
+  {
+    "ingredient_name": "1× SDS Sample Buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "To elute, add 50 μl of 1× SDS Sample Buffer to each tube"
+  },
+  {
+    "ingredient_name": "Wash buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Step 4 Wash buffer"
+  }
+]

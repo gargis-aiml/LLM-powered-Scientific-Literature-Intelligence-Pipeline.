@@ -1,0 +1,3114 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260218",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC11728965",
+        "infons": {
+          "license": "CC BY"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1016/j.xpro.2024.103343",
+              "article-id_pii": "S2666-1667(24)00508-2",
+              "article-id_pmc": "PMC11728965",
+              "article-id_pmid": "39705144",
+              "article-id_publisher-id": "103343",
+              "elocation-id": "103343",
+              "issue": "1",
+              "kwd": "Cell Biology Cell culture Cell-based Assays Flow Cytometry Immunology",
+              "license": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+              "name_0": "surname:Rotta;given-names:Gianluca",
+              "name_1": "surname:Achille;given-names:Valentina",
+              "name_10": "surname:Monserrat;given-names:Jorge",
+              "name_11": "surname:Pfeifer;given-names:Verena",
+              "name_12": "surname:Pichler;given-names:Josefa",
+              "name_13": "surname:Prietl;given-names:Barbara",
+              "name_14": "surname:Sourij;given-names:Harald",
+              "name_15": "surname:Uras;given-names:Chiara R.M.",
+              "name_16": "surname:Vlah;given-names:Sara",
+              "name_17": "surname:Fenoglio;given-names:Daniela",
+              "name_2": "surname:Bornheimer;given-names:Scott J.",
+              "name_3": "surname:Duenas;given-names:Melanie",
+              "name_4": "surname:Fernandez;given-names:Marco",
+              "name_5": "surname:Gatti;given-names:Arianna",
+              "name_6": "surname:Giron;given-names:Sergio Haro",
+              "name_7": "surname:Rio;given-names:Irene Martinez",
+              "name_8": "surname:Massanella;given-names:Marta",
+              "name_9": "surname:Jim\u00e9nez;given-names:Diego J.",
+              "section_type": "TITLE",
+              "title": "Subject areas",
+              "type": "front",
+              "volume": "6",
+              "year": "2024"
+            },
+            "text": "Protocol for flow cytometry immunophenotyping of human antigen-specific T\u00a0cells by activation-induced marker and Th1 cytokine detection",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 137,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Summary",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 145,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Flow cytometry characterization of antigen-specific polyfunctional T\u00a0cells is a valuable tool to study adaptive immunity. Here, we present a protocol for flow cytometry immunophenotyping of human antigen-specific T\u00a0cells by activation-induced marker (AIM) and Th1 cytokine detection. We describe steps for preparing peripheral blood mononuclear cells (PBMCs) for stimulation followed by washing and staining PBMCs for flow cytometry. We then detail procedures for acquisition and analysis. This protocol has potential applications in the field of vaccine immunology and immuno-oncology.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 734,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "For complete details on the use and execution of this protocol, please refer to Altosole et\u00a0al.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 831,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Graphical abstract",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 850,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Highlights",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 861,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Antigen-specific T\u00a0cell detection based on intracellular staining of CD137 and CD69",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 946,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Activation-induced marker evaluation in conjunction with Th1 cytokine detection",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1026,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "T cell maturation curves based on CD45RA and CCR7 are included in the panel",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1102,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Detection of antigen-specific T follicular helper cells is supported by CXCR5 staining",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1189,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Publisher\u2019s note: Undertaking any experimental protocol requires adherence to local institutional guidelines for laboratory safety and ethics.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1334,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Flow cytometry characterization of antigen-specific polyfunctional T\u00a0cells is a valuable tool to study adaptive immunity. Here, we present a protocol for flow cytometry immunophenotyping of human antigen-specific T\u00a0cells by activation-induced marker (AIM) and Th1 cytokine detection. We describe steps for preparing peripheral blood mononuclear cells (PBMCs) for stimulation followed by washing and staining PBMCs for flow cytometry. We then detail procedures for acquisition and analysis. This protocol has potential applications in the field of vaccine immunology and immuno-oncology.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1923,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Before you begin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1940,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The following protocol describes steps for flow cytometry detection and immunophenotyping of human antigen-specific T\u00a0cells recognizing SARS-CoV-2 Spike protein. It is based on the intracellular evaluation of activation induced markers CD137 and CD69 following overnight incubation of peripheral blood mononuclear cells (PBMCs) with Spike protein peptide pool. Activation is assessed on live singlet CD3+ CD4+ and CD3+ CD8+ T lymphocytes which are also evaluated for intracellular accumulation of IFN-\u03b3, TNF-\u03b1 and IL-2 cytokines. Surface staining of CD45RA and CCR7 is used to describe the T\u00a0cell maturation curve and the CXCR5 chemokine receptor, evaluated on live CD3+ CD4+ CD45RA- populations, is used to capture T helper follicular cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2691,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "To develop the protocol, frozen PBMCs from SARS-CoV-2 reactive samples were used, being reactivity induced by vaccination, natural infection, or both; but fresh PBMCs may also be used. Each sample is divided into three aliquots of 106 PBMCs/each as positive control, negative control, and test. Incubation with Spike peptide pools is done overnight taking 24 h, and protein transport inhibitor Brefeldin A is added after the first 4 h. Following incubation, cells are washed and stained for surface markers and viability, being then fixed, permeabilized and stained for intracellular markers and cytokines. Flow cytometry acquisition of 150,000 live singlet lymphocytes / sample can be done the same day of the staining or the following day.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3433,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "A major challenge in optimizing this protocol was identifying markers and conditions suitable for simultaneous AIM testing and intracellular Th1 cytokine detection for the characterization of antigen specific polyfunctional T\u00a0cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3667,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "CD137 is normally evaluated in conjunction with OX40 and CD69 to detect antigen specific CD4+ and CD8+ T subsets respectively, and has been among the first published markers. Nevertheless, in our hands the conditions for optimal cytokine staining were not compatible with the evaluation of surface CD137. Since the literature already reported intracellular (ic) CD137 staining in conjunction with cytokine detection, we further explored if ic-OX40 and ic-CD69 could be successfully adopted in parallel. Following antigen activation, we found that ic-CD69 showed full correlation with ic-CD137 and captured the entire cytokine producing subsets on both CD4+ and CD8+ T\u00a0cells. On the contrary ic-OX40 expression (expected only on CD4+ T\u00a0cells) showed very poor concordance with ic- CD137 expression and with cytokine production.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4496,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The possibility to stain activated CD4+ and CD8+ T\u00a0cells using two markers only (ic-CD137 and ic-CD69) gave us in the panel for another marker, and CXCR5 was chosen for the detection of CD4+ Tfh cells. We did not further explore the expression of additional activation markers like CD40L and CD25. It is known that the former can be detected in the cytoplasm and used in conjunction with ic- CD137, whereas increase of CD25 expression takes longer than 24 h. Given that in our hands ic-CD137 and ic-CD69 were highly correlated, we speculated that adding further markers would have been redundant. Additionally, CD69 was favored as an early activation marker thus helping to ensure (in parallel with negative control) that the detected T\u00a0cell activation following the 24\u00a0h stimulation is generated in the context of the experiment and is not pre-existing.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5354,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Finally, whereas this protocol has been set and fine-tuned using Spike peptide pools to activate SARS-CoV-2 reactive samples, proof of principle data has been generated to detect CMV reactive T\u00a0cells following stimulation with CMV pp65 and CMV IE-1 peptide pools. This opens the door to application of this protocol, with changes in activating peptides, to other T\u00a0cell activation settings.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5747,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Refer to the key resources table for a complete list of reagents and tools.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5823,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Institutional permissions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5849,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "All participants provided written informed consent, and this study was approved by the institutional review boards of each participating site and was conducted in accordance with ethics guidelines, including the Declaration of Helsinki.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6086,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Preparation of Peptivator\u2122 S, S1, S+ spike peptide pool mix",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6148,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 1\u00a0h (the day before the experiment)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6193,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Take the vials from \u221220\u00b0C and warm-up to 18\u00b0C\u201325\u00b0C",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6251,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Open the rubber cap and add 200\u00a0\u03bcL of sterile distilled water to each vial using the p200 pipette.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6352,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare 5\u00a0\u03bcL working aliquots from the stock solutions.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6410,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Store the working aliquots at \u221280\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6450,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Three different Spike peptide pools are used in this protocol, named S, S1, S+. Each of them must be reconstituted and aliquoted separately avoiding cross-contamination. Sterility is fundamental: work under biosafety cabinet and use sterile materials. Clearly label all the vials for working aliquots with permanent marker. Thawed aliquots must be used immediately.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6826,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "To reconstitute the lyophilized peptide pools.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6873,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Preparation of BD Horizon\u2122 fixable viability stain 575V",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6931,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 1\u20132 h, depending on the aliquots volume (the day before the experiment)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7013,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Take the vial from \u221280\u00b0C and warm-up to 18\u00b0C\u201325\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7071,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Add 340\u00a0\u03bcL of fresh cell culture-grade Dimethyl Sulfoxide (DMSO).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7139,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Vortex solution well until the stock dye has fully dissolved.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7201,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare 2\u00a0\u03bcL or 5\u00a0\u03bcL working aliquots from the stock solutions.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7269,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Store the working aliquots at \u221220\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7309,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Working aliquots of BD Horizon\u2122 Fixable Viability Stain 575V (FVS) should be discarded 90\u00a0days after reconstitution with DMSO.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7449,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note that to stain samples, working aliquots require 1:100 dilution, and 10\u00a0\u03bcL/sample of diluted solution are used. As such, a 2\u00a0\u03bcL undiluted aliquot can be used to stain 20 samples and a 5\u00a0\u03bcL aliquot can be used to stain 50 samples. Carefully decide the volume of your aliquots to balance time for aliquoting and minimize product waste. Thawed aliquots must be used immediately.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7835,
+            "infons": {
+              "section_type": "TABLE",
+              "type": "title_1"
+            },
+            "text": "Key resources table",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7855,
+            "infons": {
+              "file": "undtbl1.xml",
+              "id": "undtbl1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>REAGENT or RESOURCE</th><th>SOURCE</th><th>IDENTIFIER</th></tr></thead><tbody><tr><td colspan=\"3\"><bold>Antibodies</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>BD\u00ae PerCP-Cy\u21225.5 mouse anti-human CD3, clone SK7.<break/>Dilution 1:7.5</td><td>BD Biosciences</td><td>332771</td></tr><tr><td>BD\u00ae APC-H7 mouse anti-human CD4, clone SK3.<break/>Dilution 1:17.2</td><td>BD Biosciences</td><td>641398</td></tr><tr><td>BD Horizon\u2122 V500-C mouse anti-human CD8, clone SK1.<break/>Dilution 1:17.2</td><td>BD Biosciences</td><td>647457</td></tr><tr><td>BD Pharmingen\u2122 PE mouse anti-human CCR7, clone 2-L1-A. Dilution 1:17.2</td><td>BD Biosciences</td><td>566741</td></tr><tr><td>BD Horizon\u2122 BV786 mouse anti-human CD45RA, clone HI100. Dilution 1:17.2</td><td>BD Biosciences</td><td>563870</td></tr><tr><td>BD Horizon\u2122 BV421 rat anti-human CXCR5, clone RF8B2. Dilution 1:17.2</td><td>BD Biosciences</td><td>562747</td></tr><tr><td>BD Pharmingen\u2122 APC mouse anti-human CD137, clone 4B4-1. Dilution 1:7.5</td><td>BD Biosciences</td><td>550890</td></tr><tr><td>BD Pharmingen\u2122 PE-Cy\u21227 mouse anti-human CD69, clone FN50. Dilution 1:30</td><td>BD Biosciences</td><td>557745</td></tr><tr><td>BD Pharmingen\u2122 FITC mouse anti-human IFN\u03b3, clone B27. Dilution 1:75</td><td>BD Biosciences</td><td>554700</td></tr><tr><td>BD Horizon\u2122 BV711 mouse anti-human IL-2, clone 5344.111. Dilution 1:60</td><td>BD Biosciences</td><td>563946</td></tr><tr><td>BD Pharmingen\u2122 Alexa Fluor\u2122 700 mouse anti-human TNF-\u03b1, clone MAb11. Dilution 1:240</td><td>BD Biosciences</td><td>557996</td></tr><tr><td>BD Pharmingen\u2122 purified NA/LE mouse anti-human CD3, clone UCHT1. Dilution 1:1,000</td><td>BD Biosciences</td><td>555329</td></tr><tr><td>BD Pharmingen\u2122 purified NA/LE mouse anti-human CD28, clone CD28.2. Dilution 1:1,000</td><td>BD Biosciences</td><td>555725</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Chemicals, peptides, and recombinant proteins</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>BD Pharmingen\u2122 stain buffer (BSA)</td><td>BD Biosciences</td><td>554657</td></tr><tr><td>BD Cytofix/Cytoperm\u2122 Plus Fixation/Permeabilization Solution Kit with BD GolgiPlug\u2122</td><td>BD Biosciences</td><td>555028</td></tr><tr><td>BD Pharmingen\u2122 Human BD Fc Block\u2122</td><td>BD Biosciences</td><td>564220</td></tr><tr><td>BD Horizon\u2122 Fixable Viability Stain 575V</td><td>BD Biosciences</td><td>565694</td></tr><tr><td>PepTivator\u2122 SARS-CoV-2 Prot_S+, research grade</td><td>Miltenyi Biotec</td><td>130-127-311</td></tr><tr><td>PepTivator\u2122 SARS-CoV-2 Prot_S, research grade</td><td>Miltenyi Biotec</td><td>130-126-700</td></tr><tr><td>PepTivator\u2122 SARS-CoV-2 Prot_S1, research grade</td><td>Miltenyi Biotec</td><td>130-127-041</td></tr><tr><td>Gibco\u2122 RPMI 1640 medium</td><td>Thermo Fisher Scientific</td><td>11875093</td></tr><tr><td>Gibco\u2122 Fetal bovine serum, qualified, heat inactivated, United States</td><td>Thermo Fisher Scientific</td><td>16140071</td></tr><tr><td>Gibco\u2122 Antibiotic-Antimycotic (100\u00d7)</td><td>Thermo Fisher Scientific</td><td>15240062</td></tr><tr><td>Gibco\u2122 DPBS, no calcium, no magnesium</td><td>Thermo Fisher Scientific</td><td>14190144</td></tr><tr><td>DMSO</td><td>Merck</td><td>D8418-50ML</td></tr><tr><td>Distilled water</td><td>N/A</td><td>N/A</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Biological samples</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Human PBMCs reactive to spike protein</td><td>IRCCS Ospedale Policlinico San Martino\u00a0\u2013 Genoa 16132\u00a0\u2013 Italy; Legnano Hospital, Legnano 20025 Italy; Germans Trias i Pujol Research Institute, Badalona 08916\u00a0\u2013 Spain; University of Alcal\u00e1, Alcal\u00e1 de Henares 28801\u00a0\u2013 Spain: Medical University of Graz, Graz 8036\u00a0\u2013 Austria</td><td/></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Software and algorithms</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>BD FACSuite\u2122 Software</td><td>BD Biosciences</td><td>666983</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Other</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>BD\u00ae CompBeads anti-mouse Ig, \u03ba/negative control compensation particles set</td><td>BD Biosciences</td><td>552843</td></tr><tr><td>BD\u00ae CompBeads anti-rat and anti-hamster Ig \u03ba/negative control compensation particles set</td><td>BD Biosciences</td><td>552845</td></tr><tr><td>BD FACSLyric\u2122 Flow Cytometer</td><td>BD Biosciences</td><td>663029</td></tr><tr><td>Falcon\u2122 96-well clear round-bottom not treated microplate, with lid, individually wrapped, sterile, 50/case</td><td>Corning Life Sciences</td><td>351177</td></tr><tr><td>Falcon\u2122 5\u00a0mL round-bottom polystyrene test tube, without cap, sterile, 125/pack, 1000/case</td><td>Corning Life Sciences</td><td>352052</td></tr><tr><td>Falcon\u2122 5\u00a0mL round-bottom PP test tube, without cap, sterile, 125/pack, 1000/case</td><td>Corning Life Sciences</td><td>352053</td></tr></tbody></table>\n"
+            },
+            "text": "REAGENT or RESOURCE\tSOURCE\tIDENTIFIER\t \tAntibodies\t \t\t \tBD\u00ae PerCP-Cy\u21225.5 mouse anti-human CD3, clone SK7.Dilution 1:7.5\tBD Biosciences\t332771\t \tBD\u00ae APC-H7 mouse anti-human CD4, clone SK3.Dilution 1:17.2\tBD Biosciences\t641398\t \tBD Horizon\u2122 V500-C mouse anti-human CD8, clone SK1.Dilution 1:17.2\tBD Biosciences\t647457\t \tBD Pharmingen\u2122 PE mouse anti-human CCR7, clone 2-L1-A. Dilution 1:17.2\tBD Biosciences\t566741\t \tBD Horizon\u2122 BV786 mouse anti-human CD45RA, clone HI100. Dilution 1:17.2\tBD Biosciences\t563870\t \tBD Horizon\u2122 BV421 rat anti-human CXCR5, clone RF8B2. Dilution 1:17.2\tBD Biosciences\t562747\t \tBD Pharmingen\u2122 APC mouse anti-human CD137, clone 4B4-1. Dilution 1:7.5\tBD Biosciences\t550890\t \tBD Pharmingen\u2122 PE-Cy\u21227 mouse anti-human CD69, clone FN50. Dilution 1:30\tBD Biosciences\t557745\t \tBD Pharmingen\u2122 FITC mouse anti-human IFN\u03b3, clone B27. Dilution 1:75\tBD Biosciences\t554700\t \tBD Horizon\u2122 BV711 mouse anti-human IL-2, clone 5344.111. Dilution 1:60\tBD Biosciences\t563946\t \tBD Pharmingen\u2122 Alexa Fluor\u2122 700 mouse anti-human TNF-\u03b1, clone MAb11. Dilution 1:240\tBD Biosciences\t557996\t \tBD Pharmingen\u2122 purified NA/LE mouse anti-human CD3, clone UCHT1. Dilution 1:1,000\tBD Biosciences\t555329\t \tBD Pharmingen\u2122 purified NA/LE mouse anti-human CD28, clone CD28.2. Dilution 1:1,000\tBD Biosciences\t555725\t \t\t \tChemicals, peptides, and recombinant proteins\t \t\t \tBD Pharmingen\u2122 stain buffer (BSA)\tBD Biosciences\t554657\t \tBD Cytofix/Cytoperm\u2122 Plus Fixation/Permeabilization Solution Kit with BD GolgiPlug\u2122\tBD Biosciences\t555028\t \tBD Pharmingen\u2122 Human BD Fc Block\u2122\tBD Biosciences\t564220\t \tBD Horizon\u2122 Fixable Viability Stain 575V\tBD Biosciences\t565694\t \tPepTivator\u2122 SARS-CoV-2 Prot_S+, research grade\tMiltenyi Biotec\t130-127-311\t \tPepTivator\u2122 SARS-CoV-2 Prot_S, research grade\tMiltenyi Biotec\t130-126-700\t \tPepTivator\u2122 SARS-CoV-2 Prot_S1, research grade\tMiltenyi Biotec\t130-127-041\t \tGibco\u2122 RPMI 1640 medium\tThermo Fisher Scientific\t11875093\t \tGibco\u2122 Fetal bovine serum, qualified, heat inactivated, United States\tThermo Fisher Scientific\t16140071\t \tGibco\u2122 Antibiotic-Antimycotic (100\u00d7)\tThermo Fisher Scientific\t15240062\t \tGibco\u2122 DPBS, no calcium, no magnesium\tThermo Fisher Scientific\t14190144\t \tDMSO\tMerck\tD8418-50ML\t \tDistilled water\tN/A\tN/A\t \t\t \tBiological samples\t \t\t \tHuman PBMCs reactive to spike protein\tIRCCS Ospedale Policlinico San Martino\u00a0\u2013 Genoa 16132\u00a0\u2013 Italy; Legnano Hospital, Legnano 20025 Italy; Germans Trias i Pujol Research Institute, Badalona 08916\u00a0\u2013 Spain; University of Alcal\u00e1, Alcal\u00e1 de Henares 28801\u00a0\u2013 Spain: Medical University of Graz, Graz 8036\u00a0\u2013 Austria\t\t \t\t \tSoftware and algorithms\t \t\t \tBD FACSuite\u2122 Software\tBD Biosciences\t666983\t \t\t \tOther\t \t\t \tBD\u00ae CompBeads anti-mouse Ig, \u03ba/negative control compensation particles set\tBD Biosciences\t552843\t \tBD\u00ae CompBeads anti-rat and anti-hamster Ig \u03ba/negative control compensation particles set\tBD Biosciences\t552845\t \tBD FACSLyric\u2122 Flow Cytometer\tBD Biosciences\t663029\t \tFalcon\u2122 96-well clear round-bottom not treated microplate, with lid, individually wrapped, sterile, 50/case\tCorning Life Sciences\t351177\t \tFalcon\u2122 5\u00a0mL round-bottom polystyrene test tube, without cap, sterile, 125/pack, 1000/case\tCorning Life Sciences\t352052\t \tFalcon\u2122 5\u00a0mL round-bottom PP test tube, without cap, sterile, 125/pack, 1000/case\tCorning Life Sciences\t352053\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11255,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Materials and equipment",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11279,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "RPMI 1640 complete medium",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11305,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Final concentration</th><th>Amount</th></tr></thead><tbody><tr><td>RPMI 1640</td><td>\u2013</td><td>500\u00a0mL</td></tr><tr><td>Gibco\u2122 Fetal Bovine Serum, qualified, heat inactivated, United States</td><td>10%</td><td>56.1\u00a0mL</td></tr><tr><td>Gibco\u2122 Antibiotic-Antimycotic (100\u00d7)</td><td>1% (v/v)</td><td>5.6\u00a0mL</td></tr><tr><td><bold>Total</bold></td><td><bold>N/A</bold></td><td><bold>561.7\u00a0mL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tFinal concentration\tAmount\t \tRPMI 1640\t\u2013\t500\u00a0mL\t \tGibco\u2122 Fetal Bovine Serum, qualified, heat inactivated, United States\t10%\t56.1\u00a0mL\t \tGibco\u2122 Antibiotic-Antimycotic (100\u00d7)\t1% (v/v)\t5.6\u00a0mL\t \tTotal\tN/A\t561.7\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11535,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "RPMI 1640 Complete Medium is required on day 1 to resuspend and seed the cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11615,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Keep Sterile - Store at\u00a0+4\u00b0C for up to 3\u00a0months.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11667,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Alternatives: Flow Cytometer. Any platform equipped with Blue, Red and Violet Laser, optionally equipped with Yellow Green Laser and or UV laser, compatible with the dyes used in this protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11861,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BVR BD FACSCelesta\u2122 Flow Cytometer;",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11899,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BVRYGUV BD FACSymphony\u2122 A3 Flow Cytometer;",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11944,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BVRYGUV BD FACSymphony\u2122 A5SE Flow Cytometer;",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11991,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BVRYGUV BD LSRFortessa\u2122 Flow Cytometer;",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12033,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BVRYG BD LSR II\u2122 Flow Cytometer;",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12068,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BVRYG BD FACSAria\u2122 II Cell Sorter.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12105,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The following platforms have been used with this protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12164,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Peptivator\u2122 S, S1, S+ spike peptide pool mix (example for 10 samples)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12236,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Volume/sample</th><th>Final amount</th></tr></thead><tbody><tr><td>Peptivator\u2122 S</td><td>2\u00a0\u03bcL /sample</td><td>22\u00a0\u03bcL (2\u00a0\u03bcL overage)</td></tr><tr><td>Peptivator\u2122 S1</td><td>2\u00a0\u03bcL /sample</td><td>22\u00a0\u03bcL (2\u00a0\u03bcL overage)</td></tr><tr><td>Peptivator\u2122 S+</td><td>2\u00a0\u03bcL /sample</td><td>22\u00a0\u03bcL (2\u00a0\u03bcL overage)</td></tr><tr><td><bold>Total</bold></td><td><bold>6\u00a0\u03bcL /sample</bold></td><td><bold>66\u00a0\u03bcL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tVolume/sample\tFinal amount\t \tPeptivator\u2122 S\t2\u00a0\u03bcL /sample\t22\u00a0\u03bcL (2\u00a0\u03bcL overage)\t \tPeptivator\u2122 S1\t2\u00a0\u03bcL /sample\t22\u00a0\u03bcL (2\u00a0\u03bcL overage)\t \tPeptivator\u2122 S+\t2\u00a0\u03bcL /sample\t22\u00a0\u03bcL (2\u00a0\u03bcL overage)\t \tTotal\t6\u00a0\u03bcL /sample\t66\u00a0\u03bcL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12481,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Peptivator\u2122 S, S1, S+ Mix is required on day 1 immediately before seeding cells. Prepare it from working aliquots stored at \u221280\u00b0C and discard the remnant volume which is not used in the experiment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12684,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "These platforms are equipped with BD FACSDiva\u2122 Software.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12743,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Instrument setting",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12762,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In this session useful references are provided for instrument setting and compensation calculation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12862,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Working on the BD FACSLyric\u2122 Flow Cytometer does not require any change in the default photomultiplier amplification provided with the embedded \u201cLYSE WASH\u201d setting. For any other instrument equipped with photomultiplier tubes we do recommend the \u201cVoltage titration\u201d protocol aimed at determining the optimal amplification for each fluorescent channel. Details can be found at https://www.bdbiosciences.com/content/dam/bdb/marketing-documents/BD-FACSDiva-Initial-PMT-Voltages.pdf.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13352,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For the compensation procedure the following protocol must be used https://www.bdbiosciences.com/en-us/products/reagents/flow-cytometry-reagents/research-reagents/compensation-beads.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13535,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Fixable Viability dye signal can be left uncompensated as all positive cells are excluded from the gating strategy.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13651,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Step-by-step method details",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13679,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Coating of wells dedicated to positive controls with purified anti CD3 and anti CD28 monoclonal antibodies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13786,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 2\u00a0h 30\u00a0min or overnight",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13820,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This section describes the preparation of the culture plates which is required by positive control samples incubated in wells coated with CD3 and CD28 antibodies.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13983,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: This step requires sterility, wear gloves and work under sterile hood.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14064,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: CD3 and CD28 mAbs for positive control have a bulk concentration of 1\u00a0mg/mL. Working concentration for both is 1\u00a0\u03bcg/mL: dilute the stock 1:1000 in DPBS to have 1\u00d7 solution.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14247,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dispense 250\u00a0\u03bcL/well.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14271,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Seal the plate and incubate either for 2\u00a0h at\u00a0+37\u00b0C or Overnight at\u00a0+4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14350,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "After incubation, empty the wells by plate inversion (maintain sterility).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14425,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the wells three times by adding 250\u00a0\u03bcL/well of DPBS.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14485,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "If cells are not ready for the experiment do not let wells dry, maintain DPBS in the wells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14577,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Evaluation of antigen specific T\u00a0cells requires a positive control for each of the assessed samples to demonstrate its capacity of upregulating activation markers following stimulation with CD3 and CD28 monoclonal antibodies (mAbs). Positive controls are created by incubating PBMCs in CD3 and CD28 coated wells. Coating can be done for 2\u00a0h at\u00a0+37\u00b0C or Over Night at\u00a0+4\u00b0C. Carefully plan the coating time to avoid delay in the experimental workflow.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15033,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "PBMC stimulation (day 1)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15058,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 30\u00a0min dispensing stimuli and seeding the cells\u00a0+ 4\u00a0h incubation without Brefeldin A\u00a0+ 20\u00a0h incubation with Brefeldin A",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15191,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This section describes how to prepare the appropriate stimuli and seed the cells. PBMCs must be thawed immediately before use according to the preferred laboratory protocol and resuspended at a concentration of 107/mL in RPMI 1640 complete medium.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15439,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Seeding a constant number of 106 cells/wells is crucial to maintain a fixed ratio between cells and stimuli.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15558,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove any residual DPBS from wells coated with CD3 and CD28 mAbs dedicated positive controls.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15653,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add to each test sample well 6\u00a0\u03bcL of Peptivator\u2122 S, S1, S+ Spike peptide pool Mix. Keep test wells far from negative control wells (See troubleshooting problem 1).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15821,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add to each negative control well 6\u00a0\u03bcL of DI water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15875,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dispense 100\u00a0\u03bcL of cell solution in each well (106 cells). Mix gently and carefully with multichannel pipette.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15988,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place into incubator for 4 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16018,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "During this incubation time prepare Brefeldin A (Golgi Plug): dilute 1\u00a0\u03bcL in 100\u00a0\u03bcL of RPMI 1640 Complete Medium to have 10\u00d7 solution.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16158,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "After 4\u00a0h dispense 10\u00a0\u03bcL of Brefeldin A (Golgi Plug) diluted solution to each well and pipette gently.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16264,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate 20\u00a0h overnight at 37\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16299,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Do not use CD28 co-stimulation to enhance T\u00a0cell stimulation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16372,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Following the protocol development, we further tested the effect of using or not using CD28 co-stimulation (1\u00a0\u03bcg/mL) on 26 negative controls and Spike stimulated samples acquired in five different laboratories. To read out the effect, we calculated for each stimulated-unstimulated paired samples the Stimulation Index (S.I.) using the formula reported below.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16740,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The evaluation of each sample requires a negative control without stimulation, a positive control which is seeded in wells coated with CD3 and CD28 mAbs and a test sample which is incubated in the presence of Peptivator\u2122 S, S1, S+ Spike peptide pool Mix.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16997,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CD8+ S.I. is calculated with analogous formula.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17045,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Percentages are calculated out of total CD4+ or out of total CD8+.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17112,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "AIM+ indicates T cells being icCD137bright and ic-CD69+",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17168,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "CD4+ stimulation index with or without CD28 co-stimulation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17227,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "26 samples were stimulated with Peptivator\u2122 S, S1, S+ Spike peptide pool Mix in the presence or absence of CD28 used as co-stimulus. Unstimulated samples were treated accordingly with or without CD28. Multicolor flow cytometry revealed a significantly higher Stimulation Index when samples were not co-stimulated with CD28. The pattern was conserved for total activated (AIM+, left panel) and for cytokine producing (Cyto+AIM+, right panel) CD4+ T\u00a0cells (\u2217\u00a0= p\u00a0<\u00a00.05; \u2217\u2217\u00a0= p\u00a0<\u00a00.005; \u2217\u2217\u2217\u00a0= p\u00a0<\u00a00.0005).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17755,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "CD4+ background activation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17782,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "CD4+ T\u00a0cell background activation was lower in the absence of CD28 co-stimulation, for both total activated CD4+ T\u00a0cells (AIM+, left panel) and for the cytokine-producing subset (Cyto+ AIM+, right panel) (\u2217\u00a0= p\u00a0<\u00a00.05; \u2217\u2217\u00a0= p\u00a0<\u00a00.005; \u2217\u2217\u2217\u00a0= p\u00a0<\u00a00.0005).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18059,
+            "infons": {
+              "file": "tbl1.xml",
+              "id": "tbl1",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Blocking solution (example for 10 samples)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18102,
+            "infons": {
+              "file": "tbl1.xml",
+              "id": "tbl1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Volume / sample</th><th>Final amount</th></tr></thead><tbody><tr><td>FC Block</td><td>1\u00a0\u03bcL /sample</td><td>12\u00a0\u03bcL (2\u00a0\u03bcL overage)</td></tr><tr><td>Brilliant Stain Buffer</td><td>25\u00a0\u03bcL /sample</td><td>300\u00a0\u03bcL (50\u00a0\u03bcL overage)</td></tr><tr><td><bold>Total</bold></td><td><bold>26\u00a0\u03bcL /sample</bold></td><td><bold>312\u00a0\u03bcL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tVolume / sample\tFinal amount\t \tFC Block\t1\u00a0\u03bcL /sample\t12\u00a0\u03bcL (2\u00a0\u03bcL overage)\t \tBrilliant Stain Buffer\t25\u00a0\u03bcL /sample\t300\u00a0\u03bcL (50\u00a0\u03bcL overage)\t \tTotal\t26\u00a0\u03bcL /sample\t312\u00a0\u03bcL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18294,
+            "infons": {
+              "file": "tbl2.xml",
+              "id": "tbl2",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Reagent cocktail for PBMC surface staining (example for 10 samples)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18362,
+            "infons": {
+              "file": "tbl2.xml",
+              "id": "tbl2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Volume / sample</th><th>Final amount</th></tr></thead><tbody><tr><td>Brilliant Stain Buffer</td><td>25\u00a0\u03bcL /sample</td><td>250\u00a0\u03bcL</td></tr><tr><td>CD4 APC-H7</td><td>5\u00a0\u03bcL /sample</td><td>50\u00a0\u03bcL</td></tr><tr><td>CD8 V500-C</td><td>5\u00a0\u03bcL /sample</td><td>50\u00a0\u03bcL</td></tr><tr><td>CD45RA BV786</td><td>5\u00a0\u03bcL /sample</td><td>50\u00a0\u03bcL</td></tr><tr><td>CCR7 PE</td><td>5\u00a0\u03bcL /sample</td><td>50\u00a0\u03bcL</td></tr><tr><td>CXCR5 BV421</td><td>5\u00a0\u03bcL /sample</td><td>50\u00a0\u03bcL</td></tr><tr><td>FVS575V</td><td>10\u00a0\u03bcL /sample</td><td>100\u00a0\u03bcL</td></tr><tr><td><bold>Total</bold></td><td><bold>54\u00a0\u03bcL /sample (90% of theoretical volume)</bold></td><td><bold>600\u00a0\u03bcL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tVolume / sample\tFinal amount\t \tBrilliant Stain Buffer\t25\u00a0\u03bcL /sample\t250\u00a0\u03bcL\t \tCD4 APC-H7\t5\u00a0\u03bcL /sample\t50\u00a0\u03bcL\t \tCD8 V500-C\t5\u00a0\u03bcL /sample\t50\u00a0\u03bcL\t \tCD45RA BV786\t5\u00a0\u03bcL /sample\t50\u00a0\u03bcL\t \tCCR7 PE\t5\u00a0\u03bcL /sample\t50\u00a0\u03bcL\t \tCXCR5 BV421\t5\u00a0\u03bcL /sample\t50\u00a0\u03bcL\t \tFVS575V\t10\u00a0\u03bcL /sample\t100\u00a0\u03bcL\t \tTotal\t54\u00a0\u03bcL /sample (90% of theoretical volume)\t600\u00a0\u03bcL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18728,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "CD4+ and CD8+ T\u00a0cell stimulation index with surface and intracellular staining",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18808,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "9 samples were stimulated with Peptivator\u2122 S, S1, S+ Spike peptide pool mix and subsequently stained with the 12-color panel using surface or intracellular CD4 and CD8 staining. Stimulation Index is calculated as previously explained. The use of intracellular CD4 and CD8 markers did not result in higher Stimulation Index (A and B), rather ic-CD4 staining resulted in higher background activation (C)\u00a0thus lowering the related Stimulation Index (A) (\u2217\u00a0= p\u00a0<\u00a00.05).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19282,
+            "infons": {
+              "file": "tbl3.xml",
+              "id": "tbl3",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Reagent cocktail for PBMC intracellular staining (example for 10 samples)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19356,
+            "infons": {
+              "file": "tbl3.xml",
+              "id": "tbl3",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagent</th><th>Volume / sample</th><th>Final amount</th></tr></thead><tbody><tr><td>Brilliant Stain Buffer</td><td>50\u00a0\u03bcL /sample</td><td>500\u00a0\u03bcL</td></tr><tr><td>CD3 PerCP-Cy5.5</td><td>20\u00a0\u03bcL /sample</td><td>200\u00a0\u03bcL</td></tr><tr><td>CD69 PE-Cy7</td><td>5\u00a0\u03bcL /sample</td><td>50\u00a0\u03bcL</td></tr><tr><td>CD137 APC</td><td>20\u00a0\u03bcL /sample</td><td>200\u00a0\u03bcL</td></tr><tr><td>IFN\u03b3 FITC</td><td>2\u00a0\u03bcL /sample</td><td>20\u00a0\u03bcL</td></tr><tr><td>IL-2 BV711</td><td>2.5\u00a0\u03bcL /sample</td><td>25\u00a0\u03bcL</td></tr><tr><td>TNF-\u03b1 Alexa Fluor\u00ae 700</td><td>0.625\u00a0\u03bcL /sample</td><td>6.25\u00a0\u03bcL</td></tr><tr><td><bold>Total</bold></td><td><bold>90\u00a0\u03bcL /sample (90% of theoretical volume)</bold></td><td><bold>1001.25\u00a0\u03bcL</bold></td></tr></tbody></table>\n"
+            },
+            "text": "Reagent\tVolume / sample\tFinal amount\t \tBrilliant Stain Buffer\t50\u00a0\u03bcL /sample\t500\u00a0\u03bcL\t \tCD3 PerCP-Cy5.5\t20\u00a0\u03bcL /sample\t200\u00a0\u03bcL\t \tCD69 PE-Cy7\t5\u00a0\u03bcL /sample\t50\u00a0\u03bcL\t \tCD137 APC\t20\u00a0\u03bcL /sample\t200\u00a0\u03bcL\t \tIFN\u03b3 FITC\t2\u00a0\u03bcL /sample\t20\u00a0\u03bcL\t \tIL-2 BV711\t2.5\u00a0\u03bcL /sample\t25\u00a0\u03bcL\t \tTNF-\u03b1 Alexa Fluor\u00ae 700\t0.625\u00a0\u03bcL /sample\t6.25\u00a0\u03bcL\t \tTotal\t90\u00a0\u03bcL /sample (90% of theoretical volume)\t1001.25\u00a0\u03bcL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19758,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Samples incubated without CD28 mAb revealed a significantly higher mean CD4+ S.I. (9.4 vs. 4.3; p-Value\u00a0= 0.001) and mean cytokine-producing CD4+ S.I. (13.6 vs. 6.4; p-Value\u00a0= 0.002) (Figure\u00a01), which was driven by a 54% reduction of background activation in unstimulated samples for the total activated CD4+ subset and by a 43% reduction of background activation for the cytokine producing CD4+ subset (Figure\u00a02). In parallel with decreased background activation in unstimulated samples, specific activation was also lower in stimulated samples when CD28 was not used (reduction of activation was 18% and 16% for CD4+ and for cytokine-producing CD4+ respectively). Notably the effect of background reduction was dominant thus leading to the significant increase of S.I. in the absence of CD28 co-stimulation. No relevant variations were reported for the CD8+ compartment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20635,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Processing of PBMCs after stimulation (day 2)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20681,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 2\u00a0h 30\u00a0min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20702,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Surface and intracellular antibody cocktails must be prepared immediately before use: typically, surface cocktail is prepared at the end of incubation time and intracellular cocktail is prepared during cell fixation time.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20934,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: For antibody cocktail preparation, Brilliant Stain Buffer must be always dispensed first.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21034,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: It is not required to consider an excess of volume for the antibody cocktails preparation: the protocol has been set preparing the exact volume calculated for the number of evaluated samples and then dispensing 90% of the required theoretical reagent volume (See table as example).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21326,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Prepare the blocking solution as indicated in Table\u00a01 and store it at 4\u00b0C in the dark until use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21425,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "FVS575V: dilute stock solution 1:100 in PBS. Consider that 10\u00a0\u03bcL/well of diluted solution will be required.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21535,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Prepare the surface reagent cocktail as indicated in Table\u00a02 and store it at 4\u00b0C in the dark until use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21641,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "At the end of incubation add 100\u00a0\u03bcL of DPBS into each well.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21703,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Do not use BSA containing buffer for step 26 as it will interfere with FVS staining.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21798,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin down the plate at 400\u00a0g for 5\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21840,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Empty wells by inversion.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21866,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dispense in each well 26\u00a0\u03bcL of Blocking Solution (Brilliant Stain Buffer\u00a0+ Fc-Block as per Table\u00a01) and incubate 10\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21992,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dispense in each well 54\u00a0\u03bcL of Surface antibody mix including FVS and Brilliant Stain Buffer and resuspend gently.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22109,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate for 20\u00a0min at 18\u00b0C\u201325\u00b0C in the dark.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22160,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "During surface staining, dilute Perm/Wash Buffer from 10\u00d7 to 1\u00d7 in distilled water. A volume of 300\u00a0\u03bcL/sample will be required.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22292,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "At the end of antibody incubation, add 100\u00a0\u03bcL of Stain Buffer BSA to each well and spin down at 400\u00a0g for 5\u00a0min. Empty the wells by inversion.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22439,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 200\u00a0\u03bcL of Fixation/Permeabilization solution, pipette to resuspend the cells and incubate for 20\u00a0min at 18\u00b0C\u201325\u00b0C in the dark. If clogs are visible remove them by using a pipette (See troubleshooting problem 2).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22662,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Use this incubation time to prepare the intracellular Antibody Mix as indicated in Table\u00a03. Spin the cocktail down at 5,000\u201310,000\u00a0g (according to maximum centrifuge rotation speed) for 10\u00a0min to avoid staining smears (See troubleshooting problem 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22918,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin down the plate at 400\u00a0g for 5\u00a0min and empty well by inversion.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22988,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash with 200\u00a0\u03bcL of Perm/Wash Buffer at working concentration and pipette to resuspend the cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23088,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin down at 400\u00a0g for 5\u00a0min and empty wells by inversion.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23149,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 90\u00a0\u03bcL of the reagent mix for IC staining and gently pipette.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23216,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate 20\u00a0min at 18\u00b0C\u201325\u00b0C in the dark.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23263,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "After incubation wash once with 100\u00a0\u03bcL of Perm/Wash Buffer and spin down as done in previous steps.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23365,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer into 5\u00a0mL FACS tubes and resuspend in 400\u00a0\u03bcL of DPBS for acquisition.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23447,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Acquire samples using the intermediate or lowest flow rate and always run distilled water for 1\u00a0min between samples to avoid clogs. Set target acquisition at 150,000 live singlet lymphocytes (See troubleshooting problem 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23672,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Although intracellular staining is mandatory for the CD3 marker, this is not required for the CD4 and CD8 molecules. CD4+ and CD8+ intracellular vs surface (s) staining was assessed in nine donors, revealing a lower mean ic-CD4+ vs s-CD4+ S.I. (ic-CD4+ S.I.\u00a0= 5.3; s-CD4+ S.I.\u00a0= 8.7; p-Value\u00a0= 0.036) (Figure\u00a03). No significant differences were detected for the CD8+ subset. For the purpose of this test CD4 APC-H7 and CD8 V500-C reagents were added either to the surface or to the intracellular antibody cocktails and samples were stained in parallel after activation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24252,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This section describes the staining and fixation protocol for surface and intracellular markers.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24349,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Expected outcomes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24367,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: To correctly set the gate hierarchy, refer to the scheme on the lower right side of Figure\u00a04.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24468,
+            "infons": {
+              "file": "gr4.jpg",
+              "id": "fig4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Definition of the main T\u00a0cell populations of interest and related gate hierarchy",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24550,
+            "infons": {
+              "file": "gr4.jpg",
+              "id": "fig4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Plots from (A\u2013E) display the relevant gates around the following subsets: Live Lympho Monocytes (A), Live Lymphocytes (B), SInglet live lymphocytes (C), Total ic-CD3 and ic-CD137bright ic-CD3 (D), and CD4+ and CD8+ T cells (E).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24780,
+            "infons": {
+              "file": "gr5.jpg",
+              "id": "fig5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Definition of AIM+ helper and cytotoxic T lymphocytes and related gate hierarchy",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24861,
+            "infons": {
+              "file": "gr5.jpg",
+              "id": "fig5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Plots from (A\u2013D) display the relevant gates around the following subsets: ic-CD69+ ic-CD137bright on stimulated and unstimulated CD4+ T cells (A, C) and ic-CD69+ ic-CD137bright on stimulated and unstimulated CD8+ T cells (B, D).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25092,
+            "infons": {
+              "file": "gr6.jpg",
+              "id": "fig6",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Definition of cytokine producing AIM+ helper T lymphocytes and related gate hierarchy",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25178,
+            "infons": {
+              "file": "gr6.jpg",
+              "id": "fig6",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Plots from (A\u2013F) display the relevant gates around the following subsets: IFN-\u03b3 on stimulated and unstimulated CD4+ T cells (A, D), TNF-\u03b1 on stimulated and unstimulated CD4+ T cells (B, E), and IL-2 on stimulated and unstimulated CD4+ T cells (C, F).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25437,
+            "infons": {
+              "file": "gr7.jpg",
+              "id": "fig7",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Definition of cytokine producing AIM+ cytotoxic T lymphocytes and related gate hierarchy",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25526,
+            "infons": {
+              "file": "gr7.jpg",
+              "id": "fig7",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Plots from (A\u2013F) display the relevant gates around the following subsets: IFN-\u03b3 on stimulated and unstimulated CD8+ T cells (A, D), TNF-\u03b1 on stimulated and unstimulated CD8+ T cells (B, E), and IL-2 on stimulated and unstimulated CD8+ T cells (C, F).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25785,
+            "infons": {
+              "file": "gr8.jpg",
+              "id": "fig8",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Definition of total and AIM+ helper and cytotoxic T\u00a0cell maturation curves",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 25861,
+            "infons": {
+              "file": "gr8.jpg",
+              "id": "fig8",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Plots from (A\u2013D) display quadrant gates used to define the maturation curves on Total CD4+ T cells (A), AIM+ CD4+ T cells (B), Total CD8+ T cells (C), and AIM+ CD8+ T cells (D).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26041,
+            "infons": {
+              "file": "gr9.jpg",
+              "id": "fig9",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Definition of total and AIM+ T follicular helper (Tfh) CD4+ lymphocytes and related gate hierarchy",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26140,
+            "infons": {
+              "file": "gr9.jpg",
+              "id": "fig9",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Total CD4+ Follicular helper T cells have been defined as CXCR5+ (A, C) and CD45RA- (B, D) gated on stimulated and unstimulated samples, respectively. AIM+ Tfh are defined by intersecting Total CD4+ Tfh with AIM+ CD4+ T cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26367,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In this section, examples of analyzed data from SARS-CoV-2 reactive samples are provided, and the details of the gating strategy are explained. Figures\u00a04, 5, 6, 7, 8, and 9 below illustrate the approach.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26572,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Plot 4A (FSC vs. Live/Dead on All events) was used to gate live lympho-monocytes. Typically, dead cells being positive for fixable viability stain have low forward scatter and partially overlap with debris.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26779,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: These gates may require small adjustment between stimulated and unstimulated samples. Stimulation may in fact slightly influence scatter parameters.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26938,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Subsequently plot 4B (FSC vs. SSC on Live lympho-monocytes) was created to gate lymphocytes only. Gating after dead cell exclusion will be facilitated; finally plot 4C (FSC-A vs. FSC-H on Live Lymphocytes) was used to gate singlets.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27171,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Having defined singlet live lymphocytes, plot 4D (ic-CD3 vs. ic-CD137 on singlet live lymphocytes) was adopted to gate all the ic-CD3+ events. The same plot was also used to gate the ic-CD3+, ic-CD137bright cluster.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27387,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: ic-CD137bright gate positioning must be the same for stimulated and unstimulated samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27487,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: To correctly set the gate hierarchy, refer to the scheme on the right side of Figure\u00a05.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27582,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Plot 4E (CD4 vs. CD8 on ic-CD3+ T\u00a0cells) was then created to gate CD4+ helper T\u00a0cells and CD8+ cytotoxic T\u00a0cells. Note that gating is done on Total ic-CD3+ events and not on ic-CD137bright events (Figure\u00a04).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27794,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Activated CD4+ T\u00a0cells were then gated using plots 5A and 5C (ic-CD137 vs. ic-CD69 on CD4+ T\u00a0cells). \u201cCD69+/icCD137bright\u201d gate in plots 5A and 5C was then intersected with \u201cic-CD137bright\u201d on plot 4D using \u201cAND\u201d logical operator to define AIM+ CD4+ T\u00a0cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28068,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Gate positioning must be the same for stimulated and unstimulated samples. Some background in unstimulated sample is always expected.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28212,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: To correctly set the gate hierarchy, refer to the scheme on the lower side of Figure\u00a06.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28307,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Activated CD8+ T\u00a0cells were gated using plots 5B and 5D (ic-CD137 vs. ic-CD69 on CD8+ T\u00a0cells). \u201cCD69+/icCD137bright\u201d gate in plots 5B and 5D was then intersected with \u201cic-CD137bright\u201d on plot 4D using \u201cAND\u201d logical operator to define AIM+ CD8+ T\u00a0cells (Figure\u00a05).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28588,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Plots showing ic-CD137 vs. individual cytokines were created on CD4+ T\u00a0cells to gate stimulated (6A, 6B, 6C) and unstimulated T helper cells (6D, 6E, 6F). Gates are capturing single cytokine+ ic-CD137bright elements.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28806,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Individual cytokine gates must be added to each other using the \u201cOR\u201d logical operator to define CD4+ T\u00a0cell producing any of the cytokines.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28951,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Gate positioning must be the same for stimulated and unstimulated samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29036,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: To correctly set the gate hierarchy, refer to the scheme on the lower side of Figure\u00a07.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29131,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cytokine producing CD4+ T\u00a0cell population is then intersected with AIM+ CD4+ population (Figure\u00a06).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29233,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Plots showing ic-CD137 vs. individual cytokines were created also on CD8+ T\u00a0cells to gate stimulated (7A, 7B, 7C) and unstimulated T cytotoxic cells (7D, 7E, 7F). Gates are capturing single cytokine+ ic-CD137bright elements.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29459,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Individual cytokine gates must be added to each other using the \u201cOR\u201d logical operator to define CD8+ T\u00a0cell producing any of the cytokines.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29604,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Gate positioning must be the same for stimulated and unstimulated samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29689,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cytokine producing CD8+ T\u00a0cell is then intersected with AIM+ CD8+ population (Figure\u00a07).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29780,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To define CD4+ and CD8+ maturation curves plots 8A and 8C (CD45RA vs. CCR7 on CD4+ and CD8+ respectively) were used to place quadrant gates.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29921,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: AIM+ CD4+ T\u00a0cells are expected to be mainly effector memory whereas AIM+ CD8+ T\u00a0cells are expected to be mainly TEMRA.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30048,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Each quadrant was intersected using the \u201cAND\u201d logical operator with AIM+ CD4+ or AIM+ CD8+ to generate plots 8B and 8D respectively defining AIM+ CD4+ and AIM+ CD8+ maturation curves (Figure\u00a08).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30248,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Finally, plots 9A and 9C (ic-CD137 vs. CXCR5 on CD4+ T\u00a0cells) were used to gate CXCR5+ events, and plots 9B and 9D (CD45RA vs. CXCR5 on CD4+ T\u00a0cells) to gate CD45RA- cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30423,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Gates were intersected to generate the CD4+ Tfh population using \u201cAND\u201d logical operator.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30516,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Subsequently, the CD4+ Tfh population was intersected with the AIM+ CD4+ to generate the AIM+ CD4+ Tfh subset (Figure\u00a09).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30639,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Quantification and statistical analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30679,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "AIM+ CD4+ as percentage of total CD4+.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30718,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cytokine producing AIM+ CD4+ as percentage of total CD4+.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30776,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "AIM+ Tfh CD4+ as percentage of total CD4+.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30819,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "AIM+ CD8+ as percentage of total CD8+.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30858,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cytokine producing AIM+ CD8+ as percentage of total CD8+.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30916,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For both stimulated and unstimulated samples, calculate the percentages of:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30992,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For each of the subsets, calculate the ratio between stimulated and unstimulated sample, an example is provided here below for AIM+ CD4+ T\u00a0cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31139,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The number of AIM+ collected events in the stimulated sample is \u2265 20. This is in fact considered the lower number of required events to detect a given subset.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31300,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The stimulation Index is \u2265 3.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31332,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Sample can be classified as responder for a given subset if both:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31398,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In this section, data reporting through calculation of Stimulation Index is explained.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31485,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In the 26-donor group that we analyzed for the purpose of this protocol, a single subject displayed CD4+ activation below the threshold of 20 events and two subjects displayed CD8+ activation below the threshold of 20 events; all others were above the threshold. CD4+ response (stimulation index \u22653) was detected in 20 out of 25 samples and CD8+ response (stimulation Index \u22653) was detected in 8 out of 24 samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31904,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Limitations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31916,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "This protocol is designed for using antigenic peptide pools. Use of whole proteins may require longer incubation time to allow processing.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32055,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "The protocol uses 106 PBMCs/sample which may not be enough to have more than 20 events in all cell subsets. If reporting at single donor level is required, we recommend working with a higher number of cells to get the required numbers, for any specific subset of interest (i.e., AIM+ CD4+ Tfh cells).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32356,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Correlative data on expression of other activation induced markers such as CD40L and CD25 within\u00a0this protocol has not been examined and is a subject for future evaluation. Additionally, the protocol is likely to be highly adaptable to testing T-cell function in additional settings, such\u00a0as immuno-oncology, by modifying the stimulating peptides, which is another area for future work.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32745,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Troubleshooting",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32761,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 1",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32771,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Unwanted activation of unstimulated samples (Related to step 7 in \u201cPBMC stimulation (Day 1)\u201d Section).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32878,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32897,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "We do recommend seeding stimulated and unstimulated samples in different plates or in very separated lanes of the same plate to avoid any cross-well contamination with antigen droplets.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33083,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33093,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Clog formation during sample processing (Related to step 25 in \u201cprocessing of PBMCs after stimulation (Day 2)\u201d section).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33218,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33237,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Clogs may be detected upon visual inspection following cell fixation. We do recommend removing them using pipettes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33353,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 3",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33363,
+            "infons": {
+              "file": "gr10.jpg",
+              "id": "fig10",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Smear generated by IL-2 BV711 antibody",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33402,
+            "infons": {
+              "file": "gr10.jpg",
+              "id": "fig10",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "A smear can be randomly observed on IL-2 BV711 plots (red arrow on left plot) which can be eliminated by spinning the intracellular staining antibody cocktail (right plot).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33575,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "A smear may appear on IL-2 BV711 dot plots (Related to step 26 in \u201cprocessing of PBMCs after stimulation (Day 2)\u201d Section). (Figure 10).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33716,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33735,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "If you happen to see smear on the IL-2 BV711 dot plot, spin down the intracellular staining antibody cocktail to eliminate the smear. Spin the cocktail down at 5,000\u201310,000\u00a0g (according to maximum centrifuge rotation speed) for 10\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33975,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 4",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33985,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Clogs during flow cytometry acquisition (Related to step 34 in \u201cprocessing of PBMCs after stimulation (Day 2)\u201d section).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34110,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34129,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "To prevent flow cytometry clogs during acquisition, briefly run distilled water for 1\u00a0min after each sample. Normally, filtration is not required and not recommended as it may generate cell loss.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34326,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_1"
+            },
+            "text": "Resource availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34348,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Lead contact",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34361,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Further information and requests for resources and reagents should be directed to and will be fulfilled by the lead contact, Daniela Fenoglio (daniela.fenoglio@unige.it).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34532,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Technical contact",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34550,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Technical questions on executing this protocol should be directed to and will be answered by the technical contact, Gianluca Rotta (gianluca.rotta@bd.com).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34706,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Materials availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34729,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "This study did not generate new unique reagents.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34778,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Data and code availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34805,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "This study did not generate data set or code.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34851,
+            "infons": {
+              "section_type": "ACK_FUND",
+              "type": "title_1"
+            },
+            "text": "Acknowledgments",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34867,
+            "infons": {
+              "section_type": "ACK_FUND",
+              "type": "paragraph"
+            },
+            "text": "Reagents have been provided under Material Transfer Agreement by BD Switzerland S\u00e0rl.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34954,
+            "infons": {
+              "section_type": "AUTH_CONT",
+              "type": "title_1"
+            },
+            "text": "Author contributions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 34975,
+            "infons": {
+              "section_type": "AUTH_CONT",
+              "type": "paragraph"
+            },
+            "text": "G.R.: conceptualization, data curation, formal analysis, and writing\u00a0\u2013 original draft. V.A., S.J.B., M.D., M.F., A.G., S.H.G., I.M.R., M.M., D.J.J., J.M., V.P., J.P., B.P., H.S., C.R.M.U., and S.V.: investigation and writing\u00a0\u2013 review and editing. D.F.: conceptualization and writing\u00a0\u2013 review and editing.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35289,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "title_1"
+            },
+            "text": "Declaration of interests",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35314,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "paragraph"
+            },
+            "text": "G.R., S.J.B., M.D., I.M.R., J.P., and S.V. are employees of Becton, Dickinson and Company.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35405,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "References",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35416,
+            "infons": {
+              "name_0": "surname:Altosole;given-names:T.",
+              "name_1": "surname:Rotta;given-names:G.",
+              "name_2": "surname:Uras;given-names:C.R.M.",
+              "name_3": "surname:Bornheimer;given-names:S.J.",
+              "name_4": "surname:Fenoglio;given-names:D.",
+              "pub-id_doi": "10.1016/j.jim.2023.113443",
+              "section_type": "REF",
+              "source": "J.\u00a0Immunol. Methods",
+              "type": "ref",
+              "volume": "515",
+              "year": "2023"
+            },
+            "text": "An optimized flow cytometry protocol for simultaneous detection of T\u00a0cell activation\u00a0induced markers and intracellular cytokines: Application to SARS-CoV-2 immune\u00a0individuals",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35594,
+            "infons": {
+              "name_0": "surname:Binayke;given-names:A.",
+              "name_1": "surname:Zaheer;given-names:A.",
+              "name_2": "surname:Vishwakarma;given-names:S.",
+              "name_3": "surname:Singh;given-names:S.",
+              "name_4": "surname:Sharma;given-names:P.",
+              "name_5": "surname:Chandwaskar;given-names:R.",
+              "name_6": "surname:Gosain;given-names:M.",
+              "name_7": "surname:Raghavan;given-names:S.",
+              "name_8": "surname:Murugesan;given-names:D.R.",
+              "name_9": "surname:Kshetrapal;given-names:P.",
+              "pub-id_doi": "10.1038/s41541-023-00794-9",
+              "section_type": "REF",
+              "source": "NPJ Vaccines",
+              "type": "ref",
+              "volume": "9",
+              "year": "2024"
+            },
+            "text": "A quest for universal anti-SARS-CoV-2 T\u00a0cell assay: systematic review, meta-analysis, and experimental validation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35709,
+            "infons": {
+              "fpage": "1489",
+              "lpage": "1501.e15",
+              "name_0": "surname:Grifoni;given-names:A.",
+              "name_1": "surname:Weiskopf;given-names:D.",
+              "name_2": "surname:Ramirez;given-names:S.I.",
+              "name_3": "surname:Mateus;given-names:J.",
+              "name_4": "surname:Dan;given-names:J.M.",
+              "name_5": "surname:Moderbacher;given-names:C.R.",
+              "name_6": "surname:Rawlings;given-names:S.A.",
+              "name_7": "surname:Sutherland;given-names:A.",
+              "name_8": "surname:Premkumar;given-names:L.",
+              "name_9": "surname:Jadi;given-names:R.S.",
+              "pub-id_doi": "10.1016/j.cell.2020.05.015",
+              "pub-id_pmid": "32473127",
+              "section_type": "REF",
+              "source": "Cell",
+              "type": "ref",
+              "volume": "181",
+              "year": "2020"
+            },
+            "text": "Targets of T Cell Responses to SARS-CoV-2 Coronavirus in Humans with COVID-19 Disease and Unexposed Individuals",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35821,
+            "infons": {
+              "fpage": "1043",
+              "lpage": "1049",
+              "name_0": "surname:W\u00f6lfl;given-names:M.",
+              "name_1": "surname:Kuball;given-names:J.",
+              "name_2": "surname:Eyrich;given-names:M.",
+              "name_3": "surname:Schlegel;given-names:P.G.",
+              "name_4": "surname:Greenberg;given-names:P.D.",
+              "pub-id_doi": "10.1002/cyto.a.20594",
+              "pub-id_pmid": "18561198",
+              "section_type": "REF",
+              "source": "Cytometry A",
+              "type": "ref",
+              "volume": "73",
+              "year": "2008"
+            },
+            "text": "Use of CD137 to study the full repertoire of CD8+ T\u00a0cells without the need to know epitope specificities",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35927,
+            "infons": {
+              "fpage": "179",
+              "lpage": "191",
+              "name_0": "surname:Litjens;given-names:N.H.R.",
+              "name_1": "surname:de Wit;given-names:E.A.",
+              "name_2": "surname:Baan;given-names:C.C.",
+              "name_3": "surname:Betjes;given-names:M.G.H.",
+              "pub-id_doi": "10.1111/cei.12152",
+              "pub-id_pmid": "23750604",
+              "section_type": "REF",
+              "source": "Clin. Exp. Immunol.",
+              "type": "ref",
+              "volume": "174",
+              "year": "2013"
+            },
+            "text": "Activation-induced CD137 is a fast assay for identification and\u00a0multi-parameter flow cytometric analysis\u00a0of alloreactive T\u00a0cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36059,
+            "infons": {
+              "fpage": "270",
+              "lpage": "274",
+              "name_0": "surname:Braun;given-names:J.",
+              "name_1": "surname:Loyal;given-names:L.",
+              "name_2": "surname:Frentsch;given-names:M.",
+              "name_3": "surname:Wendisch;given-names:D.",
+              "name_4": "surname:Georg;given-names:P.",
+              "name_5": "surname:Kurth;given-names:F.",
+              "name_6": "surname:Hippenstiel;given-names:S.",
+              "name_7": "surname:Dingeldey;given-names:M.",
+              "name_8": "surname:Kruse;given-names:B.",
+              "name_9": "surname:Fauchere;given-names:F.",
+              "pub-id_doi": "10.1038/s41586-020-2598-9",
+              "pub-id_pmid": "32726801",
+              "section_type": "REF",
+              "source": "Nature",
+              "type": "ref",
+              "volume": "587",
+              "year": "2020"
+            },
+            "text": "SARS-CoV-2-reactive T\u00a0cells in healthy donors and\u00a0patients with COVID-19",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36134,
+            "infons": {
+              "name_0": "surname:Draghi;given-names:D.",
+              "name_1": "surname:Chamberlain;given-names:C.A.",
+              "name_2": "surname:Khan;given-names:S.",
+              "name_3": "surname:Papp;given-names:K.",
+              "name_4": "surname:Lauss;given-names:M.",
+              "name_5": "surname:Soraggi;given-names:S.",
+              "name_6": "surname:Radic;given-names:H.D.",
+              "name_7": "surname:Mario;given-names:P.M.",
+              "name_8": "surname:Harbst;given-names:K.",
+              "name_9": "surname:Gokuldass;given-names:A.",
+              "pub-id_doi": "10.3389/fimmu.2021.705422",
+              "section_type": "REF",
+              "source": "Front. Immunol.",
+              "type": "ref",
+              "volume": "12",
+              "year": "2021"
+            },
+            "text": "Rapid Identification of the Tumor-Specific Reactive TIL Repertoire via Combined Detection of CD137, TNF, and IFN\u03b3, Following Recognition of Autologous Tumor-Antigens",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36304,
+            "infons": {
+              "name_0": "surname:Shatrova;given-names:A.N.",
+              "name_1": "surname:Mityushova;given-names:E.V.",
+              "name_2": "surname:Vassilieva;given-names:I.O.",
+              "name_3": "surname:Aksenov;given-names:N.D.",
+              "name_4": "surname:Zenin;given-names:V.V.",
+              "name_5": "surname:Nikolsky;given-names:N.N.",
+              "name_6": "surname:Marakhova;given-names:I.I.",
+              "pub-id_doi": "10.1371/journal.pone.0167215",
+              "section_type": "REF",
+              "source": "PLoS One",
+              "type": "ref",
+              "volume": "11",
+              "year": "2016"
+            },
+            "text": "Time-Dependent\u00a0Regulation of IL-2R \u03b1-Chain (CD25)\u00a0Expression by TCR Signal Strength and\u00a0IL-2-Induced STAT5 Signaling in Activated Human Blood T Lymphocytes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36464,
+            "infons": {
+              "fpage": "301",
+              "lpage": "304",
+              "name_0": "surname:Simms;given-names:P.E.",
+              "name_1": "surname:Ellis;given-names:T.M.",
+              "pub-id_doi": "10.1128/cdli.3.3.301-304.1996",
+              "pub-id_pmid": "8705673",
+              "section_type": "REF",
+              "source": "Clin. Diagn. Lab. Immunol.",
+              "type": "ref",
+              "volume": "3",
+              "year": "1996"
+            },
+            "text": "Utility of Flow Cytometric Detection of CD69 Expression as a Rapid Method for Determining Poly- and Oligoclonal Lymphocyte Activation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36598,
+            "infons": {
+              "fpage": "2823",
+              "lpage": "2833",
+              "name_0": "surname:Buccisano;given-names:F.",
+              "name_1": "surname:Palmieri;given-names:R.",
+              "name_2": "surname:Piciocchi;given-names:A.",
+              "name_3": "surname:Arena;given-names:V.",
+              "name_4": "surname:Maurillo;given-names:L.",
+              "name_5": "surname:Del Principe;given-names:M.I.",
+              "name_6": "surname:Paterno;given-names:G.",
+              "name_7": "surname:Irno-Consalvo;given-names:M.A.",
+              "name_8": "surname:Ottone;given-names:T.",
+              "name_9": "surname:Divona;given-names:M.",
+              "pub-id_doi": "10.3324/haematol.2021.279777",
+              "pub-id_pmid": "35295076",
+              "section_type": "REF",
+              "source": "Haematologica",
+              "type": "ref",
+              "volume": "107",
+              "year": "2022"
+            },
+            "text": "Clinical relevance of an objective flow cytometry approach based on limit of\u00a0detection and limit of quantification for\u00a0measurable residual disease assessment\u00a0in\u00a0acute myeloid leukemia. A post-hoc analysis of the GIMEMA AML1310 trial (2022)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

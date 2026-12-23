@@ -1,0 +1,182 @@
+[
+  {
+    "ingredient_name": "Annexin V conjugate solution",
+    "category": "Reagent",
+    "supplier": "Biotium",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "μg per 20 mL",
+    "evidence_text": "we use 10 μg Annexin V to stain 20 mL of cell media. This step is performed following the manufacturer's instructions: https://biotium.com/wp-content/uploads/2016/12/PI-AnnexinV.pdf"
+  },
+  {
+    "ingredient_name": "1× PBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "Keep the remaining adherent cells in the T75 flask in 5 mL of 1× PBS to rinse away the dye"
+  },
+  {
+    "ingredient_name": "RPMI 1640",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Resuspend the cell pellet into 20 mL fresh media (e.g., RPMI 1640)"
+  },
+  {
+    "ingredient_name": "fixation reagent",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add ∼2.73 mL of fixation reagent to 20 mL of cells."
+  },
+  {
+    "ingredient_name": "permeabilizing solution",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Fill each tube with 40 mL of permeabilizing solution at RT."
+  },
+  {
+    "ingredient_name": "Tris",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Tris will react with formaldehyde, rendering it inactive. When 160 mL of permeabilization/quenching buffer is added to ∼23 mL of cells in 4% formaldehyde, the molar amount of Tris (0.032 moles) slightly exceeds that of formaldehyde"
+  },
+  {
+    "ingredient_name": "formaldehyde",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "4%",
+    "unit": "%",
+    "evidence_text": "∼23 mL of cells in 4% formaldehyde, the molar amount of Tris (0.032 moles) slightly exceeds that of formaldehyde (∼0.03 moles)"
+  },
+  {
+    "ingredient_name": "DAPI solution",
+    "category": "Dye",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "μg/mL",
+    "evidence_text": "Add DAPI solution to a final concentration of 5 μg/mL."
+  },
+  {
+    "ingredient_name": "sodium azide",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.02%",
+    "unit": "%",
+    "evidence_text": "the resuspended cells can be stored at 4°C for a few days following addition of sodium azide (e.g. 0.02%)"
+  },
+  {
+    "ingredient_name": "ATTO-643 phalloidin conjugate",
+    "category": "Stain",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "100",
+    "unit": "nM",
+    "evidence_text": "we use phalloidin at a final concentration 100 nM by a 1:100 dilution of a 10 μM stock solution"
+  },
+  {
+    "ingredient_name": "TUBB4A antibodies",
+    "category": "Antibody",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "μg/mL",
+    "evidence_text": "We immunostained the RPMI 8226 cells with TUBB4A antibodies at a final concentration of 10 μg /mL from 1:30 dilution of a 300 μg /mL stock concentration"
+  },
+  {
+    "ingredient_name": "Biotium CF568 Mix-n-Stain kit",
+    "category": "Laboratory kits",
+    "supplier": "Biotium",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "obtained following the probe conjugation with Biotium CF568 Mix-n-Stain kit according to the manufacturer's instructions"
+  },
+  {
+    "ingredient_name": "RPMI 8226 cells",
+    "category": "Cell lines",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "We immunostained the RPMI 8226 cells with TUBB4A antibodies"
+  },
+  {
+    "ingredient_name": "25 mm cover glass",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Place the 25 mm cover glass with the labeled side up at the bottom of a flat bottom 50 mL tube."
+  },
+  {
+    "ingredient_name": "mounting medium",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "If imaging with an oil lens, carefully aspirate PBS and slowly add mounting medium in an amount sufficient to cover the cells."
+  },
+  {
+    "ingredient_name": "aluminum foil",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Cover the flask with aluminum foil to block light exposure."
+  },
+  {
+    "ingredient_name": "0.5 mL Eppendorf tube",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Transfer 0.2 mL of the cell suspension (about 200,000 cells) into a 0.5 mL Eppendorf tube."
+  },
+  {
+    "ingredient_name": "50 mL conical tube",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Collect media with floating cells into a 50 mL conical tube."
+  },
+  {
+    "ingredient_name": "15 mL conical tube",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Combine the suspensions from all the 50 mL tubes into a single 15 mL conical tube"
+  },
+  {
+    "ingredient_name": "Abdos 3 mL low density polyethylene Pasteur pipette tip",
+    "category": "Consumables",
+    "supplier": "Abdos",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Un-stick the glass from the bottom of the tube with something long and sharp, such as an Abdos 3 mL low density polyethylene Pasteur pipette tip cut with scissors at a sharp angle."
+  }
+]

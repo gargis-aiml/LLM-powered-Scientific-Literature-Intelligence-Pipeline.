@@ -1,0 +1,1646 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260127",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC1513550",
+        "infons": {
+          "license": "CC BY"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1186/1477-5956-4-14",
+              "article-id_pmc": "PMC1513550",
+              "article-id_pmid": "16790042",
+              "article-id_publisher-id": "1477-5956-4-14",
+              "fpage": "14",
+              "journal-title": "Proteome Science",
+              "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+              "lpage": "14",
+              "name_0": "surname:Braitbard;given-names:Ori",
+              "name_1": "surname:Bishara-Shieban;given-names:Janette",
+              "name_2": "surname:Glickstein;given-names:Hava",
+              "name_3": "surname:Kott-Gutkowski;given-names:Miriam",
+              "name_4": "surname:Pace;given-names:Umberto",
+              "name_5": "surname:Rund;given-names:Deborah G",
+              "name_6": "surname:Stein;given-names:Wilfred D",
+              "section_type": "TITLE",
+              "type": "front",
+              "volume": "4",
+              "year": "2006"
+            },
+            "text": "An ELISA-based procedure for assaying proteins in digests of human leukocytes and cell lines, using specifically selected peptides and appropriate antibodies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 158,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Background",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 169,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "We describe the application of an ELISA-based assay (the Peptidomatrix) that can be used to simultaneously identify and quantitate a number of proteins in biological samples. The biological sample (blood component, biopsy, culture or other) is first lysed to release all the proteins, without any additional separation. The denatured proteins in the sample are then digested in bulk with the desired proteolytic enzyme(s). The peptides in the digest are then assayed by appropriate antibodies, using a competition ELISA protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 699,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Results",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 707,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "As an example of its use, the present paper applies the Peptidomatrix to the assay of four membrane proteins MDR1 (P-glycoprotein or ABCB1), MRP1 (ABCC1), BCRP/MXR (ABCG2) and the alpha subunit of the Na, K_ATPase (ATP1A1), present in a number of cell lines and in human lymphocytes. We show that we can detect and quantitate these proteins, using a series of peptide-antibody pairs, and that we can differentiate between cell lines or cell preparations that express the target proteins and those that do not.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1217,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Conclusion",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1228,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "We have devised a simple, ELISA-based proteomics assay that enables the quantitation of designated proteins in a cell or tissue sample, and that can be used in any laboratory, with minimal specialized equipment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1440,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Background",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1451,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The revolution in biology initiated by the Genome Project is being further stimulated by research aimed at the elucidation of the proteome, the complement of proteins expressed by an organism. Proteomics aims to develop methods for providing a total accounting of the proteins present in a biological sample, with all the valuable insights that will flow from achieving this aim Much proteomics research employs techniques such as 2D gel electrophoresis for the separation of the protein mixtures followed by the use of HPLC and mass spectroscopy technology for the identification of the target proteins. However, there is a definite need for simpler and less costly methods that can identify a limited number of proteins in a biological sample, as needed in small clinical or research laboratories.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2251,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "In this paper we describe an ELISA-based assay, the Peptidomatrix, based on a procedure which has been developed to identify and quantitate proteins in biopsies and other biological samples. Since the principle of the assay is the use of peptides derived from a tryptic digest of the sample, it can be used on samples that have undergone denaturation. Thus, an advantage of the Peptidomatrix is that the procedure does not require that the target protein be present in its native form. In addition, no prior isolation and purification of the protein target is required for setting up the assay. All that is needed is knowledge of the sequence of the protein (or of the mRNA that codes for it).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2945,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The biological sample (blood fraction, biopsy, culture or other) is first lysed to release all the proteins, without any additional separation. The denatured proteins in the sample are then digested in bulk with the desired proteolytic enzyme(s). The peptides in the digest are then assayed by appropriate antibodies, using a competition ELISA protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3299,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The Peptidomatrix assay is based on competition between a peptide derived from a proteolytic digest of the sample and an identical synthetic peptide, which has been pre-bound to the ELISA plate, for an appropriate antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3523,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "title_1"
+            },
+            "text": "Results",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3531,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The Peptidomatrix assay uses peptides that are chosen as being (i) specific for a target protein and (ii) present amongst the products of tryptic digestion of that protein. We subjected the membrane protein transporters MDR1 (or ABCB1 i.e. P-glycoprotein 1), MXR (or BCRP i.e. ABCG2) and MRP1 (ABCC1) the alpha chain of Na, K-ATPase (ATP1A1) to a virtual tryptic digestion and from the products of digestion, we selected the peptides of length 7 to 15 amino-acids. Each one of these peptides was analyzed using the BLAST program (see methods). A desirable peptide contains only matches that are 5 amino acids or shorter, and a minimal number of them. The peptides chosen are listed in Table 1.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4225,
+            "infons": {
+              "file": "T1.xml",
+              "id": "T1",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "The peptides and antibodies used throughout this study. Note that all these peptides have a cysteine at their N terminus, which has been added for conjugating them to a carrier protein for the immunization.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4432,
+            "infons": {
+              "file": "T1.xml",
+              "id": "T1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><td align=\"left\">Peptide name</td><td align=\"left\">Sequences</td><td align=\"left\">Location</td><td align=\"left\">Serum from rabbit</td></tr></thead><tbody><tr><td align=\"left\">MDR1 P1</td><td align=\"left\"><bold>C</bold>QDVSWFDDPK</td><td align=\"left\">799\u2013808</td><td align=\"left\">#64840, #64841</td></tr><tr><td align=\"left\">MDR1 P3</td><td align=\"left\"><bold>C</bold>SEIDALEMSSNDSR</td><td align=\"left\">646\u2013659</td><td align=\"left\">#65158, #64541</td></tr><tr><td align=\"left\">MDR1 P494</td><td align=\"left\">MPNTLEGNVT<bold>K</bold></td><td align=\"left\">1027\u20131036</td><td align=\"left\">C494 (Commercial monoclonal antibody)</td></tr><tr><td/><td/><td/><td/></tr><tr><td align=\"left\">MXR P1</td><td align=\"left\"><bold>C</bold>VGTQFIR</td><td align=\"left\">178\u2013184</td><td align=\"left\">#65158, #64541</td></tr><tr><td align=\"left\">MXR P2</td><td align=\"left\"><bold>C</bold>LAEIYVNSSFYK</td><td align=\"left\">332\u2013343</td><td align=\"left\">#64795, #64850</td></tr><tr><td align=\"left\">MXR P3</td><td align=\"left\"><bold>C</bold>EISYTTSFCHQLR</td><td align=\"left\">366\u2013378</td><td align=\"left\">#64795, #64850</td></tr><tr><td align=\"left\">MXR P4</td><td align=\"left\"><bold>C</bold>LFIHYISGYYR</td><td align=\"left\">454\u2013465</td><td align=\"left\">#64853, #64851</td></tr><tr><td align=\"left\">MXR P5</td><td align=\"left\"><bold>C</bold>NDSTGIQNR</td><td align=\"left\">418\u2013426</td><td align=\"left\">#64853, #64851</td></tr><tr><td/><td/><td/><td/></tr><tr><td align=\"left\">MRP1 P1</td><td align=\"left\"><bold>C</bold>PSDLLQQR</td><td align=\"left\">1511\u20131518</td><td align=\"left\">#A0151, #A0152</td></tr><tr><td align=\"left\">MRP1 P2</td><td align=\"left\"><bold>C</bold>DLWSLNK</td><td align=\"left\">240\u2013246</td><td align=\"left\">#A0151, #A0152</td></tr><tr><td/><td/><td/><td/></tr><tr><td align=\"left\">NaK ATPase P1</td><td align=\"left\"><bold>C</bold>IPFNSTNK</td><td align=\"left\">478\u2013485</td><td align=\"left\">#64845, #64846</td></tr><tr><td align=\"left\">NaK ATPase P2</td><td align=\"left\"><bold>C</bold>PTTPEWVK</td><td align=\"left\">74\u201381</td><td align=\"left\">#64845, #64846</td></tr><tr><td align=\"left\">NaK ATPase P3</td><td align=\"left\"><bold>C</bold>TGTLTQNR</td><td align=\"left\">368\u2013375</td><td align=\"left\">#64855, #64856</td></tr><tr><td align=\"left\">NaK ATPase P4</td><td align=\"left\"><bold>C</bold>YEPAAVSE</td><td align=\"left\">11\u201307</td><td align=\"left\">#64855, #64856</td></tr></tbody></table>\n"
+            },
+            "text": "Peptide name\tSequences\tLocation\tSerum from rabbit\t \tMDR1 P1\tCQDVSWFDDPK\t799\u2013808\t#64840, #64841\t \tMDR1 P3\tCSEIDALEMSSNDSR\t646\u2013659\t#65158, #64541\t \tMDR1 P494\tMPNTLEGNVTK\t1027\u20131036\tC494 (Commercial monoclonal antibody)\t \t\t\t\t\t \tMXR P1\tCVGTQFIR\t178\u2013184\t#65158, #64541\t \tMXR P2\tCLAEIYVNSSFYK\t332\u2013343\t#64795, #64850\t \tMXR P3\tCEISYTTSFCHQLR\t366\u2013378\t#64795, #64850\t \tMXR P4\tCLFIHYISGYYR\t454\u2013465\t#64853, #64851\t \tMXR P5\tCNDSTGIQNR\t418\u2013426\t#64853, #64851\t \t\t\t\t\t \tMRP1 P1\tCPSDLLQQR\t1511\u20131518\t#A0151, #A0152\t \tMRP1 P2\tCDLWSLNK\t240\u2013246\t#A0151, #A0152\t \t\t\t\t\t \tNaK ATPase P1\tCIPFNSTNK\t478\u2013485\t#64845, #64846\t \tNaK ATPase P2\tCPTTPEWVK\t74\u201381\t#64845, #64846\t \tNaK ATPase P3\tCTGTLTQNR\t368\u2013375\t#64855, #64856\t \tNaK ATPase P4\tCYEPAAVSE\t11\u201307\t#64855, #64856\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5198,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The positions of these peptides in the primary sequence of each of the four proteins are shown in Fig 1. Polyclonal antibodies were generated in rabbits for all of these peptides except in the case of the peptide denoted as P494 for which a commercial monoclonal antibody (C494) was available.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5492,
+            "infons": {
+              "file": "1477-5956-4-14-1.jpg",
+              "id": "F1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Structure of the proteins detected by the Peptidomatrix. The ATP binding site for the ABC transporters and the location of the peptides selected for the Peptidomatrix are indicated.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5674,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The Peptidomatrix assay, as described in the Introduction, is a competition assay (Figure 2): Peptides are bound to plastic wells. Antibodies specific to the peptide are then added in solution and allowed to bind to the attached peptide in the presence or the absence of a sample digest. A calibration curve is generated in parallel with known quantities of free synthetic peptide. The concentration of soluble peptide in the sample is then measured by interpolation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6142,
+            "infons": {
+              "file": "1477-5956-4-14-2.jpg",
+              "id": "F2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "The procedure of the 'Peptidomatrix' assay. The ELISA Peptidomatrix is a competition assay: Peptides are bound to the plastic wells and they are subsequently exposed to antibodies generated against them. A labeled secondary antibody is used to detect the bound primary antibodies. In the assay itself the antibodies are mixed with soluble synthetic peptide in known amounts, to generate a calibration curve. The peptide in solution competes with the bound peptide and will affect the signal. As shown schematically in the figure: Panel A, A': No free peptide is added, thus the signal will be the highest. Panel B, B': A small amount of free peptide is added and the signal will be intermediate. Panel C, C': A large amount of competing peptide is added, thus no antibody binds to the well and the signal is minimal.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6959,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Figure 3 shows a typical experiment in which peptide P494 (from MDR1) and monoclonal antibody C494 were used to detect and quantify the peptide in CEM cells, in digests prepared from either wild-type cells (WT) or from multidrug resistant cells (Col1000). In panel A the calibration curve depicting the ELISA signal as function of free synthetic peptide is shown as a solid line. This curve is a descending hyperbola, since the more free peptide is added the lower the signal. In parallel, aliquots of the cell digest were assayed in the same way. Also in this case, the more peptide present in the digest, the lower the signal will be. In Figure 3A the signals from digests of WT and Col1000 CEM cells are shown (solid and empty triangles). The concentration of peptide in the digest is calculated by interpolation on the calibration curve. A simple calculation (see Materials and Methods) yields an estimate of the concentration of peptide (in ng/ml) present in the digest. Panel B of Fig 3 summarizes the results of several experiments such as those shown in panel A. In each experiment, we added increasing amounts of the tryptic digest of the wild type or drug resistant CEM cells, estimated the amounts of peptide in the sample and plotted these against the amount of added digest. The amount of peptide detected in the drug resistant cells increases with increasing amounts of digest while the level in the wild type CEM cells remains close to zero.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8416,
+            "infons": {
+              "file": "1477-5956-4-14-3.jpg",
+              "id": "F3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Detection of the MDR1 peptide P494. In panel A calibration curves are plotted as optical density (OD450) vs. peptide concentration. The curve is the calculated regression fit, based on the hyperbolic equation detailed in the Materials and Methods section. The OD values of 50 \u03bcl of cell digest (approximately 4.5 million cells) from wild type and drug-resistant CEM cells are shown as solid and empty triangles respectively. For the sake of clarity we have added arrows to indicate the position of these points on the curve. In panels B the amounts of peptide (in nanograms) for a range of digest volumes (from 6.25 \u03bcl to 50 \u03bcl) are shown. These values have been calculated using the regression curve of panels A.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9133,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Fig 4 depicts the means and standard errors of 15 experiments performed as in Fig 3, with the data now presented as ng of peptide detected per millions of cells. There is a very clear difference between the data set for the drug resistant Col1000 cells and the parent CEM cells. The plot for the Col1000 cells is not linear, presumably because the wells hold only a limited amount of the bound peptide. Fitting these data to a hyperbola (i.e. Michaelis-Menten equation) gave an estimate of the initial slope of 19.7 \u00b1 2.5 ng peptide per million cells and a half-saturation value of 5.2 \u00b1 1.7 million cells. With a molecular weight of 1158.31 for the peptide, this slope translates to 10.2 million P-glycoprotein molecules per Col1000 cell.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9875,
+            "infons": {
+              "file": "1477-5956-4-14-4.jpg",
+              "id": "F4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Average (\u00b1 SE) of 15 experiments detecting P494 in CEM cells. The abscissa values have been recalculated in millions of cells, in order to deduce the number of PgP molecules per cell (see text for details).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10083,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Interestingly, titration curves such as Fig 3A enable another estimate to be made of the number of P-glycoprotein molecules per Col1000 cell. The average of the half-saturation values for the 15 calibration curves performed to generate Fig 4 was 0.678 \u00b1 0.0678 (SE, n = 15) \u03bcg/ml peptide. Since each well receives 100 \u03bcl of peptide solution, there is 68 \u00b1 6.8 ng peptide in the average well at which the antibody is one-half saturated. In Fig 4, half-saturation is reached at the peptide present in 5.2 \u00b1 1.7 million cells. Equating these two values, one can conclude that there are 68/5.2 or 13.0 \u00b1 4.4 ng peptide per million cells (or 6.7 million P-glycoprotein molecules per Col1000 cell). This and the estimate of 19.7 \u00b1 2.5 ng per well found from the initial slope of the plot of Fig 4 are less than 1 SE unit apart.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10912,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "We chose to apply the Peptidomatrix protocol to the Na, K-ATPase in order to provide a \"calibrating protein\" that would be present in every animal cell type and would enable the Peptidomatrix user to normalize data in terms of this protein. It is also a fitting control in this case since this protein share a large similarity in structure and cellular location with the other target proteins. Fig 5 depicts such an experiment in which, on the same ELISA plate, samples of a digest of leukemia cells (from patient ME) were assayed for MDR1 using the P3 peptide and the appropriate polyclonal antibody and, in parallel, were assayed for the Na, K-ATPase using the P4 peptide and appropriate polyclonal antibody. Parts A and B of this figure show the peptide concentration obtained (with the procedure of Fig 3) with these two proteins separately, while Fig 5C shows the level of MDR1 P3 plotted against that of Na/K-ATPase P4. The regression through the points has a slope of 0.65, indicating that on a mole-for-mole basis, these cells membranes contain three molecules of the sodium pump for every two MDR1 molecules.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12030,
+            "infons": {
+              "file": "1477-5956-4-14-5.jpg",
+              "id": "F5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Simultaneous detection of Na/K ATPase and MDR1 proteins in cells from a leukemia patient. In Panel A and B the measured amounts of the peptides PgP P3 and ATPase P4 (in ng/well) are plotted as function of the amounts of cells. In panel C the same calculated amounts of peptides are plotted one against the other, allowing the calculation of the ATPase to PgP ratio over a range of cell amounts.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12425,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Fig 6 shows a summary compilation of data from this and five other experiments where this internal calibration protocol was applied to white blood cell samples taken from five different patients. In all these experiments, duplicate samples of cells from four or five patients were assayed on the same ELISA plate for both proteins. The ratio of P-glycoprotein polypeptide to the Na, K-ATPase polypeptide was computed for each patient sample and this ratio normalized to that of a particular reference sample (the cells from patient VR, mean ratio of PgP P3/ATPase P4 = 0.714 \u00b1 0.237) for displaying in Fig 6. The amount of MDR1 is significantly higher (at p < 0.05) in the sample from patient SR than in those from patients VR and SH, and the normal donor, but not in that from ME. In one experiment of the series, a sample of the Col1000 drug-resistant cells was included on the ELISA plate. The ratio of MDR1 P3 peptide to ATPase P4 peptide in this sample was 13 times higher than that for the reference VR cells depicted in Fig 6. These cells, just like other cell lines, seem to have a very low level of Na, K-ATPase, which may not be a good normalizing control in this case.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13606,
+            "infons": {
+              "file": "1477-5956-4-14-6.jpg",
+              "id": "F6",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Ratio of MDR1 P3 to Na/K ATPase P4 in white blood cell preparations from leukemia patients and normal controls. The average of at least 5 independent experiments is shown here. The amounts of the proteins were determined with the Peptidomatrix protocol and the ratios calculated in each experiment. In order to combine the experiments the data were normalized for one of the samples (VR, taken as reference).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14015,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "To test the validity of the Peptidomatrix protocol we compared the results obtained with an independent method of testing for MDR levels: a clinically established functional method based on the uptake of the dye Rhodamine 123 (rho123), used on clinical samples. In cells that express functional PgP, rho123 is rapidly and actively pumped out of the cell and, within a short period of time, marked differences in intracellular fluorescence are seen between cells that have or have not extruded rho123 via this ATP-dependent pump. PgP-reversing drugs, like Verapamil, can be used in the rho123 retention assay to preferentially block PgP function.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14661,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The clinical samples were either fresh samples or frozen samples of white blood cells. All the lymphocyte preparations were from peripheral blood or from leukopheresis treatment. The frozen samples had been kept at -70\u00b0C for up to six years and the Rhodamine uptake assay had been performed and recorded at the time of the collection.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14997,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Multidrug sensitive CEM cells (wt) and resistant CEM cells (col) served as controls. Because counting cells in the frozen samples was not possible, the parameter for the number of cells that was used was the concentration of protein. The protein concentration was measured using the Bradford method before the lysis of the cells and precipitation of the protein. The MDR protein levels in the samples were determined by the Peptidomatrix using the MDR P3 peptide and are expressed as ng peptide per mg protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15508,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "Table 2 shows a comparison of the results obtained from the Peptidomatrix with those from the functional analysis. Care was taken to ensure that the dates of the samples that had been tested by the functional assay and the frozen samples tested by the Peptidomatrix assay were matched, because of the known variation of the expression of the protein in the same patient at different times.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15898,
+            "infons": {
+              "file": "T2.xml",
+              "id": "T2",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Summary of presence of P-glycoprotein in patient samples, as detected with the Peptidomatrix and the Rhodamine uptake assay.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16023,
+            "infons": {
+              "file": "T2.xml",
+              "id": "T2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><td/><td align=\"left\">Patient</td><td align=\"left\">Type of leukemia</td><td align=\"left\">Peptidomatrix results (ng peptide/mg protein)</td><td align=\"left\">Peptidomatrix results (Grade)</td><td align=\"left\">Status by FACS (Grade)</td></tr></thead><tbody><tr><td/><td align=\"left\">CEM wt</td><td/><td align=\"center\">7</td><td align=\"left\">Negative</td><td/></tr><tr><td/><td align=\"left\">CEM col1000</td><td/><td align=\"center\">114</td><td align=\"left\">Positive</td><td/></tr><tr><td align=\"left\">1</td><td align=\"left\">AP</td><td align=\"left\">AML</td><td align=\"center\">72.5</td><td align=\"left\">Positive (low)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">2</td><td align=\"left\">DA</td><td align=\"left\">T-ALL</td><td align=\"center\">26.37</td><td align=\"left\">Positive (low)</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">3</td><td align=\"left\">GB</td><td align=\"left\">t-AML</td><td align=\"center\">150</td><td align=\"left\">Positive (high)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">4</td><td align=\"left\">KA</td><td align=\"left\">T-ALL</td><td align=\"center\">0</td><td align=\"left\">Negative</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">5</td><td align=\"left\">RE</td><td align=\"left\">AML</td><td align=\"center\">144</td><td align=\"left\">Positive (high)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">6</td><td align=\"left\">WE</td><td align=\"left\">AML</td><td align=\"center\">12.2</td><td align=\"left\">Positive (low)</td><td align=\"left\">Positive (low)</td></tr><tr><td align=\"left\">7</td><td align=\"left\">SA</td><td align=\"left\">AML</td><td align=\"center\">7</td><td align=\"left\">Negative</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">8</td><td align=\"left\">SN</td><td align=\"left\">AML</td><td align=\"center\">90.93</td><td align=\"left\">Positive (low)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">9</td><td align=\"left\">SY</td><td align=\"left\">CLL</td><td align=\"center\">209</td><td align=\"left\">Positive (high)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">10</td><td align=\"left\">WR</td><td align=\"left\">APL</td><td align=\"center\">4.9</td><td align=\"left\">Negative</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">11</td><td align=\"left\">YN</td><td align=\"left\">AML</td><td align=\"center\">7.9</td><td align=\"left\">Negative</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">12</td><td align=\"left\">CM</td><td align=\"left\">AML</td><td align=\"center\">6</td><td align=\"left\">Negative</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">13</td><td align=\"left\">DM</td><td align=\"left\">CML</td><td align=\"center\">62.27</td><td align=\"left\">Positive (low)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">14</td><td align=\"left\">GG</td><td align=\"left\">AML</td><td align=\"center\">4.8</td><td align=\"left\">Negative</td><td align=\"left\">Negative</td></tr><tr><td align=\"left\">15</td><td align=\"left\">SG</td><td align=\"left\">AML</td><td align=\"center\">56.4</td><td align=\"left\">Positive (low)</td><td align=\"left\">Positive</td></tr><tr><td align=\"left\">16</td><td align=\"left\">OZ</td><td align=\"left\">AML</td><td align=\"center\">38.5</td><td align=\"left\">Positive (low)</td><td align=\"left\">Positive (low)</td></tr></tbody></table>\n"
+            },
+            "text": "\tPatient\tType of leukemia\tPeptidomatrix results (ng peptide/mg protein)\tPeptidomatrix results (Grade)\tStatus by FACS (Grade)\t \t\tCEM wt\t\t7\tNegative\t\t \t\tCEM col1000\t\t114\tPositive\t\t \t1\tAP\tAML\t72.5\tPositive (low)\tPositive\t \t2\tDA\tT-ALL\t26.37\tPositive (low)\tNegative\t \t3\tGB\tt-AML\t150\tPositive (high)\tPositive\t \t4\tKA\tT-ALL\t0\tNegative\tNegative\t \t5\tRE\tAML\t144\tPositive (high)\tPositive\t \t6\tWE\tAML\t12.2\tPositive (low)\tPositive (low)\t \t7\tSA\tAML\t7\tNegative\tNegative\t \t8\tSN\tAML\t90.93\tPositive (low)\tPositive\t \t9\tSY\tCLL\t209\tPositive (high)\tPositive\t \t10\tWR\tAPL\t4.9\tNegative\tNegative\t \t11\tYN\tAML\t7.9\tNegative\tNegative\t \t12\tCM\tAML\t6\tNegative\tNegative\t \t13\tDM\tCML\t62.27\tPositive (low)\tPositive\t \t14\tGG\tAML\t4.8\tNegative\tNegative\t \t15\tSG\tAML\t56.4\tPositive (low)\tPositive\t \t16\tOZ\tAML\t38.5\tPositive (low)\tPositive (low)\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16824,
+            "infons": {
+              "file": "T2.xml",
+              "id": "T2",
+              "section_type": "TABLE",
+              "type": "table_foot"
+            },
+            "text": "The table compares the results that we have from the clinical functional method, Rhodamine 123 uptake and the Peptidomatrix assay (see text). The Rhodamine 123 uptake assay is based on the differential dye retention in the absence and presence of Verapamil, an inhibitor of Pgp. The MDR1 protein levels in the samples were determined by the Peptidomatrix using the MDR P3 peptide and are expressed as ng peptide per mg protein. Multidrug sensitive CEM cells (wt) and resistant CEM cells (col1000) served as controls. To allow a comparison with the semiquantitative data of the other assay a gradation of MDR1 levels was defined by comparison to the control cells: The samples that had levels similar to the wt cells \u00b1 10 % (up to 8 ng/mg protein) were graded as negative, the samples that had levels similar to the col1000 cells (100\u2013125 ng/mg) were graded as positive, the samples that had levels higher (> 125 ng/mg) or lower then the col1000 cells (8\u2013100 ng/mg) were graded as high-positive or low-positive respectively. The data shown are averages of duplicates, the difference between the duplicates were below 5%.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17949,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The results in Table 2 are summarized in qualitative terms (negative, low positive, positive and high positive) and their correlation was tested by using Pearson's correlation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18126,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The Pearson's correlation between the Peptidomatrix assay and the rhodamine uptake assay was calculated as 0.79.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18239,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "In order to validate the quantification of PgP by another method that is independent of the Peptidomatrix assay, PgP was also quantified by the ATPase activity assay and the results obtained by the two methods were compared.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18464,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "The determination of the number of PgP molecules based on ATPase activity was performed on purified membranes obtained from CEM- col cells, using the ATPase activity associated with PgP, using both the basal activity and the verapamil (10 \u03bcM)-stimulated activity. In one typical experiment the basal ATPase activity was 23.2 mM Pi/\u03bcg protein/hour and the verapamil-stimulated activity was 82.7 mM Pi/\u03bcg protein/hour. As detailed in the Methods section the final volume of the liberated Pi determination was 260 \u03bcl. These data were converted to number of molecules/mg protein using the following turnover numbers: 2.9 s-1 for the basal activity and 9.9 s-1 for the verapamil-stimulated activity respectively. The final calculated values were 3.48 \u00d7 1014 molecules PgP/mg protein and 3.63 \u00d7 1014 molecules/mg protein for the stimulated and the basal activity. The data were obtained from quadruplicate samples. To measure the PgP amount by Peptidomatrix an inhibition curve with synthetic peptide (PgP P3) was run alongside an analogous curve run with dilution of a tryptic digest of the same purified membranes used above. The Kd's (half saturation points) of the two curves were 2.87 \u00d7 10-2 \u03bcg/ml peptide and 3.11 \u03bcl digest respectively. Given that the concentration of the digest (determined prior to digestion) is 25 mg/ml, the molecular weight of the peptide is 1111 daltons, and the volume of the ELISA reaction is 100 \u03bcl, the amount of PgP in the membranes comes to 3.03 \u00d7 1014 molecules PgP/mg protein, a value very close to the one obtained from the ATPase assay. In a series of experiments using different preparations of membranes, the values for the number of molecules of Pgp per mg membrane protein obtained by the two methods were 5.49 \u00b1 1.14 \u00d7 1014 (standard error n = 4) and 5.46 \u00b1 1.73* 1014 (standard error n = 4) for the ATPase (combining the data from basal and verapamil stimulated) and Peptidomatrix respectively.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20413,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "In fig 7 Peptidomatrix data are shown for two additional membrane proteins, MRP1, studied in a drug sensitive cell line (VP16) and the parent MCF7 cell line (Fig 7A and 7B) and MXR, studied in drug-sensitive (AdVp) and wild type MCF7 cell lines (Fig 7C). The Peptidomatrix assay shows that the parental strain is low in MRP while the drug-resistant line is rich in this protein (Fig 7B).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20801,
+            "infons": {
+              "file": "1477-5956-4-14-7.jpg",
+              "id": "F7",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Detection of the proteins MRP 1 and MXR. Panel A and B show an experiment detecting the protein MRP1 in wild type and transformed MCF7 cells, using the MRP P1 peptide and one of the specific antisera. Again a calibration curve and a calculated peptide amount vs. cell amount are shown. In panel C an experiment detecting the MXR protein in wild type and transformed MCF7 cells is shown. Similarly to Figure 3A we have marked the readings of wt and resistant cell digests with a solid and an empty triangle respectively.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21321,
+            "infons": {
+              "section_type": "RESULTS",
+              "type": "paragraph"
+            },
+            "text": "From the initial slope of the line drawn through the empty circles, it can be calculated that there are some 1.69 \u00b1 0.38 million molecules of the MRP1 protein per single MCF-7 Vp 16 cell. The wild-type cell line had little if any of the MRP1 protein, by this assay.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21588,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Discussion",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21599,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "The recent advances in proteomics research have fostered the emergence of many different techniques for identifying and quantitating proteins from cells and tissues. In order to apply these scientific advances to the world of routine clinical diagnostics there is a need for a simple and easy-to-use method. We present here a possible answer to this need in the form of the Peptidomatrix, and describe, as an example, its use for identifying, and assaying quantitatively, four membrane proteins present in digests of wild type and multidrug-resistant cell lines and in white blood cells of leukemia patients. The assay is ELISA-based and uses antibodies directed against small peptides that have been selected as being (i) likely to be liberated by tryptic digestion of cells and (ii) unique to the particular protein under investigation. We found that many of the peptides that we synthesized on the basis of these criteria, as being suitable for use in the Peptidomatrix protocol, did give us useful peptide-antibody combinations. Most of the peptides that were designed for use with the proteins P-glycoprotein, MRP1, and MXR gave satisfactory differences in signal when wild type and drug resistant cell strains were compared (Figs 3\u20134 and 6\u20137), suggesting that they were identifying a protein that was present in the drug resistant cells but not in the parental strains. Such a test could not be made for the peptide/antibody pairs made against the ubiquitous Na, K-ATPase. The protein for which we have most substantial data is MDR1 (also known as P-glycoprotein or ABCB1) that confers multi-drug resistance to cells in culture and is associated with drug resistance in cancer patients. For this protein, the peptide P494, the epitope of the monoclonal antibody C494, allows the specific identification of the protein in cell digests from a drug-resistant line of human T-lymphoblastic leukemia cells, the Col1000 cells. Fig 3 exemplifies the competition assay that we use in the Peptidomatrix protocol. The data from individual experiments can be transformed into plots of peptide vs. number of cells. Fig 4 summarized the results of 15 experiments using the Peptidomatrix protocol on these cells. Fitting the data by a linear hyperbola enables the initial slope of the curve to be determined. This initial slope is in units of nanograms of peptide present per million cells. Since the molecular weight of the peptide is known, the data can be translated into a number that is equivalent to the amount of P-glycoprotein molecules per cell. The number that we calculated is 10.2 million P-glycoprotein molecules per Col1000 cell. We wished to compare these values with other similar quantifications reported in the literature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24336,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Although there have been very many studies of the expression of the MDR1 mRNA levels and of the protein in drug resistant cells, the latter using western blots or FACS analysis, we have been able to find only two quantitative studies that record the amount of P-glycoprotein present in such cells. One study used the FACS technique and an antibody depletion method on three lines of mouse 3T3 cells. The highly resistant line (N3-2400) was found to have 14.2 \u00d7 106 molecules of PgP/cell, a value quite close to the one that we detected in the highly resistant CEM cell. The other quantitative study of P-glycoprotein molecules per cell is by Maynadie and colleagues. These authors also used a FACS technique, but calibrated the FACS signal with a set of beads labeled with a fluorescent dye. They measured P-glycoprotein in a sensitive and drug resistant erythroleukemic cell line (the K562 and K562-ADR cells). These cells had 291 and 303,481 P-glycoprotein molecules per cell, respectively. It must be pointed out that the K562-ADR cells are indeed resistant to doxorubicin, but much less so than the CEM cells that we used in this study and the 3T3 line mentioned previously).). Maynadie and colleagues also reported data on human leukemic cells and found very variable numbers for their P-glycoprotein content, ranging from 117 to 10,947 (mean 2509 \u00b1 2805) molecules per cell, in the cells from the 25 donors studied. Our results seem to confirm the large individual variability in the amount of PgP in white blood cells. Comparison between the Peptidomatrix method and a clinically established functional method, Rhodamine 123 uptake, shows a high correlation (Pearson's correlation of 0.79) between the two methods (Table 2). Peptidomatrix testing of MDR 1 protein in AML patients showed that 66% of them express the protein. This fits roughly with estimates in the literature, which show that 35\u201380 % of AML patients express the protein. This provides support for the reliability of Peptidomatrix as a diagnostic tool for identifying the presence or absence of the P-gp protein in patients.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26438,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "The results obtained with Peptidomatrix were compared with several other accepted biochemical methods. Western blotting and RT-PCR, which provide only qualitative results, were fully consistent with the Peptidomatrix results (data not shown). We determined the number of P-glycoprotein molecules per cell, by measuring the ATPase activity of this protein and combining this with the known turnover number of the enzyme. This provided a quantitative result, enabling direct comparison with the Peptidomatrix. The specificity of the ATPase method for P-gp was ensured by including in the assay mixture inhibitors of all the irrelevant ATPases. The two procedures, Peptidomatrix and ATPase activity were in excellent accord. Thus, as far as can be assessed, the Peptidomatrix protocol provides a reliable method for identifying and quantitating the MDR 1 that was used in the present study.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27326,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "An important point to discuss here is the general applicability of the Peptidomatrix and its ability to detect low-abundance proteins. In this study we worked with 4 different proteins, which, although similar in structure and cellular location have different sequences and distributions. The Peptidomatrix procedure, run with the appropriate peptide-antibody pair is clearly able to detect all of them. In experiments (not shown) in which we mismatched protein, peptide and antibody, we generally obtained background values and we could not build a calibration curve, indicating that the specificity of the system, at least for the range of proteins that we examined, is quite good. Virtually all the peptides chosen, listed in Table 1, were active and specific when tested, a fact that clearly indicates the broad applicability of the method. As for the sensitivity of the method we must say that there is room for improvement. The PgP experiments shown in Figure 3 and 4 indicate an LOD in the submicromolar range (10-7\u201310-8 M). This is a very high value, which may not always be adequate, although in the context of the PgP field it may be. However, a look at the data in Figure 7B shows that the LOD for MRP using the MRP I peptide and cognate antibody is in the range of 10-14 M, which clearly indicates that there is the potential for an adequately sensitive assay.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28701,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "The proteins we studied were chosen merely on the grounds of this laboratory's familiarity with them. We offer the Peptidomatrix procedure, however, as a general solution to the problem of finding a simple and easily set up method for such assays in many biological research and clinical situations. All it requires is selecting suitable peptides in the proteins to be assayed and preparing antibodies against them. Once these are available, reliable estimates of the amounts of the specified protein can be made from digests of a variety of biological material.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29264,
+            "infons": {
+              "section_type": "CONCL",
+              "type": "title_1"
+            },
+            "text": "Conclusion",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29275,
+            "infons": {
+              "section_type": "CONCL",
+              "type": "paragraph"
+            },
+            "text": "We have devised a simple, ELISA-based proteomics assay that enables the quantitation of designated proteins in a cell or tissue sample, and that can be used in any laboratory, with minimal specialized equipment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29487,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29495,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Peptide selection",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29513,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The peptides on which the ELISA is based are chosen using a three-fold screening process: First, a list is made of all the peptides that are likely to be present in a tryptic digest of the protein to be identified. This can be done using a simple word processing program or more specialized software. Next, peptides are selected that have lengths of between 7 and 15 amino acids. Each peptide from this selection is checked for its uniqueness amongst all the polypeptide chains that comprise the human proteome, using the BLAST program (parameters: PAM 30 Gap Costs Existence 5, Extension 2). The main criterion for this stage of selection is the presence of matches to other known proteins that are 5 amino acids or shorter. From this limited list, we chose the more hydrophilic peptides as being those that would be most likely to be good antigens A number of these selected peptides were ultimately chosen for production of antibodies, and then used in the protocol described below",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30498,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The peptides chosen for this investigation are shown in Table 1.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30563,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Antibodies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 30574,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The polyclonal antibodies used throughout this study were generated in rabbits by Affinity Bioreagents, Inc. (ABR, Golden, CO). The antigen for immunization was also prepared by ABR, including the synthesis of the peptides, the conjugation to a carrier and the injection to rabbits. The rabbits were bled once before immunization and 3 or 4 times after immunization. The titers were recorded and the various bleedings kept and used for the development of the immunoassay.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31046,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Monoclonal antibody C494 was purchased from Dako (Glostrup, Denmark)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31115,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31121,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CEM (WT; Col1000.) These cells are described in Kohler and Stein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31187,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CEM cell lines were grown in suspension in a 5% CO2 atmosphere at 37\u00b0C using RPMI-1640 medium (Biological Industries, Kibbutz Beit Ha'emek, Israel) supplemented with 10 % fetal calf serum, 2 mM glutamate, 100 U ml-1 penicillin, 100 \u03bcg ml-1 streptomycin, 250 \u03bcg ml-1 amphotericin. The human lymphoblastoid cell line CEM Col1000 was derived from the line CEM ADR5000 by growing the original cells over four weeks in medium with 1000 ng ml-1 colchicine. They were maintained in this concentration of colchicine.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 31699,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "MCF7 cells are human breast cancer cells. The two drug-resistant lines, VP-16, and AV, were generated by transforming them with plasmids expressing MRP1 and MXR respectively. The cells were grown in DMEM medium supplemented with fetal calf serum and antibiotics as described above. The growth medium of the VP-16 line was supplemented with 4 \u03bcM etoposide while the AV line was grown in the presence of 5 \u03bcg/ml verapamil and 3 \u03bcg/ml adriamycin.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32146,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Peripheral blood lymphocytes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32175,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Peripheral blood mononuclear cells were separated over Ficoll gradients. Ficoll separation was performed in most cases on the same day, and when this was not possible, whole blood was kept at 4\u00b0C and separated the following day. Cells were suspended in RPM1 1640 with 10% fetal calf serum until analysis, generally on the same day or up to 48 h later.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32528,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Sample preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 32547,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pellets of 20 million CEM or white blood cells (or 5 million MCF7 cells) were dissolved by re-suspending the sample in 250 \u03bcl 2% SDS in PBS and incubated at room temperature for 10 minutes. The protein was precipitated by adding 4 volumes of methanol/acetic acid pH 4.0 (15 ml methanol/40 \u03bcl glacial acetic acid) and incubating overnight at -20\u00b0C. The protein was then pelleted by centrifugation at 13,000 rpm, in an Eppendorf centrifuge (16,000 g) for 20 min at 4\u00b0C. The pellets were washed twice with ethanol and air-dried before re-suspension.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33098,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Protein digestion",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33116,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To the protein pellet were added 70 \u03bcl of a solution containing 0.03 M Tris HCl, 2 mM CaCl2, and 10 \u03bcg/ml DNAase I. After incubation for 10 minutes at 37\u00b0C, 130 \u03bcl of a solution containing 2 M urea, 0.05% SDS and 0.02% NaN3 were added. After incubation for 10 additional minutes at 37\u00b0C, 20 \u03bcl of a stock solution of TPCK-treated Trypsin (SIGMA) (40 mg/ml) was added and the reaction mix was incubated for 20 hr at 37\u00b0C. The trypsinolysis was stopped by boiling the digest for 10 minutes. In parallel, a stock of digestion buffer, containing all the components but no protein samples, was prepared, to be used as diluent in the assay.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33758,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "ELISA",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 33764,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Maxisorp ELISA plates (NUNC, Denmark) were coated overnight at 4\u00b0C, with 100 \u03bcl of a0.1\u20132 \u03bcg/ml solution of the relevant synthetic peptide in 0.1 M carbonate buffer pH 9.6 and blocked 2 hours at room temperature with 200 \u03bcl blocking buffer (3% BSA/0.05% Tween 20 in phosphate buffered saline, PBS: 0.01 M phosphate buffer, 150 mM NaCl, pH 7.2). Serial binary dilutions of the synthetic peptide (from 5 to 0.078 \u03bcg/ml) and a blank sample were prepared in 50% digestion buffer containing 1 \u00d7 PBS, 3% BSA, 0.05% Tween 20 and the desired immune serum diluted 1:3000. When monoclonal antibody C494 was used it was diluted to 0.1 \u03bcg/ml. These solutions were used for the calibration curve. The experimental samples contained 50 % cell digest, antibody as above and no additional peptide. 100 \u03bcl of these solutions were added to the wells and incubated at room temperature 1\u20133 hours. The wells were washed 4 times with 1 \u00d7 PBS/0.05% Tween 20 and then 100 \u03bcl of horseradish peroxidase(HRP)-conjugated secondary Ab (anti-mouse or anti-rabbit) diluted 1:10,000 or 1:20,000 in blocking buffer were added in each well. After incubation for one hour at room temperature and washing, as above, the bound HRP conjugate was detected by adding 100 \u03bcl of tetramethyl benzidine. The peroxidase reaction was stopped after 5 minutes by the addition of 50 \u03bcl 0.5 M H2SO4. Optical densities at 450 nm were measured using an ELISA reader.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35195,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Data determination",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35214,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The data from the Elisa plate reader are fed into a data analysis template in the program Sigmaplot (SPSS, Chicago, IL). A plot of the OD450 vs. the concentration of the antibody or the concentration of the free peptide is drawn. The plot is then fitted, using a regression program, to a hyperbola fitting an ascending (Equation. 1) or a descending (Equation. 2) hyperbolic 3-parameter equation, as described in the text:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 35636,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "where Amax is the calculated maximal amplitude of the curve, D the predicted minimum of the ELISA readings, corresponding essentially to the background signal, S the concentration of the antibody or the attached peptide (in equation 1) or the free peptide (in equation 2) and Kd is the concentration that gives one-half of the shift between maximum and minimum readings.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36007,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Rhodamine uptake",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36024,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Peripheral blood mononuclear cells, prepared as described above, were stained with rhodamine-123 using the method outlined by Chaudhary and Roninson. We used 150 ng/ml of rhodamine-123 for staining, for 15 min at 37\u00b0C with an efflux time of 2 h; 10 mM verapamil was used as an MDR1 inhibitor. Cells were counterstained with propidium iodide immediately prior to analysis to identify dead cells (if any were present), which were removed from the analysis by gating. We defined a positive result as one in which the Kolmogorov-Smirnov (abbreviated K-S) D value was equal to or greater than 0.15.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36619,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Plasma membranes preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 36648,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The cells were harvested in a table top centrifuge at 1000 rpm \u00d7 5 min, and washed twice with 20 mM Hepes pH = 7.4/0.9% NaCl buffer. The cells were then resuspended in lysis buffer (10 mM Hepes-Tris pH = 7.4, 2 mM DTT, 5 mM EDTA, 5 mM EGTA) containing protease inhibitors (cocktail from Sigma) at a concentration of 30 millions/ml. The cells were incubated in ice for 15 minutes and all subsequent procedures were performed at 4\u00b0C. The cells were homogenized in a Teflon-glass homogenizer (40 strokes), until 70% disruption. The lysis of the cells was examined under the light microscope. The homogenate is centrifuged for 10 minutes at 3000 rpm (300 g) in a tabletop centrifuge to spin down nuclei and unlysed cells. Subsequently the mitochondria were removed by centrifugation at 5500 rpm (4000 g) in a Sorvall centrifuge (rotor SS34) for an additional 10 minutes. The supernatant was then transferred to an ultracentrifuge tube and centrifuged at 35,000 rpm (114,000 g) in a 70 Ti rotor for 45 min. In this third and final centrifugation the plasma membranes were sedimented. The supernatant was discarded, the membrane pellet was resuspended in 500\u20131000 \u03bcl of lysis buffer and homogenized by aspiration 5 times through a 22 gauge syringe. The isolated membranes were stored at -70\u00b0C in aliquots.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 37954,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "ATPase assay",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 37967,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The PgP-associated ATPase was determined colorimetrically as the vanadate-sensitive release of inorganic phosphate from ATP hydrolysis (REF). 1 \u03bcg membrane protein were incubated in ATPase buffer (50 mM KCl, 2.5 mM MgSO4, 0.5 mM EGTA, 3 mM DTT, 3 mM ATP, 2 mM oubain, 3 mM sodium azide, 25 mM Tris/HCl pH 7.4) and verapamil (10 \u03bcM), if desired. The reaction was carried out in 96 well microtiter plates in a final volume of 60 \u03bcl in the presence or the absence of 0.25 mM sodium orthovanadate. The microtiter plate was incubated at 37\u00b0C for one hour and the reaction was terminated by adding 200 \u03bcl of stop solution (0.2% ammonium molybdate, 1.3% sulfuric acid, 0.9% SDS and 1% ascorbic acid). After an additional 30 minutes of incubation the absorbance at 620 nm was read in a microplate reader. ATPase activity was expressed in mmol Pi/hr/mg protein.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 38825,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "title_1"
+            },
+            "text": "Competing interests",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 38845,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "paragraph"
+            },
+            "text": "The author(s) declare that they have no competing interests.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 38906,
+            "infons": {
+              "section_type": "AUTH_CONT",
+              "type": "title_1"
+            },
+            "text": "Authors' contributions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 38929,
+            "infons": {
+              "section_type": "AUTH_CONT",
+              "type": "paragraph"
+            },
+            "text": "HG and J B-S initially developed the Peptidomatrix procedure. J B-S worked out the method for preparations of tryptic peptides from biological material. J B-S, OB, M K-G and HG performed the experimental work and contributed to the discussions. OB, WDS and UP wrote the manuscript. DGR and UP provided intellectual guidance. DGR provided the patient material. WDS initiated the project, developed the mathematical analyses used, and directed the research.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39385,
+            "infons": {
+              "fpage": "321",
+              "lpage": "322",
+              "name_0": "surname:Van Regenmortel;given-names:MH",
+              "pub-id_doi": "10.1002/jmr.554",
+              "pub-id_pmid": "11757068",
+              "section_type": "REF",
+              "source": "J Mol Recognit",
+              "type": "ref",
+              "volume": "14",
+              "year": "2001"
+            },
+            "text": "Proteomics versus genomics. What type of structure-function relationship are we looking for?",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39478,
+            "infons": {
+              "fpage": "30",
+              "lpage": "41",
+              "name_0": "surname:Miklos;given-names:GL",
+              "name_1": "surname:Maleszka;given-names:R",
+              "pub-id_doi": "10.1002/1615-9861(200101)1:1<30::AID-PROT30>3.0.CO;2-X",
+              "pub-id_pmid": "11680896",
+              "section_type": "REF",
+              "source": "Proteomics",
+              "type": "ref",
+              "volume": "1",
+              "year": "2001"
+            },
+            "text": "Integrating molecular medicine with functional proteomics: realities and expectations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39564,
+            "infons": {
+              "fpage": "1",
+              "lpage": "24",
+              "name_0": "surname:Graves;given-names:PR",
+              "name_1": "surname:Haystead;given-names:TA",
+              "pub-id_doi": "10.1210/rp.58.1.1",
+              "pub-id_pmid": "12795412",
+              "section_type": "REF",
+              "source": "Recent Prog Horm Res",
+              "type": "ref",
+              "volume": "58",
+              "year": "2003"
+            },
+            "text": "A functional proteomics approach to signal transduction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39620,
+            "infons": {
+              "fpage": "1205",
+              "lpage": "1215",
+              "name_0": "surname:Wulfkuhle;given-names:JD",
+              "name_1": "surname:McLean;given-names:KC",
+              "name_2": "surname:Paweletz;given-names:CP",
+              "name_3": "surname:Sgroi;given-names:DC",
+              "name_4": "surname:Trock;given-names:BJ",
+              "name_5": "surname:Steeg;given-names:PS",
+              "name_6": "surname:Petricoin;given-names:EF;suffix:III",
+              "pub-id_doi": "10.1002/1615-9861(200110)1:10<1205::AID-PROT1205>3.0.CO;2-X",
+              "pub-id_pmid": "11721633",
+              "section_type": "REF",
+              "source": "Proteomics",
+              "type": "ref",
+              "volume": "1",
+              "year": "2001"
+            },
+            "text": "New approaches to proteomic analysis of breast cancer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39674,
+            "infons": {
+              "fpage": "69",
+              "lpage": "78",
+              "name_0": "surname:Bichsel;given-names:VE",
+              "name_1": "surname:Liotta;given-names:LA",
+              "name_2": "surname:Petricoin;given-names:EF;suffix:III",
+              "pub-id_pmid": "11269650",
+              "section_type": "REF",
+              "source": "Cancer J",
+              "type": "ref",
+              "volume": "7",
+              "year": "2001"
+            },
+            "text": "Cancer proteomics: from biomarker discovery to signal pathway profiling",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39746,
+            "infons": {
+              "fpage": "281",
+              "lpage": "286",
+              "name_0": "surname:Jain;given-names:KK",
+              "pub-id_pmid": "12625787",
+              "section_type": "REF",
+              "source": "Technol Cancer Res Treat",
+              "type": "ref",
+              "volume": "1",
+              "year": "2002"
+            },
+            "text": "Role of proteomics in diagnosis of cancer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39788,
+            "infons": {
+              "fpage": "1264",
+              "lpage": "1270",
+              "name_0": "surname:Adam;given-names:BL",
+              "name_1": "surname:Vlahou;given-names:A",
+              "name_2": "surname:Semmes;given-names:OJ",
+              "name_3": "surname:Wright;given-names:GL;suffix:Jr",
+              "pub-id_doi": "10.1002/1615-9861(200110)1:10<1264::AID-PROT1264>3.0.CO;2-R",
+              "pub-id_pmid": "11721637",
+              "section_type": "REF",
+              "source": "Proteomics",
+              "type": "ref",
+              "volume": "1",
+              "year": "2001"
+            },
+            "text": "Proteomic approaches to biomarker discovery in prostate and bladder cancers",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39864,
+            "infons": {
+              "fpage": "254",
+              "lpage": "264",
+              "name_0": "surname:Kusnezow;given-names:W",
+              "name_1": "surname:Jacob;given-names:A",
+              "name_2": "surname:Walijew;given-names:A",
+              "name_3": "surname:Diehl;given-names:F",
+              "name_4": "surname:Hoheisel;given-names:JD",
+              "pub-id_doi": "10.1002/pmic.200390038",
+              "pub-id_pmid": "12627378",
+              "section_type": "REF",
+              "source": "Proteomics",
+              "type": "ref",
+              "volume": "3",
+              "year": "2003"
+            },
+            "text": "Antibody microarrays: An evaluation of production parameters",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39925,
+            "infons": {
+              "fpage": "14",
+              "lpage": "23",
+              "name_0": "surname:Kusnezow;given-names:W",
+              "name_1": "surname:Hoheisel;given-names:JD",
+              "pub-id_pmid": "12514925",
+              "section_type": "REF",
+              "source": "Biotechniques",
+              "type": "ref",
+              "year": "2002"
+            },
+            "text": "Antibody microarrays: promises and problems",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 39969,
+            "infons": {
+              "fpage": "151",
+              "lpage": "161",
+              "name_0": "surname:Sittampalam;given-names:GS",
+              "name_1": "surname:Smith;given-names:WC",
+              "name_2": "surname:Miyakawa;given-names:TW",
+              "name_3": "surname:Smith;given-names:DR",
+              "name_4": "surname:McMorris;given-names:C",
+              "pub-id_doi": "10.1016/0022-1759(95)00262-6",
+              "pub-id_pmid": "8621950",
+              "section_type": "REF",
+              "source": "J Immunol Methods",
+              "type": "ref",
+              "volume": "190",
+              "year": "1996"
+            },
+            "text": "Application of experimental design techniques to optimize a competitive ELISA",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40047,
+            "infons": {
+              "fpage": "306",
+              "lpage": "314",
+              "name_0": "surname:Robey;given-names:R",
+              "name_1": "surname:Bakke;given-names:S",
+              "name_2": "surname:Stein;given-names:W",
+              "name_3": "surname:Meadows;given-names:B",
+              "name_4": "surname:Litman;given-names:T",
+              "name_5": "surname:Patil;given-names:S",
+              "name_6": "surname:Smith;given-names:T",
+              "name_7": "surname:Fojo;given-names:T",
+              "name_8": "surname:Bates;given-names:S",
+              "pub-id_pmid": "9864175",
+              "section_type": "REF",
+              "source": "Blood",
+              "type": "ref",
+              "volume": "93",
+              "year": "1999"
+            },
+            "text": "Efflux of rhodamine from CD56+ cells as a surrogate marker for reversal of P-glycoprotein-mediated drug efflux by PSC 833",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40169,
+            "infons": {
+              "fpage": "4654",
+              "lpage": "4657",
+              "name_0": "surname:Altenberg;given-names:GA",
+              "name_1": "surname:Vanoye;given-names:CG",
+              "name_2": "surname:Horton;given-names:JK",
+              "name_3": "surname:Reuss;given-names:L",
+              "pub-id_doi": "10.1073/pnas.91.11.4654",
+              "pub-id_pmid": "7910961",
+              "section_type": "REF",
+              "source": "Proc Natl Acad Sci USA",
+              "type": "ref",
+              "volume": "91",
+              "year": "1994"
+            },
+            "text": "Unidirectional fluxes of rhodamine 123 in multidrug-resistant cells : Evidence against direct drug extrusion from the plasma membrane",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40303,
+            "infons": {
+              "fpage": "31",
+              "lpage": "36",
+              "name_0": "surname:Senior;given-names:AE",
+              "name_1": "surname:Al-Shawi;given-names:MK",
+              "name_2": "surname:Urbatsch;given-names:IL",
+              "pub-id_doi": "10.1007/BF02110328",
+              "pub-id_pmid": "7629049",
+              "section_type": "REF",
+              "source": "J Bioenerg Biomembr",
+              "type": "ref",
+              "volume": "27",
+              "year": "1995"
+            },
+            "text": "ATP hydrolysis by multidrug-resistance protein from Chinese hamster ovary cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40383,
+            "infons": {
+              "fpage": "21160",
+              "lpage": "21166",
+              "name_0": "surname:Ambudkar;given-names:SV",
+              "name_1": "surname:Cardarelli;given-names:CO",
+              "name_2": "surname:Pashinsky;given-names:I",
+              "name_3": "surname:Stein;given-names:WD",
+              "pub-id_doi": "10.1074/jbc.272.34.21160",
+              "pub-id_pmid": "9261121",
+              "section_type": "REF",
+              "source": "J Biol Chem",
+              "type": "ref",
+              "volume": "272",
+              "year": "1997"
+            },
+            "text": "Relation between the turnover number for vinblastine transport and for vinblastine-stimulated ATP hydrolysis by human P-glycoprotein",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40516,
+            "infons": {
+              "fpage": "25153",
+              "lpage": "15159",
+              "name_0": "surname:Currier;given-names:SJ",
+              "name_1": "surname:Kane;given-names:SE",
+              "name_2": "surname:Willingham;given-names:MC",
+              "name_3": "surname:Cardarelli;given-names:CO",
+              "name_4": "surname:Pastan;given-names:I",
+              "name_5": "surname:Gottesman;given-names:MM",
+              "pub-id_pmid": "1360983",
+              "section_type": "REF",
+              "source": "J Biol Chem",
+              "type": "ref",
+              "volume": "267",
+              "year": "1992"
+            },
+            "text": "Identification of residues in the first cytoplasmic loop of P-glycoprotein involved in the function of chimeric MDR1\u2013MDR2 transporters",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40653,
+            "infons": {
+              "fpage": "825",
+              "lpage": "831",
+              "name_0": "surname:Maynadie;given-names:M",
+              "name_1": "surname:Matutes;given-names:E",
+              "name_2": "surname:Catovsky;given-names:D",
+              "pub-id_doi": "10.1016/S0145-2126(97)00069-6",
+              "pub-id_pmid": "9393597",
+              "section_type": "REF",
+              "source": "Leuk Res",
+              "type": "ref",
+              "volume": "21",
+              "year": "1997"
+            },
+            "text": "Quantification of P-glycoprotein in chronic lymphocytic leukemia by flow cytometry",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40736,
+            "infons": {
+              "fpage": "120",
+              "lpage": "125",
+              "name_0": "surname:Ferrand;given-names:VL",
+              "name_1": "surname:Montero Julian;given-names:FA",
+              "name_2": "surname:Chauvet;given-names:MM",
+              "name_3": "surname:Hirn;given-names:MH",
+              "name_4": "surname:Bourdeaux;given-names:MJ",
+              "pub-id_doi": "10.1002/(SICI)1097-0320(19960201)23:2<120::AID-CYTO5>3.0.CO;2-O",
+              "pub-id_pmid": "8742170",
+              "section_type": "REF",
+              "source": "Cytometry",
+              "type": "ref",
+              "volume": "23",
+              "year": "1996"
+            },
+            "text": "Quantitative determination of the MDR-related P-glycoprotein, Pgp 170, by a rapid flow cytometric technique",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 40844,
+            "infons": {
+              "fpage": "374",
+              "lpage": "384",
+              "name_0": "surname:Marbeuf-Gueye;given-names:C",
+              "name_1": "surname:Ettori;given-names:D",
+              "name_2": "surname:Priebe;given-names:W",
+              "name_3": "surname:Kozlowski;given-names:H",
+              "name_4": "surname:Garnier-Suillerot;given-names:A",
+              "pub-id_doi": "10.1016/S0167-4889(99)00060-9",
+              "pub-id_pmid": "10395948",
+              "section_type": "REF",
+              "source": "Biochim Biophys Acta",
+              "type": "ref",
+              "volume": "1450",
+              "year": "1999"
+            },
+            "text": "Correlation between the kinetics of anthracycline uptake and the resistance factor in cancer cells expressing the multidrug resistance protein or the P-glycoprotein",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41009,
+            "infons": {
+              "fpage": "507",
+              "lpage": "517",
+              "name_0": "surname:Kohler;given-names:S",
+              "name_1": "surname:Stein;given-names:WD",
+              "pub-id_doi": "10.1002/bit.10488",
+              "pub-id_pmid": "12514799",
+              "section_type": "REF",
+              "source": "Biotechnol Bioeng",
+              "type": "ref",
+              "volume": "81",
+              "year": "2003"
+            },
+            "text": "Optimizing chemotherapy by measuring reversal of P-glycoprotein activity in plasma membrane vesicles",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41110,
+            "infons": {
+              "fpage": "209",
+              "lpage": "213",
+              "name_0": "surname:Van Regenmortel;given-names:MH",
+              "pub-id_doi": "10.1006/biol.2001.0308",
+              "pub-id_pmid": "11851317",
+              "section_type": "REF",
+              "source": "Biologicals",
+              "type": "ref",
+              "volume": "29",
+              "year": "2001"
+            },
+            "text": "Antigenicity and immunogenicity of synthetic peptides",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41164,
+            "infons": {
+              "fpage": "63",
+              "lpage": "70",
+              "name_0": "surname:Sela;given-names:M",
+              "pub-id_doi": "10.1385/ABAB:83:1-3:63",
+              "pub-id_pmid": "10826949",
+              "section_type": "REF",
+              "source": "Appl Biochem Biotechnol",
+              "type": "ref",
+              "volume": "83",
+              "year": "2000"
+            },
+            "text": "Structural components responsible for peptide antigenicity",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41223,
+            "infons": {
+              "fpage": "85",
+              "lpage": "94",
+              "name_0": "surname:Chaudhary;given-names:PM",
+              "name_1": "surname:Roninson;given-names:IB",
+              "pub-id_doi": "10.1016/0092-8674(91)90141-K",
+              "pub-id_pmid": "1712673",
+              "section_type": "REF",
+              "source": "Cell",
+              "type": "ref",
+              "volume": "66",
+              "year": "1991"
+            },
+            "text": "Expression and activity of P-glycoprotein, a multidrug efflux pump, in human hematopoietic stem cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41325,
+            "infons": {
+              "fpage": "935",
+              "lpage": "941",
+              "name_0": "surname:Young;given-names:IT",
+              "pub-id_pmid": "894009",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "25",
+              "year": "1977"
+            },
+            "text": "Proof without prejudice: use of the Kolmogorov-Smirnov test for the analysis of histograms from flow systems and other sources",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41452,
+            "infons": {
+              "fpage": "3010",
+              "lpage": "3020",
+              "name_0": "surname:Beck;given-names:WT",
+              "name_1": "surname:Grogan;given-names:TM",
+              "name_2": "surname:Willman;given-names:CL",
+              "name_3": "surname:Cordon-Cardo;given-names:C",
+              "name_4": "surname:Parham;given-names:DM",
+              "name_5": "surname:Kuttesch;given-names:JF",
+              "name_6": "surname:Andreeff;given-names:M",
+              "name_7": "surname:Bates;given-names:SE",
+              "name_8": "surname:Berard;given-names:CW",
+              "name_9": "surname:Boyett;given-names:JM",
+              "pub-id_pmid": "8674056",
+              "section_type": "REF",
+              "source": "Cancer Res",
+              "type": "ref",
+              "volume": "56",
+              "year": "1996"
+            },
+            "text": "Methods to detect P-glycoprotein-associated multidrug resistance in patients' tumors: consensus recommendations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41564,
+            "infons": {
+              "fpage": "309",
+              "lpage": "318",
+              "name_0": "surname:Ivy;given-names:SP",
+              "name_1": "surname:Olshefski;given-names:RS",
+              "name_2": "surname:Taylor;given-names:BJ",
+              "name_3": "surname:Patel;given-names:KM",
+              "name_4": "surname:Reaman;given-names:GH",
+              "pub-id_pmid": "8704189",
+              "section_type": "REF",
+              "source": "Blood",
+              "type": "ref",
+              "volume": "88",
+              "year": "1996"
+            },
+            "text": "Correlation of P-glycoprotein expression and function in childhood acute leukemia: a children's cancer group study",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 41679,
+            "infons": {
+              "fpage": "S10",
+              "lpage": "S14",
+              "name_0": "surname:Nuessler;given-names:V",
+              "name_1": "surname:Gieseler;given-names:F",
+              "name_2": "surname:Gullis;given-names:E",
+              "name_3": "surname:Pelka-Fleischer;given-names:R",
+              "name_4": "surname:Stotzer;given-names:O",
+              "name_5": "surname:Zwierzina;given-names:H",
+              "name_6": "surname:Wilmanns;given-names:W",
+              "pub-id_pmid": "9436932",
+              "section_type": "REF",
+              "source": "Leukemia",
+              "type": "ref",
+              "volume": "11",
+              "year": "1997"
+            },
+            "text": "Functional P-gp expression in multiple myeloma patients at primary diagnosis and relapse or progressive disease",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

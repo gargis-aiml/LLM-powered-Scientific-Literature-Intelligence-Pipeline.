@@ -1,0 +1,2481 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260214",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC11078693",
+        "infons": {
+          "license": "CC BY"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1016/j.xpro.2024.103060",
+              "article-id_pii": "S2666-1667(24)00225-9",
+              "article-id_pmc": "PMC11078693",
+              "article-id_pmid": "38700979",
+              "article-id_publisher-id": "103060",
+              "elocation-id": "103060",
+              "issue": "2",
+              "kwd": "Cell Biology Cell culture High-Throughput Screening Immunology Microbiology Antibody",
+              "license": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+              "name_0": "surname:Osei-Amponsa;given-names:Vasty",
+              "name_1": "surname:Magidson;given-names:Valentin",
+              "name_2": "surname:Walters;given-names:Kylie J.",
+              "section_type": "TITLE",
+              "title": "Subject areas",
+              "type": "front",
+              "volume": "5",
+              "year": "2024"
+            },
+            "text": "Protocol for cytoskeleton staining of the semi-adherent multiple myeloma cell line RPMI 8226 by immunofluorescence",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 115,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Summary",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 123,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Preservation of fine cellular details of semi-adherent or suspension cells for imaging by immunofluorescence is challenging. This protocol enables staining of floating cells with minimal morphological distortions, as we demonstrate with the semi-adherent multiple myeloma cell line RPMI 8226. We describe steps to better preserve structural details by fixing, permeabilizing, and staining cells in solution, while minimizing the number of centrifugation steps and centrifugation g-force.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 611,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "For complete details on the use and execution of this protocol, please refer to Osei-Amponsa et\u00a0al.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 712,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Graphical abstract",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 731,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Highlights",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 742,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Protocol for immunofluorescence microscopy of semi-adherent cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 808,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Steps for preparing multiple myeloma RPMI 8226 cells for immunostaining",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 880,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Approach for minimal distortion of cell morphology by reducing centrifugation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 958,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Publisher\u2019s note: Undertaking any experimental protocol requires adherence to local institutional guidelines for laboratory safety and ethics.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1103,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Preservation of fine cellular details of semi-adherent or suspension cells for imaging by immunofluorescence is challenging. This protocol enables staining of floating cells with minimal morphological distortions, as we demonstrate with the semi-adherent multiple myeloma cell line RPMI 8226. We describe steps to better preserve structural details by fixing, permeabilizing, and staining cells in solution, while minimizing the number of centrifugation steps and centrifugation g-force.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1591,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Before you begin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1608,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Challenges of immunostaining cells from suspension cultures have been addressed by several protocols. Most approaches involve cytocentrifugation, whereby some degree of deformation is tolerated to promote strong attachment of suspension cells to a glass slide. Drying cells on a slide, with or without heating, is often involved to facilitate this attachment, after which suspension cells are processed similarly to adherent ones. We devised an alternative approach, optimized to preserve cell morphology, by attaching cells to glass only at the final step of the protocol and using only moderate centrifugal force. By using actin staining of RPMI 8226 cells, we were able to demonstrate that application of this protocol avoids cellular deformation, even for thin protrusions at the cell surface. This protocol can be fine-tuned for specific applications by adjusting the g-force of the last centrifugation step such that preservation of cell morphology is balanced against the strength of cellular attachment to the glass.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2633,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Cell culture",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2646,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 2\u20134\u00a0days",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2666,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Culture semi-adherent cells of interest (e.g., RPMI 8226) in 20\u00a0mL of the appropriate media (e.g., RPMI media supplemented with 10% fetal bovine serum) in a T75 cell culture flask to desired density (e.g., \u223c80% confluency).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2893,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: Sufficient quantities of cells for the staining should be generated, accounting for loss during sample preparation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3015,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Fixing reagents preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3043,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 30\u00a0min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3059,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare fixation reagents.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3086,
+            "infons": {
+              "file": "undtbl1.xml",
+              "id": "undtbl1",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Fixation reagent for 20\u00a0mL cell suspension",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3130,
+            "infons": {
+              "file": "undtbl1.xml",
+              "id": "undtbl1",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagents</th><th>Final concentration</th><th>Volume</th></tr></thead><tbody><tr><td>37% Formaldehyde (FA)</td><td>4% after addition to cells</td><td>2.457\u00a0mL</td></tr><tr><td>10\u00d7 Phosphate-Buffered Saline (PBS)</td><td>1\u00d7 in fixation reagent</td><td>0.273\u00a0mL</td></tr><tr><td>TOTAL</td><td>N/A</td><td>2.73\u00a0mL</td></tr></tbody></table>\n"
+            },
+            "text": "Reagents\tFinal concentration\tVolume\t \t37% Formaldehyde (FA)\t4% after addition to cells\t2.457\u00a0mL\t \t10\u00d7 Phosphate-Buffered Saline (PBS)\t1\u00d7 in fixation reagent\t0.273\u00a0mL\t \tTOTAL\tN/A\t2.73\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3324,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Formaldehyde is toxic, handle in a fume hood.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3380,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Permeabilization solution preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3418,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 30\u00a0min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3434,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare 1\u00a0M Tris pH 8.0 solution.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3469,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare 10% v/v stock of Triton X-100 in H2O.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3515,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare permeabilization/quenching buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3558,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Permeabilization quenching buffer for 20\u00a0mL fixed cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3615,
+            "infons": {
+              "file": "undtbl2.xml",
+              "id": "undtbl2",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th>Reagents</th><th>Final concentration</th><th>Volume</th></tr></thead><tbody><tr><td>1\u00a0M Tris pH 8.0</td><td>200\u00a0mM</td><td>32\u00a0mL</td></tr><tr><td>10% Triton X-100</td><td>0.1%</td><td>1.6\u00a0mL</td></tr><tr><td>H<sub>2</sub>0 (Milli Q)</td><td>N/A</td><td>126.4\u00a0mL</td></tr><tr><td>TOTAL</td><td>N/A</td><td>160\u00a0mL</td></tr></tbody></table>\n"
+            },
+            "text": "Reagents\tFinal concentration\tVolume\t \t1\u00a0M Tris pH 8.0\t200\u00a0mM\t32\u00a0mL\t \t10% Triton X-100\t0.1%\t1.6\u00a0mL\t \tH20 (Milli Q)\tN/A\t126.4\u00a0mL\t \tTOTAL\tN/A\t160\u00a0mL\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3770,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: Permeabilization/quenching buffer was made fresh prior to use. However, we do not expect any problems with long term storage of this buffer at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3925,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Fluorophore conjugation to antibody",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3961,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 1\u20132 h",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3977,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Conjugate antibodies of interest with the desired fluorophores.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4041,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: For this protocol, we used the commercial Biotium Mix-n-Stain Kit. It is important to select probes with no spectral overlap. Biotium kits can work with both carrier-free and some non-carrier-free antibodies; see manufacturer protocol for details: https://biotium.com/wp-content/uploads/2017/10/PI-Mix-n-Stain-Antibody-Labeling-Kits.pdf.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4385,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Alternatives: Other commercial kits are also available for antibody conjugation, and commercially available primary antibodies already conjugated to fluorophores can also be used.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4565,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_2"
+            },
+            "text": "Cover glass coating",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4585,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Timing: 1\u00a0day",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4600,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Prepare a 0.01% poly-lysine solution in Milli Q water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4655,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Rinse desired quantity of 25\u00a0mm round cover glasses with Milli Q water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4728,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Wipe each cover glass dry with a lens cleaning tissue and lay it on parafilm.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4806,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Label the coating side of the glass with a fine tip Sharpie marker (e.g., write the letter \u2018R\u2019).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4907,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Pipette 1\u00a0mL of poly-lysine solution onto each cover glass with the labeled side facing upwards.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5005,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Incubate at 20\u00b0C\u201323\u00b0C for 4 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5040,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Rinse poly-lysine solution off the cover glasses under running Milli Q water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5118,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Air-dry the cover glasses in a cell culture hood 12\u201315 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5178,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: The coated and labeled cover glasses can be stored for at least a few weeks at 4\u00b0C in a closed container.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5291,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Alternatives: This protocol uses lens cleaning tissues to wipe the cover glass. Kimwipes can also be used.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5398,
+            "infons": {
+              "section_type": "TABLE",
+              "type": "title_1"
+            },
+            "text": "Key resources table",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5418,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table xmlns:xlink=\"http://www.w3.org/1999/xlink\" frame=\"hsides\" rules=\"groups\"><thead><tr><th>REAGENT or RESOURCE</th><th>SOURCE</th><th>IDENTIFIER</th></tr></thead><tbody><tr><td colspan=\"3\"><bold>Antibodies</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Rabbit anti-TUBB4A (1:30 dilution)</td><td>Abcam</td><td>Cat#ab179509; RRID: <ext-link ext-link-type=\"uri\" xlink:href=\"https://www.antibodyregistry.org/AB_2716759\" id=\"intref0015\">AB_2716759</ext-link></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Chemicals, peptides, and recombinant proteins</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Tris (hydroxymethyl) aminomethane</td><td>Thermo Fisher Scientific</td><td>Cat#17926</td></tr><tr><td>Triton X-100</td><td>Roche</td><td>Cat#10789704001</td></tr><tr><td>Fetal bovine serum</td><td>R&amp;D Systems</td><td>Cat#S12450</td></tr><tr><td>37% formaldehyde</td><td>Electron Microscopy Sciences</td><td>Cat#15686</td></tr><tr><td>DAPI nuclear stain</td><td>Thermo Fisher Scientific</td><td>Cat#D1306</td></tr><tr><td>Phalloidin ATTO-643 fluorescent dye (1:100 dilution)</td><td>ATTO-TEC</td><td>Cat#AD643-81</td></tr><tr><td>Poly-L-lysine</td><td>Sigma</td><td>Cat#P8920</td></tr><tr><td>Mounting medium</td><td>Biotium</td><td>Cat#23008</td></tr><tr><td>RPMI-1640 media</td><td>American Type Culture Collection</td><td>Cat#30-2001</td></tr><tr><td>10\u00d7 phosphate-buffered saline (pH 7.4)</td><td>Thermo Fisher Scientific</td><td>Cat#70011044</td></tr><tr><td>Sodium azide</td><td>Mallinckrodt</td><td>Cat#1953-57 (Been discontinued)</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Critical commercial assays</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Biotium Mix-n-Stain kit for CF568</td><td>Biotium</td><td>Cat#92255</td></tr><tr><td>Annexin V\u00a0\u2013 CF488A conjugates</td><td>Biotium</td><td>Cat#29005</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Experimental models: Cell lines</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Human: RPMI 8226 multiple myeloma cell line</td><td>American Type Culture Collection</td><td>Cat#CRM-CCL-155</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Software and algorithms</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Andor Fusion software, including deconvolution</td><td>Oxford Instruments</td><td>N/A</td></tr><tr><td>Imaris</td><td>Oxford Instruments</td><td>N/A</td></tr><tr><td>ImageJ</td><td>Schneider et\u00a0al.</td><td>N/A</td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td colspan=\"3\"><bold>Other</bold></td></tr><tr><td colspan=\"3\"><hr/></td></tr><tr><td>Precision cover glasses</td><td>Thorlabs</td><td>Cat#CG15XH1</td></tr><tr><td>Parafilm</td><td>Sigma</td><td>Cat#sc-200311</td></tr><tr><td>Lens cleaning tissues</td><td>Thorlabs</td><td>MC-5</td></tr><tr><td>50\u00a0mL conical tubes</td><td>Falcon (Corning)</td><td>Cat#352098</td></tr><tr><td>0.5\u00a0mL Eppendorf tubes</td><td>Sigma</td><td>BR780536</td></tr><tr><td>50\u00a0mL flat bottom tubes</td><td>TESC Inc</td><td>Cat#CT-168000</td></tr><tr><td>15\u00a0mL conical tubes</td><td>Falcon (Corning)</td><td>Cat#352095</td></tr><tr><td>Rocking platform model 100</td><td>VWR</td><td>Model 100</td></tr><tr><td>Incu-Shaker mini</td><td>Benchmark</td><td>H1001-M</td></tr><tr><td>Avanti J-E centrifuge</td><td>Beckman Coulter</td><td>369001</td></tr><tr><td>Chamlide magnetic imaging chamber</td><td>Live Cell Instrument</td><td>Cat#CMB-25</td></tr><tr><td>Optic tweezers</td><td>Thorlabs</td><td>Cat# TZ1</td></tr><tr><td>Pasteur pipette, LDPE</td><td>ABDOS Life Sciences</td><td>Cat#P31205</td></tr><tr><td>Sharpie marker</td><td>Uline</td><td>S-19421BL</td></tr><tr><td>T75 flask</td><td>Corning</td><td>430641</td></tr><tr><td>Leica DMi8 microscope</td><td>Leica Microsystems</td><td>DMi8</td></tr><tr><td>Yokogawa CSU-W1 spinning disk</td><td>Yokogawa</td><td>SCW001</td></tr><tr><td>Andor Zyla 4.2 sCMOS camera</td><td>Oxford Instruments</td><td>Zyla 4.2P-USB3-W</td></tr><tr><td>63\u00d7 NA1.4 oil lens</td><td>Leica Microsystems</td><td>11506350</td></tr><tr><td>63\u00d7 NA1.2 water lens</td><td>Leica Microsystems</td><td>11506346</td></tr></tbody></table>\n"
+            },
+            "text": "REAGENT or RESOURCE\tSOURCE\tIDENTIFIER\t \tAntibodies\t \t\t \tRabbit anti-TUBB4A (1:30 dilution)\tAbcam\tCat#ab179509; RRID: AB_2716759\t \t\t \tChemicals, peptides, and recombinant proteins\t \t\t \tTris (hydroxymethyl) aminomethane\tThermo Fisher Scientific\tCat#17926\t \tTriton X-100\tRoche\tCat#10789704001\t \tFetal bovine serum\tR&D Systems\tCat#S12450\t \t37% formaldehyde\tElectron Microscopy Sciences\tCat#15686\t \tDAPI nuclear stain\tThermo Fisher Scientific\tCat#D1306\t \tPhalloidin ATTO-643 fluorescent dye (1:100 dilution)\tATTO-TEC\tCat#AD643-81\t \tPoly-L-lysine\tSigma\tCat#P8920\t \tMounting medium\tBiotium\tCat#23008\t \tRPMI-1640 media\tAmerican Type Culture Collection\tCat#30-2001\t \t10\u00d7 phosphate-buffered saline (pH 7.4)\tThermo Fisher Scientific\tCat#70011044\t \tSodium azide\tMallinckrodt\tCat#1953-57 (Been discontinued)\t \t\t \tCritical commercial assays\t \t\t \tBiotium Mix-n-Stain kit for CF568\tBiotium\tCat#92255\t \tAnnexin V\u00a0\u2013 CF488A conjugates\tBiotium\tCat#29005\t \t\t \tExperimental models: Cell lines\t \t\t \tHuman: RPMI 8226 multiple myeloma cell line\tAmerican Type Culture Collection\tCat#CRM-CCL-155\t \t\t \tSoftware and algorithms\t \t\t \tAndor Fusion software, including deconvolution\tOxford Instruments\tN/A\t \tImaris\tOxford Instruments\tN/A\t \tImageJ\tSchneider et\u00a0al.\tN/A\t \t\t \tOther\t \t\t \tPrecision cover glasses\tThorlabs\tCat#CG15XH1\t \tParafilm\tSigma\tCat#sc-200311\t \tLens cleaning tissues\tThorlabs\tMC-5\t \t50\u00a0mL conical tubes\tFalcon (Corning)\tCat#352098\t \t0.5\u00a0mL Eppendorf tubes\tSigma\tBR780536\t \t50\u00a0mL flat bottom tubes\tTESC Inc\tCat#CT-168000\t \t15\u00a0mL conical tubes\tFalcon (Corning)\tCat#352095\t \tRocking platform model 100\tVWR\tModel 100\t \tIncu-Shaker mini\tBenchmark\tH1001-M\t \tAvanti J-E centrifuge\tBeckman Coulter\t369001\t \tChamlide magnetic imaging chamber\tLive Cell Instrument\tCat#CMB-25\t \tOptic tweezers\tThorlabs\tCat# TZ1\t \tPasteur pipette, LDPE\tABDOS Life Sciences\tCat#P31205\t \tSharpie marker\tUline\tS-19421BL\t \tT75 flask\tCorning\t430641\t \tLeica DMi8 microscope\tLeica Microsystems\tDMi8\t \tYokogawa CSU-W1 spinning disk\tYokogawa\tSCW001\t \tAndor Zyla 4.2 sCMOS camera\tOxford Instruments\tZyla 4.2P-USB3-W\t \t63\u00d7 NA1.4 oil lens\tLeica Microsystems\t11506350\t \t63\u00d7 NA1.2 water lens\tLeica Microsystems\t11506346\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7593,
+            "infons": {
+              "file": "undtbl3.xml",
+              "id": "undtbl3",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "All resources reported are US sources.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7632,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Step-by-step method details",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7660,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Staining of live cells for the apoptotic marker annexin V",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7718,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 30\u00a0min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7734,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pre-warm an orbital shaking incubator (e.g., Incu-Shaker mini) to 37\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7807,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: In this protocol, we use 10\u00a0\u03bcg Annexin V to stain 20\u00a0mL of cell media. This step is performed following the manufacturer\u2019s instructions: https://biotium.com/wp-content/uploads/2016/12/PI-AnnexinV.pdf.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8019,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add Annexin V conjugate solution to the cell culture media within the T75 flask.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8100,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Cover the flask with aluminum foil to block light exposure. Work in a dimmed light environment for the remaining steps.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8230,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the cells in an orbital shaker at 37\u00b0C and 100\u00a0rpm for 20\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8305,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Apoptotic staining of semi-adherent cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8348,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Collect media with floating cells into a 50\u00a0mL conical tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8410,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin down the cells in the media at 200\u00a0g for 10\u00a0min by using an Avanti J-E centrifuge with a JS-5.3 rotor.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8520,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Keep the remaining adherent cells in the T75 flask in 5\u00a0mL of 1\u00d7 PBS to rinse away the dye and prevent drying while the suspension is spinning.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8666,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "By using a light microscope, check that adherent cells are not lost.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8735,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the cell pellet into 20\u00a0mL fresh media (e.g., RPMI 1640) and transfer back into the original T75 cell culture flask after aspirating off the PBS.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8892,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Rinsing of cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8910,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Harsh rinsing of the adhered cells might cause loss. Gentle rinsing is recommended.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9000,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Resuspension can be done in media with or without supplement.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9068,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This part of the protocol describes steps for staining apoptotic cells prior to fixation. This step can be bypassed to perform immunofluorescence staining of fixed cells as described in step 2.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9262,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Fixation, permeabilization, and DAPI counterstaining",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9315,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 1\u20132 h",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9331,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add \u223c2.73\u00a0mL of fixation reagent to 20\u00a0mL of cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9387,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the cells at 37\u00b0C with 100\u00a0rpm shaking in an orbital shaker for 15\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9471,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Collect all cells by tapping on the flask or pipetting up and down to gently detach the adhered cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9574,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Fixing the cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9592,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Have the T75 flask sit vertically for a least 1\u00a0min to allow all cells to accumulate in media at the bottom. Additional tapping and pipetting up and down can be done prior to the addition of the fixative at step (3a).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9817,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For each T75 flask, prepare a total of four 50\u00a0mL conical tubes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9883,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Fill each tube with 40\u00a0mL of permeabilizing solution at RT.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9944,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Equally distribute the fixed cells between the four tubes with \u223c5.7\u00a0mL/tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10024,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the cells at 20\u00b0C\u201323\u00b0C on a rocking platform (VWR Model 100 at the setting 2) for 15\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10128,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Permeabilizing cells while quenching aldehyde fixation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10184,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: During this incubation, Tris will react with formaldehyde, rendering it inactive. When 160\u00a0mL of permeabilization/quenching buffer is added to \u223c23\u00a0mL of cells in 4% formaldehyde, the molar amount of Tris (0.032 moles) slightly exceeds that of formaldehyde (\u223c0.03 moles), causing fixation to be quenched. However, some additional cell fixation takes place during this step.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10569,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Use a centrifuge to spin the four 50\u00a0mL tubes for 10\u00a0min at 200 g and 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10647,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Aspirate most of the supernatant away to leave 2\u20133\u00a0mL in each tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10718,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the cell pellets into the remaining 2\u20133\u00a0mL of the supernatant.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10794,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Combine the suspensions from all the 50\u00a0mL tubes into a single 15\u00a0mL conical tube (collecting about 10\u00a0mL of volume).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10915,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Count the total number of cells for step j.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10959,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add DAPI solution to a final concentration of 5\u00a0\u03bcg/mL.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11016,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate at 20\u00b0C\u201323\u00b0C on a rocking platform at 2\u00a0rpm for 30\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11087,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge the cells at 200\u00a0g and 4\u00b0C for 10\u00a0min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11140,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Carefully aspirate away the supernatant from the cell pellet.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11202,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the cell pellet in 1\u00d7 PBS to a final concentration of 1\u00a0\u00d7\u00a0106/mL.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11282,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Two-step centrifugation and DAPI staining.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11325,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: At this step, the resuspended cells can be stored at 4\u00b0C for a few days following addition of sodium azide (e.g. 0.02%).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11453,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This step prepares cells for immunostaining and does not depend on the previous step for staining live cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11563,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Staining with fluorescent probes and cell attachment to the glass",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11629,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: \u223c 16 h",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11646,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer 0.2\u00a0mL of the cell suspension (about 200,000 cells) into a 0.5\u00a0mL Eppendorf tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11739,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: In this protocol, we use phalloidin at a final concentration 100\u00a0nM by a 1:100 dilution of a 10\u00a0\u03bcM stock solution. We immunostained the RPMI 8226 cells with TUBB4A antibodies at a final concentration of 10\u00a0\u03bcg /mL from 1:30 dilution of a 300\u00a0\u03bcg /mL stock concentration obtained following the probe conjugation with Biotium CF568 Mix-n-Stain kit according to the manufacturer\u2019s instructions: https://biotium.com/wp-content/uploads/2017/10/PI-Mix-n-Stain-Antibody-Labeling-Kits.pdf.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12234,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add ATTO-643 phalloidin conjugate and primary antibodies to the 0.2\u00a0mL cell suspension.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12323,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Minimize exposure to light by performing all staining in a dimmed light environment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12414,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Alternatives: Staining can also be performed by incubating in an orbital shaker at 37\u00b0C and 100\u00a0rpm for 1\u20132 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12529,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cover the Eppendorf tubes with aluminum foil to prevent light exposure and incubate them horizontally \u223c15\u00a0h on a rocking platform (VWR Model 100 at the setting 2) at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12704,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubation with probes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12728,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the 25\u00a0mm cover glass with the labeled side up at the bottom of a flat bottom 50\u00a0mL tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12826,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Fill the tube with 50\u00a0mL of 1\u00d7 PBS.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12864,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: Assure that the coated and labeled side of the cover glass is facing up. Otherwise, cap the tube, then shake and rotate it to position the cover glass correctly.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13036,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the entire 0.2\u00a0mL of the stained cell suspension into the 50\u00a0mL tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13117,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge the cells at 200\u00a0g and 4\u00b0C for 10\u00a0min; from this point, handle the tube with care to avoid cell detachment (problem 1).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13251,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: For longer storage of the stained cells at 4\u00b0C, add sodium azide at step (7e). The stained cells can be stored for up to 3\u00a0weeks.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13389,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CRITICAL: A small amount of conjugated antibodies will attach to the poly-lysine at glass surface, staining it weakly (Video S1). This staining will increase background in the wide-field fluorescence imaging, but not in confocal microscopy.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13630,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Store for up to 2\u00a0days at 4\u00b0C until imaging.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13677,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dilution of probes and attachment of cells to the glass.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13734,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Mounting and microscopy image acquisition and processing",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13791,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Timing: 1\u00a0day",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13806,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Carefully decant PBS out of the tube to leave 5\u201310\u00a0mL.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13864,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Un-stick the glass from the bottom of the tube with something long and sharp, such as an Abdos 3\u00a0mL low density polyethylene Pasteur pipette tip cut with scissors at a sharp angle.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14046,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Stepwise demonstration of removal of a 25\u00a0mm cover glass from a flat bottom 50\u00a0mL tube",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14135,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(A) 25\u00a0mm cover glass stained purple for visualization purposes at the bottom of a tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14225,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(B) Plastic transfer pipette tip before (center) and after (right) being cut with scissors (left) to create a tool for gentle detachment of the cover glass from the bottom of the tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14410,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(C) After slow decanting of 40\u201345\u00a0mL of the liquid, the cut pipette is used to grab the edge of the glass.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14520,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(D) Cover glass is repositioned by the cut pipette to make it accessible to the tweezers.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14610,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(E) The tweezers gently engage the cover glass.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14658,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "(F) The cover glass is lifted out of the tube by the tweezers.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14721,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Using the cut Pasteur pipette, position the glass horizontally in the tilted tube, while still submerged in the liquid (Figure\u00a01).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14853,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pick up the glass with forceps/tweezers (Figure\u00a01, problem 2).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14917,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Check that the labeled side (e.g., side with letter R) is facing up.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14986,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the cover glass into a Chamlide magnetic chamber base (problem 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15062,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Position the top part of the magnetic chamber on top of the cover glass, so that the magnet can press the o-ring against the glass, and gently rotate to ensure a proper seal.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15237,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: If high quality bright-field imaging is required, the chamber should be slightly over-filled with PBS, which requires about 4\u00a0mL of PBS. After the glass lid is placed on top of the over-field chamber, there will be no air gap under the lid, and no meniscus to refract trans-illumination light.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15538,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: Skip step (8i) if a high numerical aperture water immersion lens is available.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15623,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Slowly add 1\u00a0mL of PBS to the edge of the glass; strong flow can detach cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15703,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "If imaging with an oil lens, carefully aspirate PBS and slowly add mounting medium in an amount sufficient to cover the cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15830,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the lid on the Chamlide chamber.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15869,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Mounting cover glass into a Chamlide magnetic chamber.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15924,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: The imaging parameters used were as follows: samples were mounted in PBS on a 63\u00d7 NA1.2 water immersion lens. Images were acquired using a 107\u00a0nm pixel size, 200\u00a0nm Z step, 22\u00a0\u03bcm Z range, with 30\u00a0ms exposure time, and 100% power for 640\u00a0nm, 561\u00a0nm, 488\u00a0nm and 405\u00a0nm lasers, used with emission filters 700/75\u00a0nm, 600/50\u00a0nm, 525/50\u00a0nm, and 450/50\u00a0nm. The Spinning Disk pinholes size was 50\u00a0\u03bcm.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16339,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: A 63\u00d7 NA1.4 oil lens and 63\u00d7 NA1.2 water lens provide comparable image quality, with the water lens providing an advantage of refractive index matching, eliminating depth-dependent spherical aberration. The signal to noise of dye-probe combinations listed in this protocol is very high, and photobleaching is not a problem even without antifade, so that imaging with a water lens in PBS is preferable.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16749,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Alternatives: Any confocal microscope can be used for imaging.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16812,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Acquire images with a confocal microscope, such as a Leica DMi8 microscope equipped with a Yokogawa CSU-W1 Spinning Disk and an Andor Zyla 4.2 sCMOS camera controlled by Andor Fusion software (problem 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17017,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Deconvolve the images with Andor Fusion software, or another deconvolution software (problem 5).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17114,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Process images with ImageJ and Imaris software.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17162,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Microscopy and image processing.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17195,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Expected outcomes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17213,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Immunofluorescence staining of RPMI 8226 trRpn13-MM2 cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17272,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Z-slices from a confocal microscopy image of a sample prepared following the described method showing RPMI 8226 trRpn13-MM2 cells undergoing mitosis (left) and at interphase (right) with fluorescence staining for F-actin (phalloidin-ATTO643, red), \u03b2-tubulin (TUBB4A-CF568, yellow) and DNA (DAPI, blue). Membrane blebbing is indicated by a white arrow. Scale bar is 2\u00a0\u03bcm.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17647,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This protocol was designed for high-resolution microscopy of non-adherent cells to minimize distortion of cell morphology. With these steps, we were able to achieve reasonable cell density across a 25\u00a0mm diameter glass cover slide (as illustrated in Video S1), which was sufficient to measure statistically significant changes across different cell lines. Unperturbed cell features, including morphology of small protrusions and blebs on the cell surface, allows observation of minute changes in the organization of the cytoskeleton, especially when combined with 3D visualization software, such as Imaris (Figure\u00a02; Videos S2 and S3). This method should be applicable not only for cytoskeleton labeling, but to image of any cellular targets that can be labeled following typical formaldehyde fixation and detergent permeabilization. The main advantage of this method is avoiding even partial flattening of cells on the cover glass, preserving overall morphology of suspension cells, and fragile structures such as blebs. Such preservation of morphology should be beneficial for automated analysis with imaging tools such as Imaris and FIJI/ImageJ, which was not part of this study.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18832,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Limitations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 18844,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Firstly, this protocol was tested only on one type of semi-adherent cell line, RPMI 8226. Different cell types may require fine-tuning of the protocol. Additionally, we did not include a blocking step, since it was not required for the specific antibodies used for our study. If blocking is required, the cell pellet can be re-suspended into the blocking buffer instead of PBS at step 5j.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19233,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_1"
+            },
+            "text": "Troubleshooting",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19249,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 1",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19259,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Cell detachment from the cover glass at Step 7d.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19308,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19327,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Check that the coated side of the cover glass is facing up.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19387,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Increase the g-force of centrifugation staying below 1000\u00a0g when spinning the cells down to attach them to the cover glass.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19512,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Increase the concentration of poly-lysine up to 0.1% when treating the cover glasses.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19598,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Try using Cell-Tak (Corning at 3.5\u00a0\u03bcg/cm2) as an alternative to Poly-L coating, according to the manufacturer\u2019s instructions: https://www.scientificlabs.co.uk/handlers/libraryFiles.ashx?filename=Manuals_3_354240_A.pdf.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19821,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Note: Floating or loosely attached cells do not interfere with the analyses as they are readily distinguished in a Z stack.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19945,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19955,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Cover glass is cracked or scratched during handling at Step 8.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20018,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20037,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "To reduce risk of cover glass cracking, use Carbon-Fiber Tip Tweezers.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20108,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 3",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20118,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Cells lost from the cover glass during mounting at Step 8.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20177,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20196,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Check that the coated side of the cover glass is facing up at Step 8e.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20267,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 4",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20277,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Photobleaching is encountered at Step 9.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20318,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20337,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use antifade mounting media.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20366,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "For cyanine dyes, try Biotium Drop-n-Stain EverBrite Mounting Medium.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20436,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Problem 5",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20446,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Cells that are supposed to appear spherical are elongated in appearance.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20519,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "title_2"
+            },
+            "text": "Potential solution",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20538,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Use mounting media with a refraction index that matches the objective immersion media, such as PBS for water immersion lenses or oil refraction index matched mounting media for oil lenses, for example SlowFade Glass.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20755,
+            "infons": {
+              "section_type": "DISCUSS",
+              "type": "paragraph"
+            },
+            "text": "Check deconvolution software settings for refractive index settings of mounting and immersion media, as well as the set distance in the glass settings. Most deconvolution software is designed to correct for spherical aberration, but if software settings are incorrect aberration will be introduced.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21054,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_1"
+            },
+            "text": "Resource availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21076,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Lead contact",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21089,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Further information and requests for resources and reagents should be directed to and will be fulfilled by the lead contact, Kylie Walters (kylie.walters@nih.gov).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21253,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Technical contact",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21271,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "Technical questions on executing this protocol should be directed to and will be answered by the technical contacts, Vasty Osei Amponsa (vasty.oseiamponsa@nih.gov) and Valentin Magidson (valentin.magidson@nih.gov).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21486,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Materials availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21509,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "All materials used in this protocol are commercially available in the United States and their information is provided in the key resources table.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21655,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "title_2"
+            },
+            "text": "Data and code availability",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21682,
+            "infons": {
+              "section_type": "SUPPL",
+              "type": "paragraph"
+            },
+            "text": "This study did not generate/analyze datasets or code.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21736,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "References",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21747,
+            "infons": {
+              "fpage": "522",
+              "lpage": "537.e8",
+              "name_0": "surname:Osei-Amponsa;given-names:V.",
+              "name_1": "surname:Chandravanshi;given-names:M.",
+              "name_2": "surname:Lu;given-names:X.",
+              "name_3": "surname:Magidson;given-names:V.",
+              "name_4": "surname:Das;given-names:S.",
+              "name_5": "surname:Andresson;given-names:T.",
+              "name_6": "surname:Dyba;given-names:M.",
+              "name_7": "surname:Sabbasani;given-names:V.R.",
+              "name_8": "surname:Swenson;given-names:R.E.",
+              "name_9": "surname:Fromont;given-names:C.",
+              "pub-id_doi": "10.1016/j.molcel.2023.11.035",
+              "pub-id_pmid": "38151017",
+              "section_type": "REF",
+              "source": "Mol. Cell",
+              "type": "ref",
+              "volume": "84",
+              "year": "2024"
+            },
+            "text": "hRpn13 shapes the proteome and transcriptome through epigenetic factors HDAC8, PADI4, and transcription factor NF-\u03baB p50",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21872,
+            "infons": {
+              "fpage": "1",
+              "lpage": "3",
+              "name_0": "surname:Nakayama;given-names:T.",
+              "name_1": "surname:Mihara;given-names:K.",
+              "name_2": "surname:Kawata;given-names:J.",
+              "name_3": "surname:Kimura;given-names:H.",
+              "name_4": "surname:Saitoh;given-names:H.",
+              "pub-id_doi": "10.1016/j.ab.2014.07.023",
+              "pub-id_pmid": "25086365",
+              "section_type": "REF",
+              "source": "Anal. Biochem.",
+              "type": "ref",
+              "volume": "466",
+              "year": "2014"
+            },
+            "text": "Adhesion of suspension cells on a coverslip in serum-free conditions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21941,
+            "infons": {
+              "fpage": "230",
+              "lpage": "233",
+              "name_0": "surname:Tsang;given-names:M.",
+              "name_1": "surname:Gantchev;given-names:J.",
+              "name_2": "surname:Ghazawi;given-names:F.M.",
+              "name_3": "surname:Litvinov;given-names:I.V.",
+              "pub-id_doi": "10.2144/000114610",
+              "pub-id_pmid": "29185924",
+              "section_type": "REF",
+              "source": "Biotechniques",
+              "type": "ref",
+              "volume": "63",
+              "year": "2017"
+            },
+            "text": "Protocol for adhesion and immunostaining of lymphocytes and other non-adherent cells in culture",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22037,
+            "infons": {
+              "fpage": "473",
+              "lpage": "489",
+              "name_0": "surname:B\u00e4ckstr\u00f6m;given-names:A.",
+              "name_1": "surname:Kugel;given-names:L.",
+              "name_2": "surname:Gnann;given-names:C.",
+              "name_3": "surname:Xu;given-names:H.",
+              "name_4": "surname:Aslan;given-names:J.E.",
+              "name_5": "surname:Lundberg;given-names:E.",
+              "name_6": "surname:Stadler;given-names:C.",
+              "pub-id_doi": "10.1369/0022155420935403",
+              "pub-id_pmid": "32564662",
+              "section_type": "REF",
+              "source": "J.\u00a0Histochem. Cytochem.",
+              "type": "ref",
+              "volume": "68",
+              "year": "2020"
+            },
+            "text": "A Sample Preparation Protocol for High Throughput Immunofluorescence of Suspension Cells on an Adherent Surface",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22149,
+            "infons": {
+              "fpage": "12",
+              "name_0": "surname:Rodig;given-names:S.J.",
+              "pub-id_doi": "10.1101/pdb.prot099622",
+              "section_type": "REF",
+              "source": "Cold Spring Harb. Protoc.",
+              "type": "ref",
+              "volume": "2020",
+              "year": "2020"
+            },
+            "text": "Attaching Suspension Cells to Slides for Staining",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22199,
+            "infons": {
+              "fpage": "434",
+              "lpage": "437",
+              "name_0": "surname:Stokes;given-names:B.O.",
+              "section_type": "REF",
+              "source": "Lab. Med.",
+              "type": "ref",
+              "volume": "35",
+              "year": "2004"
+            },
+            "text": "Principles of Cytocentrifugation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22232,
+            "infons": {
+              "name_0": "surname:Ligasov\u00e1;given-names:A.",
+              "name_1": "surname:Koberna;given-names:K.",
+              "pub-id_doi": "10.3390/ijms22137098",
+              "section_type": "REF",
+              "source": "Int. J. Mol. Sci.",
+              "type": "ref",
+              "volume": "22",
+              "year": "2021"
+            },
+            "text": "New Concept and Apparatus for Cytocentrifugation and Cell Processing for Microscopy Analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22325,
+            "infons": {
+              "fpage": "671",
+              "lpage": "675",
+              "name_0": "surname:Schneider;given-names:C.A.",
+              "name_1": "surname:Rasband;given-names:W.S.",
+              "name_2": "surname:Eliceiri;given-names:K.W.",
+              "pub-id_doi": "10.1038/nmeth.2089",
+              "pub-id_pmid": "22930834",
+              "section_type": "REF",
+              "source": "Nat. Methods",
+              "type": "ref",
+              "volume": "9",
+              "year": "2012"
+            },
+            "text": "NIH Image to ImageJ: 25 years of image analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22373,
+            "infons": {
+              "section_type": "REF",
+              "type": "footnote"
+            },
+            "text": "Supplemental information can be found online at https://doi.org/10.1016/j.xpro.2024.103060.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

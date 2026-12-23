@@ -1,0 +1,1774 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260203",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC7396823",
+        "infons": {
+          "license": "CC BY"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1016/j.mex.2020.101005",
+              "article-id_pmc": "PMC7396823",
+              "article-id_pmid": "32775228",
+              "article-id_publisher-id": "S2215-0161(20)30225-9 101005",
+              "elocation-id": "101005",
+              "kwd": "Flow cytometry Intracellular staining Cell enrichment Antigen-specific cell detection Rare cell detection Cytokine response",
+              "license": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+              "name_0": "surname:Mura;given-names:Marie",
+              "name_1": "surname:Chaudhury;given-names:Sidhartha",
+              "name_2": "surname:Farooq;given-names:Fouzia",
+              "name_3": "surname:Duncan;given-names:Elizabeth H.",
+              "name_4": "surname:Beck;given-names:Kevin",
+              "name_5": "surname:Bergmann-Leitner;given-names:Elke S.",
+              "section_type": "TITLE",
+              "title": "Keywords",
+              "type": "front",
+              "volume": "7",
+              "year": "2020"
+            },
+            "text": "Optimized flow cytometric protocol for the detection of functional subsets of low frequency antigen-specific CD4+ and CD8+ T cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 131,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "The protocol described here allows magnetic enrichment of PBMCs after fixation and intracellular staining steps without increasing the non-specific background.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 291,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "The protocol is adapted to automated enrichment-mode on flow cytometers.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 364,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "The procedure boosts the sensitivity of the flow cytometry analysis by significantly increasing the sample size of functional antigen-specific cells without skewing the composition of the functional cells pool.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 575,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Detection of low-frequency cells using flow cytometry is challenging, as the sensitivity of the analysis is dependent on the signal-to-noise ratio, and a cell frequency of 1 in 10,000 cells is accepted as the lower limit of detection for standard flow cytometry. A solution to this problem is to pre-enrich rare cell populations using magnetic-bead conjugated antibodies targeting lineage or activation markers. For measuring vaccine or pathogen induced immune responses, this method drastically increases the signal-to-noise ratio by enriching only activated (i.e., antigen-specific) cells and excluding all other peripheral blood leukocytes from the subsequent analysis. To date, magnetic enrichment of antigen-specific cells has only been described for CD4+ T cells processed for surface staining. The current study significantly expands the methodology to allow detection of antigen-specific CD8+ T cells and analysis of cells that had been processed for intracellular staining.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1558,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract_title_1"
+            },
+            "text": "Graphical abstract",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1577,
+            "infons": {
+              "file": "utbl0001.xml",
+              "id": "utbl0001",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th valign=\"top\">Subject area</th><th valign=\"top\">Immunology and microbiology</th></tr></thead><tbody><tr><td valign=\"top\">More specific subject area:</td><td valign=\"top\">Single cell analysis by flow cytometry</td></tr><tr><td valign=\"top\">Method name:</td><td valign=\"top\">Magnetic enrichment and flow cytometry</td></tr><tr><td valign=\"top\">Name and reference of original method:</td><td valign=\"top\">Miltenyi S, Muller W, Weichel W, Radbruch A. High gradient magnetic cell separation with MACS. Cytometry. 1990;11(2):231\u20138.</td></tr><tr><td valign=\"top\">Resource availability</td><td valign=\"top\">All reagents and equipment are listed with the name of the suppliers.</td></tr></tbody></table>\n"
+            },
+            "text": "Subject area\tImmunology and microbiology\t \tMore specific subject area:\tSingle cell analysis by flow cytometry\t \tMethod name:\tMagnetic enrichment and flow cytometry\t \tName and reference of original method:\tMiltenyi S, Muller W, Weichel W, Radbruch A. High gradient magnetic cell separation with MACS. Cytometry. 1990;11(2):231\u20138.\t \tResource availability\tAll reagents and equipment are listed with the name of the suppliers.\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2005,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Specifications Table",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2026,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Method details",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2041,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Reagents",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2050,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cryopreserved PBMCs",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2070,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Complete medium (cRPMI)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2094,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "RPMI 1640 (Life Technologies, Waltham, MA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2137,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Penicillin-Streptomycin (1:100) (Quality Biological, Gaithersburg, MD)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2208,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Non-Essential Amino Acids (1:100) (Quality Biological, Gaithersburg, MD)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2281,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "L-glutamine (1:100) (Quality Biological, Gaithersburg, MD)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2340,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Sodium Pyruvate (1:100) (Quality Biological, Gaithersburg, MD)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2403,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "2-Mercaptoethanol (1:1000) (Life Technologies, Waltham, MA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2463,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Flow Buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2475,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Commercial human AB serum (10%) (Gemini Bio-Products, West Sacramento, CA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2550,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "500\u00a0mL 1X DPBS (Life Technologies, Waltham, MA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2599,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "0.01% Sodium Azide",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2618,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Manual separation buffer (make fresh, degas either using vacuum or water bath)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2697,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1% Human AB Serum (Gemini Bio-Products, West Sacramento, CA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2758,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1X DPBS (Life Technologies, Waltham, MA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2799,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "0.5% BSA (Thermo Fisher scientific, Waltham, MA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2848,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "1X DPBS (Life Technologies, Waltham, MA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2889,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Fixation/ Permeabilization kit (BD Pharmingen, San Jose, CA) with Brefeldin A",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2967,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Antibodies:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2979,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "2\u00a0mM EDTA (Quality Biological, Gaithersburg, MD) anti-human CD40 pure (clone: HB14, Miltenyi Biotec) anti-human CD154-biotin (clone 5C8, Miltenyi Biotec) anti-human CD69-biotin (clone REA824, Miltenyi Biotec) anti-biotin MicroBeads, ultrapure (Miltenyi Biotec) anti-human CD3 Vioblue (clone BW264/56, Miltenyi Biotec) anti-human CD4 PerCP-Vio700 (clone M-T466, Miltenyi Biotec) anti-human CD8 APC-Vio770 (clone BW135/80, Miltenyi Biotec) anti-biotin PE (clone Bio3\u201318E7, Miltenyi Biotec)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3470,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Antigens:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3480,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Zombie Aqua Fixable dye for viability (BioLegend, San Diego, CA) anti-human IFN-\u03b3 FITC (clone 54\u201315, Miltenyi Biotec)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3602,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Tetanus toxoid (1\u00a0\u00b5g/ml)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3631,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CEF-Class I peptide pool plus (2\u00a0\u00b5g/ml) (Cellular Technology Limited, Shaker Heights, OH)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3725,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CEF-Class II peptide pool plus (4\u00a0\u00b5g/ml) (PANATecs GmbH, T\u00fcbingen, Germany)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3805,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Staphylococcus enterotoxin B (0.5\u00a0\u00b5g/ml)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3850,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "MS or LS separation columns (Miltenyi Biotec, San Diego, CA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3911,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "23\u00a0g syringe needles",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3933,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "MACSQuant Calibration beads (Miltenyi Biotec, San Diego, CA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3994,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cytostim\u2122 reagent (20\u00a0\u00b5l/ml) (Miltenyi Biotec, San Diego, CA)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4060,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Equipment",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4070,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "OctoMACS magnet (Miltenyi Biotec, San Diego, CA) for manual enrichment",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4141,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "MACSQuant Analyzer 10 (Miltenyi Biotec, San Diego, CA) for automated enrichment mode \u201cEnrichS\u201d and data acquisition",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4261,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Procedure",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4271,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Cell stimulation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4288,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Peripheral blood mononuclear cells were obtained from de-identified donors of a blood collection protocol (WRAIR#2567) conducted at the Clinical Trials Center at WRAIR using standard method of density gradient separation with Lymphocyte Separation Medium LSM\u24c7 (MP Biomedicals, LLC, OH).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4577,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cells are cultured for 18\u00a0h (37\u00a0\u00b0C, 5% CO2) in cRPMI at a concentration of 5\u00a0\u00d7\u00a0106 cells/mL with the listed antigens or in medium alone (negative control).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4739,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Anti-CD28 and CD49d costimulatory monoclonal antibodies can be used to enhance the T-cell stimulation if desired at a concentration of 1\u00a0\u00b5g/ml.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4887,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CD40 pure antibody (clone: HB14, Miltenyi Biotec) is added to the culture at a 1:100 dilution according to the manufacturer's recommendation. Brefeldin A is added after 2\u00a0h of stimulation in order to inhibit the release of cytokines.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5122,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Cell processing (staining and fixation/permeabilization)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5179,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Put the cells on ice 15\u00a0min",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5208,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge cells (350\u00a0g, 6\u00a0min, 4\u00a0\u00b0C), wash cells with cold Flow Buffer and centrifuge again (350\u00a0g, 6\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5330,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pellet in CD154 or CD69-biotin antibody in Flow Buffer (15\u00a0min, +4\u00a0\u00b0C) depending on the goal of the study (CD154 for enrichment of activated CD4+T cells, CD69 for enrichment of both CD4+ and CD8+ T cells and as an early activated marker)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5585,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 20\u00a0\u00b5l of anti-biotin microbeads in flow buffer (15\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5656,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash cells with cold Flow Buffer and centrifuge (350\u00a0g, 6\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5729,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pellet in surface stain antibody cocktail with viability dye (30\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5822,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash cells with cold Flow Buffer and centrifuge (350\u00a0g, 6\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5895,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pellet in fix/permeabilization solution (20\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5967,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash cells with cold Flow Buffer and centrifuge (350\u00a0g, 6\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6040,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pellet in intracellular stain antibody cocktail (30\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6120,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash cells with cold Flow Buffer and centrifuge (350\u00a0g, 6\u00a0min, 4\u00a0\u00b0C)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6193,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pellet in 500\u00a0\u00b5l of manual separation buffer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6256,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Magnetic enrichment and acquisition on flow cytometer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6310,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Cells are enriched, either manually based on protocol modifications suggested by the manufacturer (MS columns with 23\u00a0g syringe needles and an OctoMACS magnet) or automated on a MACSQuant Analyzer 10 using running mode \u201cEnrichS\u201d, and acquired on a MACSQuant Analyzer 10 (Miltenyi Biotec, San Diego, CA).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6619,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Data analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6633,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig0001",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Gating strategy for antigen-stimulated PBMCs. Cells were gated for lymphocytes by Forward and Side scatter (FSC:SSC), and then based on viability and the lineage marker CD3. Enriched antigen-specific cells were gated based on expression of CD4 and CD154 (A) or CD8 and CD69 (B), and then gated for IFN-\u03b3.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6942,
+            "infons": {
+              "file": "gr1.jpg",
+              "id": "fig0001",
+              "section_type": "FIG",
+              "type": "fig"
+            },
+            "text": "Fig 1",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6948,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The quantitative analysis is performed using FlowJo v10 (Treestar, Ashland, OR). The frequency of cells is expressed as the percentage of parent cells (i.e., frequency of CD4+IFN-\u03b3+ T cells is expressed as percentage of the CD4+ T cell population). The gating strategy is shown in Fig.\u00a01. Cells are first gated for lymphocytes by Forward and Side Scatter (FSC:SSC), singlets, and then based on viability and lineage marker CD3. Enriched antigen-specific cells are gated by co-expression of CD154 and CD4 or CD69 and CD8, and subsets evaluated for positivity for IFN-\u03b3 (Fig.\u00a01).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7534,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Method validation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7552,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Understanding immunity is essential for improving disease intervention strategies or vaccine design. The characterization of lymphocyte subsets participating in immune responses induced by either immunization or infection produces the data that hold the promise to reveal immune mechanisms of protection or pathogenesis. The assessment of cytokines can be done either based on measuring secreted cytokines of bulk stimulated leukocytes (or pre-sorted/enriched cell subsets) by multiplex assays or ELISA, or by measuring the cytokines at the cellular level using gene chip assays, RNAseq, or flow cytometry (cytokine capture assays or intracellular staining). Flow cytometry has been a particularly useful method as it allows the identification and characterization of cell populations involved in an immune response. Characterization of functional cell subsets is accomplished by staining for cell surface markers specific for leukocyte lineages, markers of activation/differentiation, and functional markers such as intracellular detection of cytokines. Unfortunately, the frequency of antigen-specific cells is often at or below the detection threshold of conventional flow cytometry. The technical challenge is to amplify the signal of the antigen-specific cells well above the usual detection threshold. There are several options depending on the source of the samples to reduce the background noise thus allowing rare cell detection: (1) tetramer staining in case where the HLA haplotypes of the donors are known; (2) design flow cytometric panels reserving bright fluorochromes for the identification of the low frequency population(s) and processing/acquiring large sample sizes; (3) design strategies such as extensive cleaning procedures prior to sample acquisition to reduce instrumentation-associated noise and extended flushing of the flow cell between samples to reduce the sample carryover. One approach for amplifying the signal of antigen-specific cells well above the threshold is to use the expression of activation marker as identifiers of antigen-specific cells. Magnetic enrichment of activation marker CD154 positive cells prior to the flow cytometric analysis greatly increases the signal strength because most of the cells analyzed are antigen-specific. This method has largely been used for cells after surface staining, and we previously used it to enrich follicular helper T cell in a vaccine study. CD69 is an early-activated marker expressed by CD4+ and CD8+ T cells. Its rapid expression (<2\u00a0h post-activation) on a broad range of immune cells (T cells, B cells, NK cells) makes it amenable for the early detection of T-cell activation and for subset activation analyses. However, the background expression of CD69 can overestimate the frequencies of antigen-specific T cells as TCR-independent activation (bystander) can also trigger expression of CD69. It may therefore be useful to either use a different activation marker such as CD154 or add a second activation marker in the gating strategy to increase the specificity. The use of magnetic enrichment of live cells stained for cell surface markers is possible, but the feasibility of this approach has not been tested for samples that have been prepared for intracellular staining, i.e., fixed and permeabilized prior to magnetic enrichment. The current study sought to determine whether magnetic enrichment for lymphocyte activation marker such as CD154 or CD69 is feasible for cells that have been prepared for intracellular staining. Fixation can increase cell aggregation and non-specific binding of ligands, both of which could interfere with an efficient magnetic bead separation. Our data demonstrate feasibility without impairing the enrichment process using either manual or automated methods, such as enrichment on a flow cytometer with a built-in column, like the MacsQuant\u2122.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11428,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Magnetic enrichment of fixed/permeabilized cells is possible without increasing the non-specific background",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11536,
+            "infons": {
+              "file": "tbl0001.xml",
+              "id": "tbl0001",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Frequency of CD4+CD154+ cells before (UnEnriched) and after (Enriched) CD154 based magnetic enrichment of viable or fixed/permeabilized cells after SEB or Cytostim\u2122 polyclonal stimulation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11727,
+            "infons": {
+              "file": "tbl0001.xml",
+              "id": "tbl0001",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"2\" valign=\"top\">Experimental Groups</th><th colspan=\"2\" align=\"left\" valign=\"top\">SEB<hr/></th><th colspan=\"2\" align=\"left\" valign=\"top\">Cytostim\u2122<hr/></th></tr><tr><th valign=\"top\">Viable cells</th><th valign=\"top\">Fixed/perm. cells \u00b0</th><th valign=\"top\">Viable cells</th><th valign=\"top\">Fixed/perm. cells \u00b0</th></tr></thead><tbody><tr><td valign=\"top\">UnEnriched</td><td valign=\"top\">10.9\u00a0\u00b1\u00a03.2</td><td valign=\"top\">15.1\u00a0\u00b1\u00a02.7</td><td valign=\"top\">16.4\u00a0\u00b1\u00a03.2</td><td valign=\"top\">13.2\u00a0\u00b1\u00a01.7</td></tr><tr><td valign=\"top\">Enriched <sup>\u204e\u204e\u204e</sup></td><td valign=\"top\">73.1\u00a0\u00b1\u00a05.6</td><td valign=\"top\">78.5\u00a0\u00b1\u00a07.2</td><td valign=\"top\">77.8\u00a0\u00b1\u00a03.7</td><td valign=\"top\">76.0\u00a0\u00b1\u00a04.0</td></tr></tbody></table>\n"
+            },
+            "text": "Table 1\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11738,
+            "infons": {
+              "file": "tbl0001.xml",
+              "id": "tbl0001",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"2\" valign=\"top\">Experimental Groups</th><th colspan=\"2\" align=\"left\" valign=\"top\">SEB<hr/></th><th colspan=\"2\" align=\"left\" valign=\"top\">Cytostim\u2122<hr/></th></tr><tr><th valign=\"top\">Viable cells</th><th valign=\"top\">Fixed/perm. cells \u00b0</th><th valign=\"top\">Viable cells</th><th valign=\"top\">Fixed/perm. cells \u00b0</th></tr></thead><tbody><tr><td valign=\"top\">UnEnriched</td><td valign=\"top\">10.9\u00a0\u00b1\u00a03.2</td><td valign=\"top\">15.1\u00a0\u00b1\u00a02.7</td><td valign=\"top\">16.4\u00a0\u00b1\u00a03.2</td><td valign=\"top\">13.2\u00a0\u00b1\u00a01.7</td></tr><tr><td valign=\"top\">Enriched <sup>\u204e\u204e\u204e</sup></td><td valign=\"top\">73.1\u00a0\u00b1\u00a05.6</td><td valign=\"top\">78.5\u00a0\u00b1\u00a07.2</td><td valign=\"top\">77.8\u00a0\u00b1\u00a03.7</td><td valign=\"top\">76.0\u00a0\u00b1\u00a04.0</td></tr></tbody></table>\n"
+            },
+            "text": "Experimental Groups\tSEB\tCytostim\u2122\t \tViable cells\tFixed/perm. cells \u00b0\tViable cells\tFixed/perm. cells \u00b0\t \tUnEnriched\t10.9\u00a0\u00b1\u00a03.2\t15.1\u00a0\u00b1\u00a02.7\t16.4\u00a0\u00b1\u00a03.2\t13.2\u00a0\u00b1\u00a01.7\t \tEnriched \u204e\u204e\u204e\t73.1\u00a0\u00b1\u00a05.6\t78.5\u00a0\u00b1\u00a07.2\t77.8\u00a0\u00b1\u00a03.7\t76.0\u00a0\u00b1\u00a04.0\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11993,
+            "infons": {
+              "file": "tbl0001.xml",
+              "id": "tbl0001",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Data are expressed as mean% \u00b1 SEM of CD3+ CD4+ CD154+ cells after in vitro stimulation with SEB or Cytostim\u2122 polyclonal antigens. Values from unstimulated cultures have been subtracted. Data from two experiments with four different blood donors.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12242,
+            "infons": {
+              "file": "tbl0001.xml",
+              "id": "tbl0001",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "*** Enrichment resulted in a significantly higher frequency of CD3+ CD4+ CD154+ cells in enriched samples for each group (p\u00a0<\u00a00.001).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12378,
+            "infons": {
+              "file": "tbl0001.xml",
+              "id": "tbl0001",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "\u00b0 No statistical differences between viable cells and fixed/permeabilized cells in both stimulated groups (Wilcoxon-Mann-Whitney test).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12515,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig0002",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Magnetic enrichment of fixed/permeabilized cells does not result in non-specific enrichment of cells. PBMCs were stimulated with Cytostim\u2122 reagent overnight or left unstimulated and subsequently stained and enriched for CD154 with or without prior fixation. Enrichment from Cytostim\u2122-stimulated viable PBMCs (A) or fixed PBMCs (B) resulted in a significant increase in the frequency of CD154+ cells. The histogram overlays show the frequency of CD154+ T cells in unenriched (blue line) and enriched (red line) cultures. Specificity of enrichment on fixed samples is demonstrated by CD154 staining on unstimulated cells without (blue line) and with enrichment (red line) of viable (C) or fixed unstimulated cells (D), showing the same background after enrichment. Representative data from two experiments with four donors are shown.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13351,
+            "infons": {
+              "file": "gr2.jpg",
+              "id": "fig0002",
+              "section_type": "FIG",
+              "type": "fig"
+            },
+            "text": "Fig 2",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13357,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "As proof of concept, we first polyclonally stimulated PBMCs with SEB or Cytostim\u2122 and compared the enrichment efficiency and specificity using either viable or fixed/permeabilized cells (Table\u00a01). Staining of SEB-stimulated live cells results in a mean frequency of 10.9\u00a0\u00b1\u00a03.2% CD154+ cells while staining of fixed cells for CD154 resulted in 15.1\u00a0\u00b1\u00a02.7% cells. Enrichment of viable cells based on CD154 resulted in 73.1\u00a0\u00b1\u00a05.6% positive cells, and similarly, enrichment of fixed cells yielded 78.5\u00a0\u00b1\u00a07.2% CD154+ T cells. There was no statistically significant difference between viable or fixed cells after SEB stimulation, or after Cytostim\u2122 stimulation (Table\u00a01). These data indicate that enrichment does not change the specificity and efficiency when using fixed /permeabilized cells. CD154 staining of either unstimulated or Cytostim\u2122-stimulated viable (Fig.\u00a02A, C) or fixed cells (Fig.\u00a02B, D) demonstrates that enrichment of fixed/permeabilized cells based on CD154-expression is possible. The number of antigen-specific cells in the enriched fraction of viable and fixed cells is similar (Fig.\u00a02A, B), as well as the amount of background in unstimulated cells (Fig.\u00a02C, D).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14561,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Enrichment based on activation marker CD154 for CD4+ T cells or CD69 for CD8+ T cells significantly increases the sensitivity of the flow cytometry analysis and does not skew the composition of functional cell subsets",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14779,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig0003",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "CD154 and CD69-based magnetic enrichment of fixed cells significantly increased the sample size of antigen-specific cells, thus enabling the detection of low-frequency subsets. (A) Frequency of CD4+CD154+ cells increased significantly after CD154 enrichment (two-way ANOVA, p\u00a0<\u00a00.0001 for both methods of enrichment; multiple T-tests with Sidak-Bonferroni method). (B) CD154 enrichment increased the frequency of IFN-\u03b3 producing cells within the CD4+ population (two-way ANOVA, p\u00a0<\u00a00.0001 for both methods of enrichment; multiple T-tests with Sidak-Bonferroni method). (C) Frequency of CD8+CD69+ cells and CD4+CD69+ cells increased significantly after CD69 automated enrichment (Mann-Whitney test). (D) CD69 enrichment increased the frequency of IFN-\u03b3 producing cells within the CD8+ population after CEF class-I stimulation (Mann-Whitney test). Data represent mean percentage of positive cells +/- SEM. Values from unstimulated cultures have been subtracted. Data from five experiments with six different blood donors for (A) and (B). Data from three experiments with four different blood donors for (C) and (D). * p\u00a0<\u00a00.05 ** p\u00a0<\u00a00.01 *** p\u00a0<\u00a00.001, ns\u00a0=\u00a0statistically not significant.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15981,
+            "infons": {
+              "file": "gr3.jpg",
+              "id": "fig0003",
+              "section_type": "FIG",
+              "type": "fig"
+            },
+            "text": "Fig 3",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15987,
+            "infons": {
+              "file": "tbl0002.xml",
+              "id": "tbl0002",
+              "section_type": "TABLE",
+              "type": "table_caption"
+            },
+            "text": "Frequency of CD4+CD154+ cells before (UnEnriched) and after manual (ManualEnriched) or automated (AutoEnriched) CD154 based magnetic enrichment of fixed cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16147,
+            "infons": {
+              "file": "tbl0002.xml",
+              "id": "tbl0002",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"2\" valign=\"top\">Experimental Groups</th><th colspan=\"3\" align=\"left\" valign=\"top\">CD4<sup>+</sup> IFN-\u03b3<sup>+</sup> T cells<hr/></th></tr><tr><th valign=\"top\">CEF class-II</th><th valign=\"top\">TTX</th><th valign=\"top\">SEB</th></tr></thead><tbody><tr><td valign=\"top\">UnEnriched</td><td valign=\"top\">0.2\u00a0\u00b1\u00a00.3</td><td valign=\"top\">0.3\u00a0\u00b1\u00a00.2</td><td valign=\"top\">1.6\u00a0\u00b1\u00a00.8</td></tr><tr><td valign=\"top\">ManualEnriched</td><td valign=\"top\">1.5\u00a0\u00b1\u00a00.4 <sup>ns</sup></td><td valign=\"top\">2.3\u00a0\u00b1\u00a01.5 <sup>\u204e\u204e</sup></td><td valign=\"top\">5.8\u00a0\u00b1\u00a02.9 <sup>\u204e\u204e\u204e</sup></td></tr><tr><td valign=\"top\">AutoEnriched</td><td valign=\"top\">6.7\u00a0\u00b1\u00a02.9 <sup>***/*</sup></td><td valign=\"top\">4.4\u00a0\u00b1\u00a03.2 <sup>**/ns</sup></td><td valign=\"top\">9.0\u00a0\u00b1\u00a03.5 <sup>***/*</sup></td></tr></tbody></table>\n"
+            },
+            "text": "Table 2\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16158,
+            "infons": {
+              "file": "tbl0002.xml",
+              "id": "tbl0002",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"2\" valign=\"top\">Experimental Groups</th><th colspan=\"3\" align=\"left\" valign=\"top\">CD4<sup>+</sup> IFN-\u03b3<sup>+</sup> T cells<hr/></th></tr><tr><th valign=\"top\">CEF class-II</th><th valign=\"top\">TTX</th><th valign=\"top\">SEB</th></tr></thead><tbody><tr><td valign=\"top\">UnEnriched</td><td valign=\"top\">0.2\u00a0\u00b1\u00a00.3</td><td valign=\"top\">0.3\u00a0\u00b1\u00a00.2</td><td valign=\"top\">1.6\u00a0\u00b1\u00a00.8</td></tr><tr><td valign=\"top\">ManualEnriched</td><td valign=\"top\">1.5\u00a0\u00b1\u00a00.4 <sup>ns</sup></td><td valign=\"top\">2.3\u00a0\u00b1\u00a01.5 <sup>\u204e\u204e</sup></td><td valign=\"top\">5.8\u00a0\u00b1\u00a02.9 <sup>\u204e\u204e\u204e</sup></td></tr><tr><td valign=\"top\">AutoEnriched</td><td valign=\"top\">6.7\u00a0\u00b1\u00a02.9 <sup>***/*</sup></td><td valign=\"top\">4.4\u00a0\u00b1\u00a03.2 <sup>**/ns</sup></td><td valign=\"top\">9.0\u00a0\u00b1\u00a03.5 <sup>***/*</sup></td></tr></tbody></table>\n"
+            },
+            "text": "Experimental Groups\tCD4+CD154+T cells\t \tCEF class-II\tTTX\tSEB\t \tUnEnriched\t3.8\u00a0\u00b1\u00a02.5\t2.4\u00a0\u00b1\u00a02.0\t12.3\u00a0\u00b1\u00a03.4\t \tManualEnriched\t14.6\u00a0\u00b1\u00a09.2 *\t11.1\u00a0\u00b1\u00a02.8 ns\t52.0\u00a0\u00b1\u00a017.8\u204e\u204e\u204e\t \tAutoEnriched\t43.3\u00a0\u00b1\u00a03.8 ***/***\t21.7\u00a0\u00b1\u00a08.3 **/ns\t74\u00a0\u00b1\u00a019.6 ***/**\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16426,
+            "infons": {
+              "file": "tbl0002.xml",
+              "id": "tbl0002",
+              "section_type": "TABLE",
+              "type": "table",
+              "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"2\" valign=\"top\">Experimental Groups</th><th colspan=\"3\" align=\"left\" valign=\"top\">CD4<sup>+</sup> IFN-\u03b3<sup>+</sup> T cells<hr/></th></tr><tr><th valign=\"top\">CEF class-II</th><th valign=\"top\">TTX</th><th valign=\"top\">SEB</th></tr></thead><tbody><tr><td valign=\"top\">UnEnriched</td><td valign=\"top\">0.2\u00a0\u00b1\u00a00.3</td><td valign=\"top\">0.3\u00a0\u00b1\u00a00.2</td><td valign=\"top\">1.6\u00a0\u00b1\u00a00.8</td></tr><tr><td valign=\"top\">ManualEnriched</td><td valign=\"top\">1.5\u00a0\u00b1\u00a00.4 <sup>ns</sup></td><td valign=\"top\">2.3\u00a0\u00b1\u00a01.5 <sup>\u204e\u204e</sup></td><td valign=\"top\">5.8\u00a0\u00b1\u00a02.9 <sup>\u204e\u204e\u204e</sup></td></tr><tr><td valign=\"top\">AutoEnriched</td><td valign=\"top\">6.7\u00a0\u00b1\u00a02.9 <sup>***/*</sup></td><td valign=\"top\">4.4\u00a0\u00b1\u00a03.2 <sup>**/ns</sup></td><td valign=\"top\">9.0\u00a0\u00b1\u00a03.5 <sup>***/*</sup></td></tr></tbody></table>\n"
+            },
+            "text": "Experimental Groups\tCD4+ IFN-\u03b3+ T cells\t \tCEF class-II\tTTX\tSEB\t \tUnEnriched\t0.2\u00a0\u00b1\u00a00.3\t0.3\u00a0\u00b1\u00a00.2\t1.6\u00a0\u00b1\u00a00.8\t \tManualEnriched\t1.5\u00a0\u00b1\u00a00.4 ns\t2.3\u00a0\u00b1\u00a01.5 \u204e\u204e\t5.8\u00a0\u00b1\u00a02.9 \u204e\u204e\u204e\t \tAutoEnriched\t6.7\u00a0\u00b1\u00a02.9 ***/*\t4.4\u00a0\u00b1\u00a03.2 **/ns\t9.0\u00a0\u00b1\u00a03.5 ***/*\t \t",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16693,
+            "infons": {
+              "file": "tbl0002.xml",
+              "id": "tbl0002",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Data expressed as mean percentage \u00b1 SD of cells after stimulation with CEF class-I, CEF class-II, TTX and SEB. Values from unstimulated cultures have been subtracted. Data from five experiments with six different blood donors.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 16921,
+            "infons": {
+              "file": "tbl0002.xml",
+              "id": "tbl0002",
+              "section_type": "TABLE",
+              "type": "table_footnote"
+            },
+            "text": "Multiple T-tests with Sidak-Bonferroni method are represented in the table (* p\u00a0<\u00a00,05 ** p\u00a0<\u00a00,01 *** p\u00a0<\u00a00,001\u00a0ns\u00a0=\u00a0not significant). ManualEnriched line shows statistical significance with UnEnriched samples. AutoEnriched line shows statistical significance with UnEnriched/ManualEnriched samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 17231,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "PBMCs stimulated with various antigens were analyzed by flow cytometry after CD154 enrichment. An aliquot of the samples was analyzed without prior enrichment to determine if enrichment provides a measurable advantage over standard flow cytometry by increasing the frequency of antigen-specific T cells producing IFN-\u03b3 to a point where the sample size is statistically significant thus allowing further in-depth characterization. To this end, cells were stimulated with various antigens and stained for flow cytometric analysis. Data were acquired from samples with or without magnetic enrichment (either manually on an OctoMACS\u2122 magnet or automatically using the built-in separation columns of the MacsQuant \u2122 on the \u201cEnrichS\u201d mode). To ensure that the results were valid for a variety of antigens, we stimulated the cells with CEF class-I, CEF class-II, tetanus toxoid (TTX), and the polyclonal stimulator SEB. Media controls were used as negative controls. We found a significant increase of CD4+ CD154+ T cells (two-way ANOVA p\u00a0<\u00a00.0001) after CD154+ magnetic enrichment (Fig.\u00a03A and Table\u00a02). This observation parallels previous results when using unfixed, non-permeabilized cells showing that enriching viable cells based on CD154 expression results in a significant increase in the frequency of antigen-specific cells. Importantly, our data demonstrate that 1) enrichment based on CD154 is possible using fixed, permeabilized samples and, 2) enrichment increases the sample size of functional, antigen-specific cells within the CD4+ population. By measuring the frequency of IFN-\u03b3 + responder cells within the CD4+ population (Fig.\u00a03B and Table\u00a02), we observed that CD154 enrichment had a significant impact on the frequency of CD4+ IFN-\u03b3 + cells (two-way ANOVA, p\u00a0<\u00a00.0001). As expected -and serving here as specificity control - we saw no increase in CD4+ IFN-\u03b3 producing cells after CEF class-I stimulation, which only includes CD8+ T cell epitopes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 19211,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Since only a small fraction of activated CD8+ T cells express CD154, we stimulated PBMCs from four different donors with CEF-I and enriched cells based on CD69 expression. CD69 is an early-activation marker expressed by CD4+ and CD8+ T cells. We first validated the efficacy of CD69 enrichment by showing significant enrichment of CD3+CD8+CD69+ cells using an automated method, i.e., the MacsQuant (p\u00a0=\u00a00.04, Mann-Whitney test) and CD3+CD4+CD69+ cells with both manual and automated enrichment (p\u00a0=\u00a00.029, Mann-Whitney test) (Fig.\u00a03C). Next, we measured the proportion of IFN-\u03b3 producing cells within the CD8+ and CD4+ populations. There was a significant increase in the frequency of CD8+ IFN-\u03b3+ cells, when using the automated enrichment method (p\u00a0=\u00a00.02, Mann-Whitney test) (Fig.\u00a03D), and, as expected, no increased in the frequency of CD4+ IFN-\u03b3+ cells since they were not stimulated by the CEF class-I peptide pool.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20144,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Both methods of enrichment were efficient, with a higher statistical significance for the automated enrichment. To address the question of technical variability introduced by the manual method, we used a technical triplicate from one blood donor after CEF class-II stimulation. The coefficient of variation (% CV), calculated by dividing the standard deviation by the mean, resulted in % CV\u00a0=\u00a01.1 for the unenriched sample, 0.4 for the manually enriched sample, and % CV\u00a0=\u00a00.6 for the automated enriched sample, suggesting that enrichment did not increase, but actually reduce variability.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 20738,
+            "infons": {
+              "file": "gr4.jpg",
+              "id": "fig0004",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Composition of functional cells, signal-to-noise ratio and coefficient of variation of CD4+ IFN-\u03b3+ T cells after antigen stimulation. (A) Frequency of IFN-\u03b3+ responder cells within the CD4+CD154+ population or the CD8+CD69+ population is not modified after enrichment (two-way ANOVA p\u00a0=\u00a00.525). (B) The signal-to-noise ratio for the CD4+IFN-\u03b3+ T cells population shows a significant increase after enrichment performed either manually (two-way ANOVA, p\u00a0=\u00a00.0004) or automated (two-way ANOVA, p\u00a0=\u00a00.0328). (C) Overall decrease of the coefficient of variation after enrichment performed either manually (T-test, p\u00a0=\u00a00.036) or automated (T-test, p\u00a0=\u00a00.019). Data represented mean +/- SEM. Data from five experiments with six different blood donors.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21497,
+            "infons": {
+              "file": "gr4.jpg",
+              "id": "fig0004",
+              "section_type": "FIG",
+              "type": "fig"
+            },
+            "text": "Fig 4",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 21503,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Another important consideration is whether enrichment skews the composition of cell subsets and skews the ratio of the responder population. If enrichment were to introduce a bias, this approach could only be cautiously used for analyzing T cells subsets. For this purpose, we determined within the CD4+ CD154+ population the relative frequencies of IFN-\u03b3 producing cells (Fig.\u00a04A left) and found no difference before and after magnetic enrichment (p\u00a0=\u00a00.525, two-way ANOVA). Similarly, we observed no difference in the relative frequencies of CD8+CD69+ IFN-\u03b3+ cells before or after CD69 enrichment (p\u00a0=\u00a00.657, Mann-Whitney test) (Fig.\u00a04A right).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 22158,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Finally, to determine whether enrichment introduces additional noise or variability, we calculated the signal-to-noise ratio and the coefficient of variation for the CD4+IFN-\u03b3+ T cells population after different stimulations. The signal-to-noise ratio, calculated by dividing the cell frequency of CD4+IFN-\u03b3+ T cells under the antigen-stimulated condition with the same readout taken from the unstimulated condition, was significantly increased after manual and automated enrichment (two-way ANOVA, p\u00a0=\u00a00.0004 and p\u00a0=\u00a00.0328 respectively, Fig.\u00a04B). The ratio for TTX, which is a single-antigen stimulation, increased from 4.81\u00a0\u00b1\u00a01.55 (mean\u00a0\u00b1\u00a0SEM) in unenriched samples to 12.69\u00a0\u00b1\u00a03.34 in manually enriched samples and to 12.87\u00a0\u00b1\u00a07.82 in automated enriched samples. The coefficient of variation was significantly decreased after manual and automated enrichment (T-test, p\u00a0=\u00a00.036 and p\u00a0=\u00a00.019 respectively, Fig.\u00a04C), confirming that enrichment helped to reduce the variability between biological samples.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23187,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In conclusion, manual and automated enrichment significantly increase the sample size of functional antigen-specific cells without skewing the composition of functional cells and with an overall higher efficiency in the automated method. By increasing the signal-to-noise ratio and reducing the variability, both methods of enrichment provide a helpful approach for the discrimination of antigen-specific cells.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23599,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Additional information: power analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 23638,
+            "infons": {
+              "file": "gr5.jpg",
+              "id": "fig0005",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Power analysis comparing effect size and CV. (A) The minimum difference in means between a reference group and a test group, expressed as a fold change, is shown as a function of the variability, expressed as the CV, for study sample sizes of 10, 15, and 25 subjects per group, using a two-sample comparison (B) the minimum difference in means, expressed as a fold change, as a function of CV for sample sizes of 10, 15, and 25 subjects per group, using a paired comparison. CV value ranges corresponding to unenriched and enriched conditions are highlighted.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24198,
+            "infons": {
+              "file": "gr5.jpg",
+              "id": "fig0005",
+              "section_type": "FIG",
+              "type": "fig"
+            },
+            "text": "Fig 5",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 24204,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Our findings demonstrate that enrichment can increase the signal-to-noise ratio and reduce the variability in the measured frequencies of rare cell types in both technical replicates and in biological samples. To assess the practical value of this reduction in variability, we carried out a power analysis to determine how the minimum effect size that is reliably detectable for a given study sample size is altered by a reduction in the CV, based on a power of 0.80 and a significance value of 0.05, for a range of sample sizes. The power analysis assumes all samples have comparable variability following enrichment to demonstrate how a reduction in variability improves the sensitivity of the assay to detect differences in immune responses. Users are advised to obtain a reliable estimate of the variability in their own assay for a range of cell frequencies relevant to their sample set before using this power analysis to determine what effect size might be reliably distinguished through their assay. The minimum effect size was expressed as the difference in means between a reference group (\u03bc1) and a test group (\u03bc2), calculated as a fold change (). The relationship between the minimum detectable fold change, CV, and effect size can be expressed as A\u00a0=\u00a0(CV x effect size)\u00a0+\u00a01. Effect size here is expressed as a difference in means between a reference group and a test group, calculated as a fold-change difference. We carried out this analysis for both two-sample comparisons (Fig.\u00a05A), which compare measurements between two groups, and paired comparisons (Fig.\u00a05B), which compare two measurements from the same group, such as from samples collected at different time points. Our power analysis shows that in the case of unenriched samples, which show a CV ranging from 1.0 to 1.2, the minimum detectable difference ranges from 1.6 fold to 2.2 fold, corresponding to a 60% to 120% increase in the measurement from one group to another, depending on the sample size. By contrast, enrichment results in CV values around 0.40 to 0.60, which corresponds to a minimum detectable difference ranging from 1.25-fold and 1.6-fold, corresponding to a 25% to 60% difference in means depending on the sample size. We found that the results were similar between the two-sample and paired comparisons. This analysis confirms that enrichment can substantially improve the resolution of detecting differences between study groups or across time points for rare or low-frequency cell types.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26699,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Declarations",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26712,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Authors\u2019 contributions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26737,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "MM performed experiments and compiled the manuscript with EB-L. FF and EHD performed experiments, SC performed the statistical analysis, KB and EB-L designed the experiments. MM, FF, EHD, SC, KB reviewed and edited the manuscript.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 26968,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Availability of data and materials",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27003,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The data and detailed protocol can be made available by the corresponding author upon request.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27098,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "Disclaimer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27109,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Material has been reviewed by the Walter Reed Army Institute of Research. There is no objection to its presentation and/or publication. The opinions or assertions contained herein are the private views of the authors, and are not to be construed as official, or as reflecting the views of the Department of the Army or the Department of Defense. This paper has been approved for public release with unlimited distribution. The investigators have adhered to the policies for protection of human subjects as prescribed in AR 70\u201325.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27641,
+            "infons": {
+              "section_type": "ACK_FUND",
+              "type": "title_1"
+            },
+            "text": "Funding",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27649,
+            "infons": {
+              "section_type": "ACK_FUND",
+              "type": "paragraph"
+            },
+            "text": "This work was supported by the .",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27682,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "title_1"
+            },
+            "text": "Declaration of Competing Interest",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27716,
+            "infons": {
+              "section_type": "COMP_INT",
+              "type": "paragraph"
+            },
+            "text": "The authors declare that they have no conflict of interest.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27776,
+            "infons": {
+              "section_type": "REF",
+              "type": "title"
+            },
+            "text": "References",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27787,
+            "infons": {
+              "fpage": "3967",
+              "issue": "8",
+              "lpage": "3976",
+              "name_0": "surname:Bacher;given-names:P.",
+              "name_1": "surname:Schink;given-names:C.",
+              "name_2": "surname:Teutschbein;given-names:J.",
+              "name_3": "surname:Kniemeyer;given-names:O.",
+              "name_4": "surname:Assenmacher;given-names:M.",
+              "name_5": "surname:Brakhage;given-names:A.A.",
+              "pub-id_pmid": "23479226",
+              "section_type": "REF",
+              "source": "J. Immunol.",
+              "type": "ref",
+              "volume": "190",
+              "year": "2013"
+            },
+            "text": "Antigen-reactive T cell enrichment for direct, high-resolution analysis of the human naive and memory Th cell repertoire",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27908,
+            "infons": {
+              "fpage": "1118",
+              "issue": "10",
+              "lpage": "1124",
+              "name_0": "surname:Frentsch;given-names:M.",
+              "name_1": "surname:Arbach;given-names:O.",
+              "name_2": "surname:Kirchhoff;given-names:D.",
+              "name_3": "surname:Moewes;given-names:B.",
+              "name_4": "surname:Worm;given-names:M.",
+              "name_5": "surname:Rothe;given-names:M.",
+              "pub-id_pmid": "16186818",
+              "section_type": "REF",
+              "source": "Nat. Med.",
+              "type": "ref",
+              "volume": "11",
+              "year": "2005"
+            },
+            "text": "Direct access to CD4+ T cells specific for defined antigens according to CD154 expression",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 27998,
+            "infons": {
+              "fpage": "48",
+              "lpage": "57",
+              "name_0": "surname:Jiang;given-names:W.",
+              "name_1": "surname:Wragg;given-names:K.M.",
+              "name_2": "surname:Tan;given-names:H.X.",
+              "name_3": "surname:Kelly;given-names:H.G.",
+              "name_4": "surname:Wheatley;given-names:A.K.",
+              "name_5": "surname:Kent;given-names:S.J.",
+              "pub-id_pmid": "30802449",
+              "section_type": "REF",
+              "source": "J. Immunol. Methods",
+              "type": "ref",
+              "volume": "467",
+              "year": "2019"
+            },
+            "text": "Identification of murine antigen-specific T follicular helper cells using an activation-induced marker assay",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28107,
+            "infons": {
+              "fpage": "2370",
+              "issue": "9",
+              "lpage": "2377",
+              "name_0": "surname:Kirchhoff;given-names:D.",
+              "name_1": "surname:Frentsch;given-names:M.",
+              "name_2": "surname:Leclerk;given-names:P.",
+              "name_3": "surname:Bumann;given-names:D.",
+              "name_4": "surname:Rausch;given-names:S.",
+              "name_5": "surname:Hartmann;given-names:S.",
+              "pub-id_pmid": "17705136",
+              "section_type": "REF",
+              "source": "Eur. J. Immunol.",
+              "type": "ref",
+              "volume": "37",
+              "year": "2007"
+            },
+            "text": "Identification and isolation of murine antigen-reactive T cells according to CD154 expression",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28201,
+            "infons": {
+              "fpage": "1113",
+              "issue": "10",
+              "lpage": "1117",
+              "name_0": "surname:Chattopadhyay;given-names:P.K.",
+              "name_1": "surname:Yu;given-names:J.",
+              "name_2": "surname:Roederer;given-names:M",
+              "pub-id_pmid": "16186817",
+              "section_type": "REF",
+              "source": "Nat Med",
+              "type": "ref",
+              "volume": "11",
+              "year": "2005"
+            },
+            "text": "A live-cell assay to detect antigen-specific CD4+ T cells with diverse cytokine profiles",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28290,
+            "infons": {
+              "fpage": "201",
+              "issue": "1",
+              "lpage": "210",
+              "name_0": "surname:Wolfl;given-names:M.",
+              "name_1": "surname:Kuball;given-names:J.",
+              "name_2": "surname:Ho;given-names:W.Y.",
+              "name_3": "surname:Nguyen;given-names:H.",
+              "name_4": "surname:Manley;given-names:T.J.",
+              "name_5": "surname:Bleakley;given-names:M.",
+              "pub-id_pmid": "17371945",
+              "section_type": "REF",
+              "source": "Blood",
+              "type": "ref",
+              "volume": "110",
+              "year": "2007"
+            },
+            "text": "Activation-induced expression of CD137 permits detection, isolation, and expansion of the full repertoire of CD8+ T cells responding to antigen without requiring knowledge of epitope specificities",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28487,
+            "infons": {
+              "fpage": "231",
+              "issue": "2",
+              "lpage": "238",
+              "name_0": "surname:Miltenyi;given-names:S.",
+              "name_1": "surname:Muller;given-names:W.",
+              "name_2": "surname:Weichel;given-names:W.",
+              "name_3": "surname:Radbruch;given-names:A",
+              "pub-id_pmid": "1690625",
+              "section_type": "REF",
+              "source": "Cytometry",
+              "type": "ref",
+              "volume": "11",
+              "year": "1990"
+            },
+            "text": "High gradient magnetic cell separation with MACS",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28536,
+            "infons": {
+              "fpage": "27944",
+              "name_0": "surname:Farooq;given-names:F.",
+              "name_1": "surname:Beck;given-names:K.",
+              "name_2": "surname:Paolino;given-names:K.M.",
+              "name_3": "surname:Phillips;given-names:R.",
+              "name_4": "surname:Waters;given-names:N.C.",
+              "name_5": "surname:Regules;given-names:J.A.",
+              "pub-id_pmid": "27323685",
+              "section_type": "REF",
+              "source": "Sci. Rep.",
+              "type": "ref",
+              "volume": "6",
+              "year": "2016"
+            },
+            "text": "Circulating follicular T helper cells and cytokine profile in humans following vaccination with the rVSV-ZEBOV Ebola vaccine",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28661,
+            "infons": {
+              "fpage": "301",
+              "issue": "3",
+              "lpage": "304",
+              "name_0": "surname:Simms;given-names:P.E.",
+              "name_1": "surname:Ellis;given-names:T.M.",
+              "pub-id_pmid": "8705673",
+              "section_type": "REF",
+              "source": "Clin. Diagn. Lab. Immunol.",
+              "type": "ref",
+              "volume": "3",
+              "year": "1996"
+            },
+            "text": "Utility of flow cytometric detection of CD69 expression as a rapid method for determining poly- and oligoclonal lymphocyte activation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28795,
+            "infons": {
+              "fpage": "2335",
+              "issue": "12",
+              "lpage": "2342",
+              "name_0": "surname:Sun;given-names:S.",
+              "name_1": "surname:Zhang;given-names:X.",
+              "name_2": "surname:Tough;given-names:D.F.",
+              "name_3": "surname:Sprent;given-names:J",
+              "pub-id_pmid": "9858519",
+              "section_type": "REF",
+              "source": "J. Exp. Med.",
+              "type": "ref",
+              "volume": "188",
+              "year": "1998"
+            },
+            "text": "Type I interferon-mediated stimulation of T cells by CpG DNA",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28856,
+            "infons": {
+              "fpage": "2089",
+              "issue": "12",
+              "lpage": "2094",
+              "name_0": "surname:Tough;given-names:D.F.",
+              "name_1": "surname:Sun;given-names:S.",
+              "name_2": "surname:Sprent;given-names:J",
+              "pub-id_pmid": "9182680",
+              "section_type": "REF",
+              "source": "J. Exp. Med.",
+              "type": "ref",
+              "volume": "185",
+              "year": "1997"
+            },
+            "text": "T cell stimulation in vivo by lipopolysaccharide (LPS)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28911,
+            "infons": {
+              "fpage": "37",
+              "lpage": "47",
+              "name_0": "surname:Lin;given-names:D.",
+              "name_1": "surname:Maecker;given-names:H.T.",
+              "pub-id_pmid": "29071674",
+              "section_type": "REF",
+              "source": "Methods Mol. Biol.",
+              "type": "ref",
+              "volume": "1678",
+              "year": "2018"
+            },
+            "text": "Mass Cytometry Assays for Antigen-Specific T Cells Using CyTOF",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 28974,
+            "infons": {
+              "fpage": "405",
+              "issue": "3",
+              "lpage": "412",
+              "name_0": "surname:Frentsch;given-names:M.",
+              "name_1": "surname:Stark;given-names:R.",
+              "name_2": "surname:Matzmohr;given-names:N.",
+              "name_3": "surname:Meier;given-names:S.",
+              "name_4": "surname:Durlanik;given-names:S.",
+              "name_5": "surname:Schulz;given-names:A.R.",
+              "pub-id_pmid": "23719298",
+              "section_type": "REF",
+              "source": "Blood",
+              "type": "ref",
+              "volume": "122",
+              "year": "2013"
+            },
+            "text": "CD40L expression permits CD8+ T cells to execute immunologic helper functions",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29052,
+            "infons": {
+              "section_type": "REF",
+              "type": "footnote"
+            },
+            "text": "Direct submission.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 29071,
+            "infons": {
+              "section_type": "REF",
+              "type": "footnote"
+            },
+            "text": "Method name: magnetic enrichment and flow cytometry",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

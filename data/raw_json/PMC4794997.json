@@ -1,0 +1,1719 @@
+[
+  {
+    "source": "PMC",
+    "date": "20210101",
+    "key": "pmc.key",
+    "infons": {},
+    "documents": [
+      {
+        "id": "4794997",
+        "infons": {
+          "license": "author_manuscript"
+        },
+        "passages": [
+          {
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1007/978-1-61779-163-5_4",
+              "article-id_manuscript": "NIHMS620476",
+              "article-id_pmc": "4794997",
+              "article-id_pmid": "21761293",
+              "fpage": "57",
+              "kwd": "Automation Immunohistochemistry Microdissection",
+              "license": "\n          This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.\n        ",
+              "lpage": "66",
+              "name_0": "surname:Tangrea;given-names:Michael A.",
+              "name_1": "surname:Hanson;given-names:Jeffrey C.",
+              "name_2": "surname:Bonner;given-names:Robert F.",
+              "name_3": "surname:Pohida;given-names:Thomas J.",
+              "name_4": "surname:Rodriguez-Canales;given-names:Jaime",
+              "name_5": "surname:Emmert-Buck;given-names:Michael R.",
+              "section_type": "TITLE",
+              "type": "front",
+              "volume": "755",
+              "year": "2016"
+            },
+            "text": "Immunoguided Microdissection Techniques",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 40,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Over the past 15 years, laser-based microdissection has improved the precision by which scientists can procure cells of interest from a heterogeneous tissue section. However, for studies that require a large amount of material (e.g., proteomics) or for cells that are scattered and difficult to identify by standard histological stains, an immunostain-based, automated approach becomes essential. In this chapter, we discuss the use of immunohistochemistry (IHC) and immunofluorescence (IF) to guide the microdissection process via manual and software-driven auto-dissection methods. Although technical challenges still exist with these innovative approaches, we present here methods and protocols to successfully perform immuno-based microdissection on commercially available laser dissection systems.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 843,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "1. Introduction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 859,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Immunohistochemistry (IHC) was developed over 60 years ago for in situ measurements of proteins in histological sections. Based on the recognition of target cell antigens by specific primary antibodies, IHC has become a staple for molecular analysis of tissue sections in the research laboratory and clinic. The more recent integration of this commonly used technique with laser microdissection has resulted in a powerful combination that is enabling new studies and is amenable to further automation to improve dissection throughput.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 1394,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The first such method developed was called immunoguided laser capture microdissection or immuno-LCM (Fig. 1a). This approach combines immuno-stained tissue with LCM, allowing the investigator to select specific cell types by visually aiming a laser at stained target cells. This procedure is helpful for identifying cell populations that would otherwise not be recognized by standard histological stains, such as hematoxylin and eosin (H&E), and to subsequently dissect a specific subset of cells using a molecular marker. Immuno-LCM can now be performed in an automated fashion using newly developed software packages available for several commercial dissection instruments. These instruments identify target cells by image processing and then automatically dissect the tissue using a motorized stage and a coordinate system. Both manual and automated immuno-LCM can utilize either IHC or immunofluorescence (IF) to guide the dissection process. As a specific example of an automated immuno-LCM system, the ArcturusXT (Life Technologies) incorporates an image analysis software package called AutoScanXT, which specifically identifies stained areas with minimal supervision by the investigator (Fig. 1b). The use of image analysis software improves the speed of the microdissection process by selecting targets based on a threshold set by the instrument\u2019s operator.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2763,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "This chapter provides the materials, protocols, and related references that will permit investigators to successfully perform immunoguided microdissection. However, the reader should note that these technologies and associated molecular analysis methods are not static, but are being continually refined and improved. In particular, on-going studies to assess the effects of immunostaining and microdissection on biomolecular recovery and methods to improve extraction techniques are currently areas of active investigation by our group and others. Moreover, there are often subtle differences in the dissection conditions that are required for each tissue type and target cell. Nonetheless, the protocols described below are amenable to most dissection studies and serve as a good starting template.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3564,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "2. Materials",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3577,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "2.1. Immunohistochemistry",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3603,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The following materials are for an IHC protocol that we use to label epithelial cells using monoclonal antibodies against cytokeratins.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3739,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "IHC horizontal staining tray (Thermo Scientific, Waltham, MA).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3802,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Vertical staining tubs and racks (Simport).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3846,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Rice steamer (Black & Decker), used for antigen retrieval.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3905,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Citrate buffer, pH 6.0 (DAKO Carpinteria, CA) for antigen retrieval, stored at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3990,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Phosphate-buffered saline (PBS): 150 mM NaCl, 25 mM NaPO4, pH 7.4. Stored at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4085,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "DAKO Envision+ IHC Kit (DAKO) provides the peroxidase blocking solution (0.03% H2O2), the secondary antibody polymer (either mouse or rabbit or dual), and the 3,3\u2032-diaminobenzidine (DAB) substrate solution (see Note 1).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4307,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Mouse Anti-Cytokeratin AE1/AE3 diluted 1:50 in Zymed Antibody Diluent (Invitrogen, Carlsbad, CA). Reagents stored at 4\u00b0C, but the dilution is made fresh prior to staining and used at room temperature (see Note 2).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4522,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "DAB Enhancer (Invitrogen) stored at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4576,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Deionized water (diH2O). Stored at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4629,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Graded alcohols (70, 95, and 100% ethanol). Stored at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4701,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Xylenes for drying and dewaxing formalin-fixed, paraffin-embedded (FFPE) tissue. Stored at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4810,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "2.2. Immunofluorescence",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4834,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Reagents from IHC protocol described above, plus secondary Goat Anti-Mouse antibody with Alexa Fluor\u00ae 488 (Invitrogen).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4955,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "2.3. Immuno\u2010LCM",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4973,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CapSur\u00ae Macro LCM caps (Life Technologies, Carlsbad, CA).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5032,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "LCM machine; ArcturusXT, Veritas, or PixCell II (Life Technologies).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5101,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "2.4. LCM Image Recognition Software",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5137,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "CapSur\u00ae Macro LCM caps (Life Technologies).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5182,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "LCM machine; ArcturusXT (Life Technologies) with optional AutoScanXT software.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5261,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "3. Methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5272,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Described below are protocols for tissue immunostaining, immuno-LCM, and immuno-LCM using the AutoScanXT software. The initial immunostaining step is essential to successful microdissection using these approaches. A strong staining with minimal background enables precise procurement of the targets of interest.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5584,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "It is important to note that downstream molecular analysis must be considered when utilizing these immuno-stained microdissection methods. DNA is the most robust biomolecule following IHC; however, yields are typically reduced; yet the overall quality of the DNA is unaffected. RNA is the most susceptible to the staining process and is often degraded in the initial staining steps. If RNA were the downstream molecule of interest, it would be necessary to shorten the staining protocol times significantly and add RNase inhibitors. However, it is highly dependent on the abundance of the RNA of interest and it has been our experience that only small RNA targets are recoverable following standard IHC. Better results for RNA extraction have been obtained with the use of modified protocols for immunofluorescence staining. On the contrary, proteins are analyzable via SDS\u2013PAGE and mass spectrometry methods, but mild lysis buffer methods, such as 2D-PAGE, presents a challenge to recover the protein content of the tissue as harsher buffers and treatments are more effective. Despite these few caveats, the combination of immunoguided dissection tools with the burgeoning field of molecular biology enables researchers to pursue tissue-based scientific questions that would otherwise not be feasible.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6889,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.1. Immunohistochemistry: Frozen Tissues",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6931,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "A tissue specimen is sectioned utilizing a cryostat machine (Leica) at 8-\u03bcm thick sections. The tissue is then placed on positively charged glass slides. Tissue sections can be stored at \u221280\u00b0C for several days prior to microdissection.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7171,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To begin IHC, place the tissue slides in a 70% ethanol bath for 2 min at room temperature. Then transfer the slides to a diH2O bath.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7304,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Proceed with the endogenous peroxidase block from the DAKO Envision+ kit, for 10\u201340 min at room temperature (see Note 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7428,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the slides in PBS bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7480,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate slides with diluted primary antibody for 30 min at room temperature (see Note 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7571,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the slides in PBS bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7623,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate slides with pre-diluted DAKO Envision+ secondary antibody for 30 min at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7722,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the slides in PBS bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7774,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Apply DAKO Envision+ DAB solution for 5 min at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7839,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash in diH2O bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7882,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Apply the Zymed DAB Enhancer for 3 min at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7942,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash in diH2O bath (3\u00d7, 2 min each wash) (see Note 5).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7998,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dehydrate the sample in graded alcohols (ethanol 70, 95, and 100%) for 2 min each followed by xylenes for 3\u00d7, 2 min each.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8121,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.2. Immunofluorescence: Frozen Tissue",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8160,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Section the tissue specimen using a cryostat (Leica) at 8-\u03bcm thickness and place the section on positively charged glass slides. Tissue sections can be stored at \u221280\u00b0C for several days prior to microdissection.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8375,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To begin IHC, place the tissue slide in a 70% ethanol bath for 2 min at room temperature. Then transfer the slide to a diH2O bath.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8506,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the slides in PBS bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8558,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate slide with diluted primary antibody for 30 min at room temperature (see Note 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8648,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the slides in PBS bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8700,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate slide with secondary antibody with Alexa Fluor 488 for 30 min at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8792,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash in diH2O bath (3\u00d7, 2 min each wash).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8835,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dehydrate the sample in graded alcohols (ethanol 70, 95, and 100%) followed by xylenes for 2 min each.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8938,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.3. Immunohistochemistry: Formalin-Fixed Paraffin-Embedded Tissues",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9006,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For FFPE tissue, an antigen retrieval step is typically required prior to incubation with antibodies. A number of antigen retrieval approaches are possible, including the use of heat induced epitope retrieval (HIER) and the use of enzymes, such as trypsin or pepsin. HIER will be described here (see Notes 6 and 7).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9322,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For HIER, a citrate buffer (300 ml) is pre-heated in a rice steamer for 40 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9402,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The FFPE tissue is dewaxed in xylenes 3\u00d7, 2 min for each incubation. The tissue is then rehydrated through graded alcohols (100, 95, and 70% for 2 min each) to diH2O prior to placement in the hot citrate bath.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9613,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the rehydrated tissue slides in the hot citrate bath for 25 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9684,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove entire citrate bath containing the slides from the streamer and allow cooling at room temperature for 25 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9801,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Proceed with the IHC protocol (Subheading 3.1) as stated above beginning with step 3.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9887,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.4. Immuno-LCM",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9903,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "These instructions assume the use of a PixCell II instrument, although they are easily adaptable to other products in the LCM line by Life Technologies.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10056,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Following immunohistochemistry (Subheadings 3.1 and 3.3), the dehydrated tissue is placed on the platform of the PixCell II device and the vacuum is applied (see Note 8).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10227,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "A CapSure\u00ae Macro LCM cap (Life Technologies) is placed over the dehydrated tissue via the loading arm.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10331,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The IR laser is tested in an open area of the cap to obtain a laser shot \u201cring\u201d. Adjust the parameters of the laser for optimal lifting. For example, for a 30-\u03bcm laser spot size, the ranges of typical parameters are: 20\u201330 mW power and 5\u20136 ms duration.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10593,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Under microscopic visualization, locate the immuno-stained cells of interest and fire the laser over the desired area.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10712,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "When the dissection is complete, remove the cap from the slide and proceed with downstream molecular analysis.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10823,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.5. LCM Image Recognition Software",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10859,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The AutoScanXT Software Module from Life Technologies is an image analysis program that automatically identifies immuno-stained regions of interest as defined by the user (see Note 9). AutoScanXT provides three levels of analysis: pixel, texture, and morphology. In this protocol, we will focus on the pixel analysis tool.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11182,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Following immunostaining, the dehydrated tissue is placed on the platform of the ArcturusXT device.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11282,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The operator utilizes the ArcturusXT software field of view to select a tissue area of interest and the appropriate magnification. Once selected, a CapSure\u00ae Macro LCM cap (Life Technologies) is then placed automatically over the dehydrated tissue.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11531,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Select the \u201cAutoScanXT\u201d icon located on the Select Tool Panel of the ArcturusXT operating software.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11635,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Select \u201cAcquire Image\u201d and a static image is captured of the area of interest (see Note 10). A new analysis file will need to be created and named by the user.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11799,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In the pixel analysis settings, regions of interest (ROI) are selected on the static jpeg image by the user and highlighted by red circles. Likewise, background areas are also selected by the user and highlighted by blue squares on the jpeg image (Fig. 2a) (see Note 11).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12071,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The AutoScanXT software then \u201clearns\u201d what the desired ROIs are and highlights the area to be dissected as indicated by empty red circles (Fig. 2b). A list of the identified regions selected by the program is then generated in the \u201cRegions\u201d tab (see Note 12).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12339,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The user verifies if this is the desired area of interest to be dissected and if so can \u201charvest\u201d the area (see Note 13). At this point, the ArcturusXT machine automatically dissects the highlighted area (Fig. 2c, d) (see Note 14).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12575,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "When the dissection is complete, move the cap to the quality control (QC) station and proceed with downstream molecular analysis.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12705,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Several companies offer similar IHC products.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12751,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Cytokeratin AE1/AE3 is presented as an example; however, numerous primary antibodies against particular antigens of interest can be utilized. The antibody dilution needs to be determined empirically by the user for proper staining and can vary from 1:25 to 1:2,000.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13017,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The incubation time is dependent on the amount of endogenous peroxidase present in the tissue. Some tissues display more activity than others and thus longer blocking times may be required as determined by the user.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13233,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The primary antibody incubation is highly dependent on the relative abundance of the target antigen and the kinetics of the antibody\u2013antigen interaction. A separate protocol that is commonly used is incubation with the primary antibody overnight at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13490,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "No counterstain, such as hematoxylin, is used when performing the immuno-stain procedure for the microdissection methods described, as it will decrease the signal-to-noise between the desired stained areas of the tissue and the undesired background.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13740,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Antigen retrieval is highly dependent on the antigen of interest and the amount of fixation. Therefore, a number of strategies and parameters may need to be tested by the user to identify the ideal protocol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13948,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Immunofluorescence is also possible on FFPE tissue, although it is not discussed in detail here. The formalin fixative increases background autofluorescence of the sample, which makes the technique challenging. For a robust protocol of immunofluorescence on FFPE, refer to method described by Robertson et al..",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14259,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Immunofluorescent-stained slides may also be used for immuno-LCM. This is especially useful for proteomic studies. The Life Technologies microdissection device for this approach requires fluorescent capabilities.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14472,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "It is also worth noting that other companies also offer similar image analysis software, such as the Leica LMD AutoVision Control system.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14610,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The AutoScanXT software only works with jpeg images. The program does not recognize tiff files and thus the user must select only jpeg images.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14753,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "It is important to choose representative ROIs and areas of background in the static jpeg image, as this will help the software decipher between the two in a more comprehensive fashion. A large number of points are not necessary for a successful selection.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15009,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The user can either select all of the regions determined to fit the pixel criteria or individual regions of interest via the check-boxes located in the \u201cRegions\u201d tab.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15180,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "If the highlighted area is incorrect. The user can increase or decrease the stringency accordingly and repeat the process.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15303,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "For a complete step-by-step instruction of how to use the AutoScanXT, refer to the instruction manual, which can be downloaded at http://www.moldev.com.br/pages/software/autoscanXT.html.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15490,
+            "infons": {
+              "fpage": "200",
+              "lpage": "202",
+              "name_0": "surname:Coons;given-names:AH",
+              "name_1": "surname:Creech;given-names:HJ",
+              "name_2": "surname:Jones;given-names:RN",
+              "section_type": "REF",
+              "source": "Proceedings of the Society for Experimental Biology and Medicine",
+              "type": "ref",
+              "volume": "47",
+              "year": "1941"
+            },
+            "text": "Immunological properties of an antibody containing a fluorescent group",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15561,
+            "infons": {
+              "fpage": "998",
+              "lpage": "1001",
+              "name_0": "surname:Emmert-Buck;given-names:MR",
+              "name_1": "surname:Bonner;given-names:RF",
+              "name_2": "surname:Smith;given-names:PD",
+              "name_3": "surname:Chuaqui;given-names:RF",
+              "name_4": "surname:Zhuang;given-names:Z",
+              "name_5": "surname:Goldstein;given-names:SR",
+              "name_6": "surname:Weiss;given-names:RA",
+              "name_7": "surname:Liotta;given-names:LA",
+              "pub-id_pmid": "8875945",
+              "section_type": "REF",
+              "source": "Science",
+              "type": "ref",
+              "volume": "274",
+              "year": "1996"
+            },
+            "text": "Laser capture microdissection",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15591,
+            "infons": {
+              "fpage": "1483",
+              "issue": "1481",
+              "name_0": "surname:Bonner;given-names:RF",
+              "name_1": "surname:Emmert-Buck;given-names:M",
+              "name_2": "surname:Cole;given-names:K",
+              "name_3": "surname:Pohida;given-names:T",
+              "name_4": "surname:Chuaqui;given-names:R",
+              "name_5": "surname:Goldstein;given-names:S",
+              "name_6": "surname:Liotta;given-names:LA",
+              "section_type": "REF",
+              "source": "Science",
+              "type": "ref",
+              "volume": "278",
+              "year": "1997"
+            },
+            "text": "Laser capture microdissection: molecular analysis of tissue",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15651,
+            "infons": {
+              "fpage": "61",
+              "lpage": "66",
+              "name_0": "surname:Fend;given-names:F",
+              "name_1": "surname:Emmert-Buck;given-names:MR",
+              "name_2": "surname:Chuaqui;given-names:R",
+              "name_3": "surname:Cole;given-names:K",
+              "name_4": "surname:Lee;given-names:J",
+              "name_5": "surname:Liotta;given-names:LA",
+              "name_6": "surname:Raffeld;given-names:M",
+              "pub-id_pmid": "9916919",
+              "section_type": "REF",
+              "source": "Am J Pathol",
+              "type": "ref",
+              "volume": "154",
+              "year": "1999"
+            },
+            "text": "Immuno-LCM: laser capture microdissection of immunostained frozen sections for mRNA analysis",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15744,
+            "infons": {
+              "fpage": "209",
+              "lpage": "214",
+              "name_0": "surname:Fend;given-names:F",
+              "name_1": "surname:Kremer;given-names:M",
+              "name_2": "surname:Quintanilla-Martinez;given-names:L",
+              "pub-id_pmid": "11279348",
+              "section_type": "REF",
+              "source": "Pathobiology",
+              "type": "ref",
+              "volume": "68",
+              "year": "2000"
+            },
+            "text": "Laser capture microdissection: methodical aspects and applications with emphasis on immuno-laser capture microdissection",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15865,
+            "infons": {
+              "name_0": "surname:Tangrea;given-names:MA",
+              "name_1": "surname:Kreitman;given-names:MS",
+              "name_10": "surname:Emmert-Buck;given-names:MR",
+              "name_2": "surname:Rosenberg;given-names:AM",
+              "name_3": "surname:Mukherjee;given-names:S",
+              "name_4": "surname:Eberle;given-names:FC",
+              "name_5": "surname:Jaffe;given-names:ES",
+              "name_6": "surname:Wallis;given-names:BS",
+              "name_7": "surname:Hanson;given-names:JC",
+              "name_8": "surname:Chuaqui;given-names:RF",
+              "name_9": "surname:Rodriguez-Canales;given-names:J",
+              "section_type": "REF",
+              "type": "ref",
+              "year": "2010"
+            },
+            "text": "Effects of Immunohistochemistry on Biomolecules in Tissue Specimens: Importance for Expression-Based Microdissection Technologies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15995,
+            "infons": {
+              "fpage": "219",
+              "lpage": "226",
+              "name_0": "surname:Macdonald;given-names:JA",
+              "name_1": "surname:Murugesan;given-names:N",
+              "name_2": "surname:Pachter;given-names:JS",
+              "pub-id_pmid": "18692089",
+              "section_type": "REF",
+              "source": "J Neurosci Methods",
+              "type": "ref",
+              "volume": "174",
+              "year": "2008"
+            },
+            "text": "Validation of immuno-laser capture microdissection coupled with quantitative RT-PCR to probe blood-brain barrier gene expression in situ",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16132,
+            "infons": {
+              "fpage": "187",
+              "lpage": "193",
+              "name_0": "surname:Liu;given-names:Y",
+              "name_1": "surname:Wu;given-names:J",
+              "name_2": "surname:Liu;given-names:S",
+              "name_3": "surname:Zhuang;given-names:D",
+              "name_4": "surname:Wang;given-names:Y",
+              "name_5": "surname:Shou;given-names:X",
+              "name_6": "surname:Zhu;given-names:J",
+              "pub-id_pmid": "19286358",
+              "section_type": "REF",
+              "source": "Colloids Surf B Biointerfaces",
+              "type": "ref",
+              "volume": "71",
+              "year": "2009"
+            },
+            "text": "Immuno-laser capture microdissection of frozen prolactioma sections to prepare proteomic samples",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16229,
+            "infons": {
+              "fpage": "11",
+              "lpage": "18",
+              "name_0": "surname:Nakamura;given-names:N",
+              "name_1": "surname:Ruebel;given-names:K",
+              "name_2": "surname:Jin;given-names:L",
+              "name_3": "surname:Qian;given-names:X",
+              "name_4": "surname:Zhang;given-names:H",
+              "name_5": "surname:Lloyd;given-names:RV",
+              "pub-id_pmid": "17876072",
+              "section_type": "REF",
+              "source": "Methods Mol Med",
+              "type": "ref",
+              "volume": "132",
+              "year": "2007"
+            },
+            "text": "Laser capture microdissection for analysis of single cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16288,
+            "infons": {
+              "fpage": "1520",
+              "lpage": "1525",
+              "name_0": "surname:Fassunke;given-names:J",
+              "name_1": "surname:Majores;given-names:M",
+              "name_2": "surname:Ullmann;given-names:C",
+              "name_3": "surname:Elger;given-names:CE",
+              "name_4": "surname:Schramm;given-names:J",
+              "name_5": "surname:Wiestler;given-names:OD",
+              "name_6": "surname:Becker;given-names:AJ",
+              "pub-id_pmid": "15311215",
+              "section_type": "REF",
+              "source": "Lab Invest",
+              "type": "ref",
+              "volume": "84",
+              "year": "2004"
+            },
+            "text": "In situ-RT and immuno-laser microdissection for mRNA analysis of individual cells isolated from epilepsy-associated glioneuronal tumors",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16424,
+            "infons": {
+              "fpage": "394",
+              "lpage": "401",
+              "name_0": "surname:Eberle;given-names:FC",
+              "name_1": "surname:Hanson;given-names:JC",
+              "name_2": "surname:Killian;given-names:JK",
+              "name_3": "surname:Wei;given-names:L",
+              "name_4": "surname:Ylaya;given-names:K",
+              "name_5": "surname:Hewitt;given-names:SM",
+              "name_6": "surname:Jaffe;given-names:ES",
+              "name_7": "surname:Emmert-Buck;given-names:MR",
+              "name_8": "surname:Rodriguez-Canales;given-names:J",
+              "pub-id_pmid": "20413681",
+              "section_type": "REF",
+              "source": "J Mol Diagn",
+              "type": "ref",
+              "volume": "12",
+              "year": "2010"
+            },
+            "text": "Immunoguided laser assisted microdissection techniques for DNA methylation analysis of archival tissue specimens",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16537,
+            "infons": {
+              "fpage": "13",
+              "name_0": "surname:Grover;given-names:AC",
+              "name_1": "surname:Tangrea;given-names:MA",
+              "name_10": "surname:Emmert-Buck;given-names:MR",
+              "name_11": "surname:Libutti;given-names:SK",
+              "name_2": "surname:Woodson;given-names:KG",
+              "name_3": "surname:Wallis;given-names:BS",
+              "name_4": "surname:Hanson;given-names:JC",
+              "name_5": "surname:Chuaqui;given-names:RF",
+              "name_6": "surname:Gillespie;given-names:JW",
+              "name_7": "surname:Erickson;given-names:HS",
+              "name_8": "surname:Bonner;given-names:RF",
+              "name_9": "surname:Pohida;given-names:TJ",
+              "pub-id_pmid": "16512911",
+              "section_type": "REF",
+              "source": "J Transl Med",
+              "type": "ref",
+              "volume": "4",
+              "year": "2006"
+            },
+            "text": "Tumor-associated endothelial cells display GSTP1 and RARbeta2 promoter methylation in human prostate cancer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16645,
+            "infons": {
+              "fpage": "255",
+              "lpage": "261",
+              "name_0": "surname:Hanson;given-names:JA",
+              "name_1": "surname:Gillespie;given-names:JW",
+              "name_2": "surname:Grover;given-names:A",
+              "name_3": "surname:Tangrea;given-names:MA",
+              "name_4": "surname:Chuaqui;given-names:RF",
+              "name_5": "surname:Emmert-Buck;given-names:MR",
+              "name_6": "surname:Tangrea;given-names:JA",
+              "name_7": "surname:Libutti;given-names:SK",
+              "name_8": "surname:Linehan;given-names:WM",
+              "name_9": "surname:Woodson;given-names:KG",
+              "pub-id_pmid": "16478744",
+              "section_type": "REF",
+              "source": "J Natl Cancer Inst",
+              "type": "ref",
+              "volume": "98",
+              "year": "2006"
+            },
+            "text": "Gene promoter methylation in prostate tumor-associated stromal cells",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16714,
+            "infons": {
+              "fpage": "410",
+              "lpage": "419",
+              "name_0": "surname:Rodriguez-Canales;given-names:J",
+              "name_1": "surname:Hanson;given-names:JC",
+              "name_10": "surname:Merino;given-names:MJ",
+              "name_11": "surname:Libutti;given-names:SK",
+              "name_12": "surname:Woodson;given-names:KG",
+              "name_13": "surname:Emmert-Buck;given-names:MR",
+              "name_14": "surname:Chuaqui;given-names:RF",
+              "name_2": "surname:Tangrea;given-names:MA",
+              "name_3": "surname:Erickson;given-names:HS",
+              "name_4": "surname:Albert;given-names:PS",
+              "name_5": "surname:Wallis;given-names:BS",
+              "name_6": "surname:Richardson;given-names:AM",
+              "name_7": "surname:Pinto;given-names:PA",
+              "name_8": "surname:Linehan;given-names:WM",
+              "name_9": "surname:Gillespie;given-names:JW",
+              "pub-id_pmid": "17278115",
+              "section_type": "REF",
+              "source": "J Pathol",
+              "type": "ref",
+              "volume": "211",
+              "year": "2007"
+            },
+            "text": "Identification of a unique epigenetic sub-microenvironment in prostate cancer",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16792,
+            "infons": {
+              "fpage": "591",
+              "lpage": "600",
+              "name_0": "surname:Tangrea;given-names:MA",
+              "name_1": "surname:Mukherjee;given-names:S",
+              "name_10": "surname:Duncan;given-names:FC",
+              "name_11": "surname:Hanson;given-names:JC",
+              "name_12": "surname:Chuaqui;given-names:RF",
+              "name_13": "surname:Rodriguez-Canales;given-names:J",
+              "name_14": "surname:Emmert-Buck;given-names:MR",
+              "name_2": "surname:Gao;given-names:B",
+              "name_3": "surname:Markey;given-names:SP",
+              "name_4": "surname:Du;given-names:Q",
+              "name_5": "surname:Armani;given-names:M",
+              "name_6": "surname:Kreitman;given-names:MS",
+              "name_7": "surname:Rosenberg;given-names:AM",
+              "name_8": "surname:Wallis;given-names:BS",
+              "name_9": "surname:Eberle;given-names:FC",
+              "pub-id_pmid": "21430260",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "59",
+              "year": "2011"
+            },
+            "text": "Effect of immunohistochemistry on molecular analysis of tissue samples: implications for microdissection technologies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16910,
+            "infons": {
+              "fpage": "1346",
+              "lpage": "1353",
+              "name_0": "surname:Murakami;given-names:H",
+              "name_1": "surname:Liotta;given-names:L",
+              "name_2": "surname:Star;given-names:RA",
+              "pub-id_pmid": "10972700",
+              "section_type": "REF",
+              "source": "Kidney Int",
+              "type": "ref",
+              "volume": "58",
+              "year": "2000"
+            },
+            "text": "IF-LCM: laser capture microdissection of immunofluorescently defined cells for mRNA analysis rapid communication",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17023,
+            "infons": {
+              "fpage": "955",
+              "lpage": "960",
+              "name_0": "surname:Anthony;given-names:RM",
+              "name_1": "surname:Urban;given-names:JF;suffix:Jr",
+              "name_2": "surname:Alem;given-names:F",
+              "name_3": "surname:Hamed;given-names:HA",
+              "name_4": "surname:Rozo;given-names:CT",
+              "name_5": "surname:Boucher;given-names:JL",
+              "name_6": "surname:Van Rooijen;given-names:N",
+              "name_7": "surname:Gause;given-names:WC",
+              "pub-id_pmid": "16892038",
+              "section_type": "REF",
+              "source": "Nat Med",
+              "type": "ref",
+              "volume": "12",
+              "year": "2006"
+            },
+            "text": "Memory T(H)2 cells induce alternatively activated macrophages to mediate protection against nematode parasites",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17134,
+            "infons": {
+              "fpage": "307",
+              "lpage": "311",
+              "name_0": "surname:Ramos-Vara;given-names:JA",
+              "name_1": "surname:Beissenherz;given-names:ME",
+              "pub-id_pmid": "10907858",
+              "section_type": "REF",
+              "source": "J Vet Diagn Invest",
+              "type": "ref",
+              "volume": "12",
+              "year": "2000"
+            },
+            "text": "Optimization of immunohistochemical methods using two different antigen retrieval methods on formalin-fixed paraffin-embedded tissues: experience with 63 markers",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17296,
+            "infons": {
+              "fpage": "741",
+              "lpage": "748",
+              "name_0": "surname:Shi;given-names:SR",
+              "name_1": "surname:Key;given-names:ME",
+              "name_2": "surname:Kalra;given-names:KL",
+              "pub-id_pmid": "1709656",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "39",
+              "year": "1991"
+            },
+            "text": "Antigen retrieval in formalin-fixed, paraffin-embedded tissues: an enhancement method for immunohistochemical staining based on microwave oven heating of tissue sections",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17466,
+            "infons": {
+              "fpage": "1095",
+              "lpage": "1100",
+              "name_0": "surname:Battifora;given-names:H",
+              "name_1": "surname:Kopinski;given-names:M",
+              "pub-id_pmid": "2426335",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "34",
+              "year": "1986"
+            },
+            "text": "The influence of protease digestion and duration of fixation on the immunostaining of keratins. A comparison of formalin and ethanol fixation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17608,
+            "infons": {
+              "fpage": "88",
+              "lpage": "95",
+              "name_0": "surname:Huang;given-names:SN",
+              "pub-id_pmid": "1095822",
+              "section_type": "REF",
+              "source": "Lab Invest",
+              "type": "ref",
+              "volume": "33",
+              "year": "1975"
+            },
+            "text": "Immunohistochemical demonstration of hepatitis B core and surface antigens in paraffin sections",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17704,
+            "infons": {
+              "fpage": "383",
+              "lpage": "390",
+              "name_0": "surname:Huang;given-names:SN",
+              "name_1": "surname:Minassian;given-names:H",
+              "name_2": "surname:More;given-names:JD",
+              "pub-id_pmid": "62099",
+              "section_type": "REF",
+              "source": "Lab Invest",
+              "type": "ref",
+              "volume": "35",
+              "year": "1976"
+            },
+            "text": "Application of immunofluorescent staining on paraffin sections improved by trypsin digestion",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17797,
+            "infons": {
+              "fpage": "369",
+              "lpage": "376",
+              "name_0": "surname:Jacobsen;given-names:M",
+              "name_1": "surname:Clausen;given-names:PP",
+              "name_2": "surname:Smidth;given-names:S",
+              "pub-id_pmid": "6163317",
+              "section_type": "REF",
+              "source": "Acta Pathol Microbiol Scand A",
+              "type": "ref",
+              "volume": "88",
+              "year": "1980"
+            },
+            "text": "The effect of fixation and trypsinization on the immunohistochemical demonstration of intracellular immunoglobulin in paraffin embedded material",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17942,
+            "infons": {
+              "fpage": "431",
+              "lpage": "436",
+              "name_0": "surname:Miettinen;given-names:M",
+              "pub-id_pmid": "2471181",
+              "section_type": "REF",
+              "source": "Pathol Res Pract",
+              "type": "ref",
+              "volume": "184",
+              "year": "1989"
+            },
+            "text": "Immunostaining of intermediate filament proteins in paraffin sections. Evaluation of optimal protease treatment to improve the immunoreactivity",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18086,
+            "infons": {
+              "fpage": "121",
+              "lpage": "129",
+              "name_0": "surname:Ordonez;given-names:NG",
+              "name_1": "surname:Manning;given-names:JT;suffix:Jr",
+              "name_2": "surname:Brooks;given-names:TE",
+              "pub-id_pmid": "2449086",
+              "section_type": "REF",
+              "source": "Am J Surg Pathol",
+              "type": "ref",
+              "volume": "12",
+              "year": "1988"
+            },
+            "text": "Effect of trypsinization on the immunostaining of formalin-fixed, paraffin-embedded tissues",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18178,
+            "infons": {
+              "fpage": "465",
+              "lpage": "473",
+              "name_0": "surname:Pinkus;given-names:GS",
+              "name_1": "surname:O\u2019Connor;given-names:EM",
+              "name_2": "surname:Etheridge;given-names:CL",
+              "name_3": "surname:Corson;given-names:JM",
+              "pub-id_pmid": "2580883",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "33",
+              "year": "1985"
+            },
+            "text": "Optimal immunoreactivity of keratin proteins in formalin-fixed, paraffin-embedded tissue requires preliminary trypsinization. An immunoperoxidase study of various tumours using polyclonal and monoclonal antibodies",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18392,
+            "infons": {
+              "note": "http://www.moleculardevices.com/pages/software/autoscanXT.html. AutoScanXT Software. \n          \n        ",
+              "section_type": "REF",
+              "type": "ref"
+            },
+            "text": "",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18393,
+            "infons": {
+              "fpage": "13",
+              "name_0": "surname:Robertson;given-names:D",
+              "name_1": "surname:Savage;given-names:K",
+              "name_2": "surname:Reis-Filho;given-names:JS",
+              "name_3": "surname:Isacke;given-names:CM",
+              "pub-id_pmid": "18366689",
+              "section_type": "REF",
+              "source": "BMC Cell Biol",
+              "type": "ref",
+              "volume": "9",
+              "year": "2008"
+            },
+            "text": "Multiple immunofluorescence labelling of formalin-fixed paraffin-embedded (FFPE) tissue",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18481,
+            "infons": {
+              "fpage": "296",
+              "lpage": "302",
+              "name_0": "surname:Mouledous;given-names:L",
+              "name_1": "surname:Hunt;given-names:S",
+              "name_2": "surname:Harcourt;given-names:R",
+              "name_3": "surname:Harry;given-names:JL",
+              "name_4": "surname:Williams;given-names:KL",
+              "name_5": "surname:Gutstein;given-names:HB",
+              "pub-id_pmid": "12652601",
+              "section_type": "REF",
+              "source": "Electrophoresis",
+              "type": "ref",
+              "volume": "24",
+              "year": "2003"
+            },
+            "text": "Proteomic analysis of immunostained, laser-capture microdissected brain samples",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18561,
+            "infons": {
+              "file": "nihms620476f1.jpg",
+              "id": "F1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Schematic representation of immunoguided microdissection techniques. Initial immunostaining step represented by the antibody complex attached to a labeling enzyme (circles).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 18735,
+            "infons": {
+              "file": "nihms620476f2.jpg",
+              "id": "F2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "AutoScanXT software guided dissection of a cytokeratin AE1/AE3 IHC-stained prostate tissue. (a) Screen capture of the static jpeg image where ROIs (circles) and background (squares) as determined by the user. Inset highlights the symbols used to select the ROIs and background. The symbols are enhanced in the inset for visualization purposes. (b) Screen capture of the ROIs (circled areas) selected by the AutoScanXT analysis module. (c) Image of the LCM cap showing the dissected epithelial cells. (d) Image of the remaining tissue following AutoScanXT-directed dissection. All images captured at 100\u00d7 magnification.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

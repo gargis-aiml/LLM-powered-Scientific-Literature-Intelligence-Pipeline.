@@ -1,0 +1,344 @@
+[
+  {
+    "ingredient_name": "Cryopreserved PBMCs",
+    "category": "Biological samples",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Cryopreserved PBMCs"
+  },
+  {
+    "ingredient_name": "RPMI 1640",
+    "category": "Cell culture media",
+    "supplier": "Life Technologies",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "RPMI 1640 (Life Technologies, Waltham, MA)"
+  },
+  {
+    "ingredient_name": "Penicillin-Streptomycin",
+    "category": "Reagents",
+    "supplier": "Quality Biological",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "Penicillin-Streptomycin (1:100) (Quality Biological, Gaithersburg, MD)"
+  },
+  {
+    "ingredient_name": "Non-Essential Amino Acids",
+    "category": "Reagents",
+    "supplier": "Quality Biological",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "Non-Essential Amino Acids (1:100) (Quality Biological, Gaithersburg, MD)"
+  },
+  {
+    "ingredient_name": "L-glutamine",
+    "category": "Reagents",
+    "supplier": "Quality Biological",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "L-glutamine (1:100) (Quality Biological, Gaithersburg, MD)"
+  },
+  {
+    "ingredient_name": "Sodium Pyruvate",
+    "category": "Reagents",
+    "supplier": "Quality Biological",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "Sodium Pyruvate (1:100) (Quality Biological, Gaithersburg, MD)"
+  },
+  {
+    "ingredient_name": "2-Mercaptoethanol",
+    "category": "Chemicals",
+    "supplier": "Life Technologies",
+    "catalog_number": "",
+    "concentration": "1:1000",
+    "unit": "",
+    "evidence_text": "2-Mercaptoethanol (1:1000) (Life Technologies, Waltham, MA)"
+  },
+  {
+    "ingredient_name": "Commercial human AB serum",
+    "category": "Biological samples",
+    "supplier": "Gemini Bio-Products",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "%",
+    "evidence_text": "Commercial human AB serum (10%) (Gemini Bio-Products, West Sacramento, CA)"
+  },
+  {
+    "ingredient_name": "1X DPBS",
+    "category": "Buffers",
+    "supplier": "Life Technologies",
+    "catalog_number": "",
+    "concentration": "1X",
+    "unit": "",
+    "evidence_text": "500 mL 1X DPBS (Life Technologies, Waltham, MA)"
+  },
+  {
+    "ingredient_name": "Sodium Azide",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.01",
+    "unit": "%",
+    "evidence_text": "0.01% Sodium Azide"
+  },
+  {
+    "ingredient_name": "Human AB Serum",
+    "category": "Biological samples",
+    "supplier": "Gemini Bio-Products",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "%",
+    "evidence_text": "1% Human AB Serum (Gemini Bio-Products, West Sacramento, CA)"
+  },
+  {
+    "ingredient_name": "1X DPBS",
+    "category": "Buffers",
+    "supplier": "Life Technologies",
+    "catalog_number": "",
+    "concentration": "1X",
+    "unit": "",
+    "evidence_text": "1X DPBS (Life Technologies, Waltham, MA)"
+  },
+  {
+    "ingredient_name": "BSA",
+    "category": "Reagents",
+    "supplier": "Thermo Fisher scientific",
+    "catalog_number": "",
+    "concentration": "0.5",
+    "unit": "%",
+    "evidence_text": "0.5% BSA (Thermo Fisher scientific, Waltham, MA)"
+  },
+  {
+    "ingredient_name": "Fixation/ Permeabilization kit",
+    "category": "Laboratory kits",
+    "supplier": "BD Pharmingen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Fixation/ Permeabilization kit (BD Pharmingen, San Jose, CA) with Brefeldin A"
+  },
+  {
+    "ingredient_name": "Brefeldin A",
+    "category": "Reagents",
+    "supplier": "BD Pharmingen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Fixation/ Permeabilization kit (BD Pharmingen, San Jose, CA) with Brefeldin A"
+  },
+  {
+    "ingredient_name": "EDTA",
+    "category": "Chemicals",
+    "supplier": "Quality Biological",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "mM",
+    "evidence_text": "2 mM EDTA (Quality Biological, Gaithersburg, MD)"
+  },
+  {
+    "ingredient_name": "anti-human CD40 pure",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human CD40 pure (clone: HB14, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-human CD154-biotin",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human CD154-biotin (clone 5C8, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-human CD69-biotin",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human CD69-biotin (clone REA824, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-biotin MicroBeads, ultrapure",
+    "category": "Reagents",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-biotin MicroBeads, ultrapure (Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-human CD3 Vioblue",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human CD3 Vioblue (clone BW264/56, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-human CD4 PerCP-Vio700",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human CD4 PerCP-Vio700 (clone M-T466, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-human CD8 APC-Vio770",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human CD8 APC-Vio770 (clone BW135/80, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "anti-biotin PE",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-biotin PE (clone Bio3–18E7, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "Zombie Aqua Fixable dye for viability",
+    "category": "Dyes",
+    "supplier": "BioLegend",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Zombie Aqua Fixable dye for viability (BioLegend, San Diego, CA)"
+  },
+  {
+    "ingredient_name": "anti-human IFN-γ FITC",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "anti-human IFN-γ FITC (clone 54–15, Miltenyi Biotec)"
+  },
+  {
+    "ingredient_name": "Tetanus toxoid",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "µg/ml",
+    "evidence_text": "Tetanus toxoid (1 µg/ml)"
+  },
+  {
+    "ingredient_name": "CEF-Class I peptide pool plus",
+    "category": "Reagents",
+    "supplier": "Cellular Technology Limited",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "µg/ml",
+    "evidence_text": "CEF-Class I peptide pool plus (2 µg/ml) (Cellular Technology Limited, Shaker Heights, OH)"
+  },
+  {
+    "ingredient_name": "CEF-Class II peptide pool plus",
+    "category": "Reagents",
+    "supplier": "PANATecs GmbH",
+    "catalog_number": "",
+    "concentration": "4",
+    "unit": "µg/ml",
+    "evidence_text": "CEF-Class II peptide pool plus (4 µg/ml) (PANATecs GmbH, Tübingen, Germany)"
+  },
+  {
+    "ingredient_name": "Staphylococcus enterotoxin B",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.5",
+    "unit": "µg/ml",
+    "evidence_text": "Staphylococcus enterotoxin B (0.5 µg/ml)"
+  },
+  {
+    "ingredient_name": "MS or LS separation columns",
+    "category": "Consumables",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "MS or LS separation columns (Miltenyi Biotec, San Diego, CA)"
+  },
+  {
+    "ingredient_name": "23 g syringe needles",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "23 g syringe needles"
+  },
+  {
+    "ingredient_name": "MACSQuant Calibration beads",
+    "category": "Reagents",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "MACSQuant Calibration beads (Miltenyi Biotec, San Diego, CA)"
+  },
+  {
+    "ingredient_name": "Cytostim™ reagent",
+    "category": "Reagents",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "20",
+    "unit": "µl/ml",
+    "evidence_text": "Cytostim™ reagent (20 µl/ml) (Miltenyi Biotec, San Diego, CA)"
+  },
+  {
+    "ingredient_name": "Lymphocyte Separation Medium LSM®",
+    "category": "Reagents",
+    "supplier": "MP Biomedicals, LLC",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "density gradient separation with Lymphocyte Separation Medium LSMⓇ (MP Biomedicals, LLC, OH)"
+  },
+  {
+    "ingredient_name": "Anti-CD28 costimulatory monoclonal antibody",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "µg/ml",
+    "evidence_text": "Anti-CD28 and CD49d costimulatory monoclonal antibodies can be used to enhance the T-cell stimulation if desired at a concentration of 1 µg/ml."
+  },
+  {
+    "ingredient_name": "CD49d costimulatory monoclonal antibody",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "µg/ml",
+    "evidence_text": "Anti-CD28 and CD49d costimulatory monoclonal antibodies can be used to enhance the T-cell stimulation if desired at a concentration of 1 µg/ml."
+  },
+  {
+    "ingredient_name": "CD40 pure antibody",
+    "category": "Antibodies",
+    "supplier": "Miltenyi Biotec",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "CD40 pure antibody (clone: HB14, Miltenyi Biotec) is added to the culture at a 1:100 dilution according to the manufacturer's recommendation."
+  }
+]

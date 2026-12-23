@@ -1,0 +1,1278 @@
+[
+  {
+    "bioctype": "BioCCollection",
+    "source": "PMC",
+    "date": "20260127",
+    "key": "pmc.key",
+    "version": "1.0",
+    "infons": {},
+    "documents": [
+      {
+        "bioctype": "BioCDocument",
+        "id": "PMC3347652",
+        "infons": {
+          "license": "CC BY-NC-SA"
+        },
+        "passages": [
+          {
+            "bioctype": "BioCPassage",
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.4297/najms.2010.2241",
+              "article-id_pmc": "PMC3347652",
+              "article-id_pmid": "22574297",
+              "article-id_publisher-id": "NAJMS-2-241",
+              "fpage": "241",
+              "issue": "5",
+              "kwd": "Immunohistochemistry",
+              "license": "This is an open-access article distributed under the terms of the Creative Commons Attribution-Noncommercial-Share Alike 3.0 Unported, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+              "lpage": "245",
+              "name_0": "surname:Chen;given-names:Xiao",
+              "name_1": "surname:Cho;given-names:Dan-Bi",
+              "name_2": "surname:Yang;given-names:Ping-Chang",
+              "section_type": "TITLE",
+              "type": "front",
+              "volume": "2",
+              "year": "2010"
+            },
+            "text": "Double staining immunohistochemistry",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 37,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "This article summarized immunohistochemistry methods generally used in research laboratories and clinic including direct immune staining, indirect immune staining, enzyme method, fluorescence method, APC method and PAP method.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 264,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Introduction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 277,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Immunohistochemistry (IHC) is a useful research tool and used to localize specific antigens in tissue sections with labeled antibodies based on antigen-antibody interactions. The immune reactive products can be visualized by a marker including fluorescent dye, enzyme in general; radioactive element or colloidal gold also can be used.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 613,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Not only used in research laboratories, IHC is also used in clinical diagnosis; it has been one of the routine diagnostic approaches in daily clinic activities. Prior to the IHC generation, histochemistry was used frequently in clinical diagnosis and laboratory research. However, the histochemistry has been gradually replaced by IHC based on its apparently advantage, the specific antigen-antibody reaction. Theoretically, IHC can identify any existing protein antigen in tissue and thus make it become a critical technique in laboratory research and clinical diagnostic method.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1194,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "In this article, we aimed to summarize several useful IHC methods that have been used in our laboratories for years. Tissue sampling, preparation, direct staining, indirect staining, double staining etc are described in this article in detail.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1438,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Tissue Preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1457,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Fixation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1466,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "A principle of IHC tissue fixation is to keep minimal tissue structure and retain most antigenicity. We must ensure to preserve the readable tissue architecture and cell morphology; otherwise, the localization of immune reactive products can not be recognized. However, if tissue is over fixed, the antigenicity will be diminished or even completely extinguished that result in false negative staining.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 1869,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "There are a broad array of fixative method can be selective from. Researchers choose appropriate fixatives based on the tissue types and the requirement of experiments. However, we must say there is no one universal fixative that is ideal for the staining for all antigens. In general, most antigens can be successfully demonstrated in acetone-fixed tissue or sections. But formalin-fixed tissue sections also popularly used in IHC because formalin-fixed and paraffin-embedded tissue can be stored for many years. It is very convenient using archived paraffin-embedded tissue to carry out IHC. In recent years the use of antigen retrieval techniques boosted the application of formalin-fixed tissue to be used in IHC.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2587,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Common fixatives used for IHC",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2617,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "100% acetone. Pre-cold in a fridge. Cryosections are prepared, dry at room temperature overnight. Fixed with cold acetone for 20 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2751,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "4% paraformaldehyde in 0.1M phosphate buffer. Tissue can be cut into 3 \u00d7 3 \u00d7 6 mm in size; fixed for 12 h at room temperature. Dry cryosections can be fixed at room temperature for 1 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 2939,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "2% paraformaldehyde with 0.2% picric acid in 0.1M phosphate buffer. Fixation is the same as (2).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3036,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "PLP fixative: 4% paraformaldehyde, 0.2% periodate and 1.2% lysine in 0.1M phosphate buffer. Fixation is the same as (2).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3157,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "4% paraformaldehyde with 0.05% glutaraldehyde (TEM immunohistochemistry). Tissue is cut into 2 \u00d7 2 \u00d7 4 mm, fixed for 2 h at 4\u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3289,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "Sectioning",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3300,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Cryosections",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3313,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Cryosections are the first choice of IHC. It is the best approach in terms to preserve the antigenicity for target antigens. The disadvantage of cryosection is that results in poor morphology, poor resolution in high power image. However, in general, cryosection derived image can still reflect tissue structure with required significance and has the capacity to satisfy publisher's requirement.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 3709,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Making frozen blocks is the first step in cryosection (Fig. 1). Prepare some block molds that look like cylinder with about 1.5 cm in diameter, made with tinfoil paper, filled with Tissue Tek O.C.T. about 1-1.5 cm in depth. Sample tissue should be cut in appropriate size and placed in the OCT cylinder bottom in right orientation. The OCT cylinder then is immersed into liquid nitrogen for about 2-3 min until the liquid nitrogen not boiling. The blocks now can be stored at -80\u00b0C for future use or moved to cryostat to cut sections.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4245,
+            "infons": {
+              "file": "NAJMS-2-241-g001.jpg",
+              "id": "F1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Making OCT blocks. A-C, making a mold with tinfoil. D, fill the mold with OCT. E, insert tissue into the bottom of mold. F, an OCT block after frozen in liquid nitrogen.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4415,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Samples of muscle or mucosa can be cut in 4-6 micrometers; tissue of the brain and spinal cord needs to be cut in 10-40 micrometers. Crysections can be picked up by glass slides directly from cryostat; labeled properly and let dry at room temperature overnight, or, if urgent, the sections can be dried with a power fan within one hour.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4752,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "After dry, sections can be wrapped with tinfoil and stored at -80\u00b0C for future use, or stored in a box with lid at 4\u00b0C temporally for up to one week, or, moved to staining stage.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4933,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Paraffin sections",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 4951,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "The advantage of paraffin sections is that can preserve good tissue structure, but loose antigenicity from formalin fixation and the high temperature (60\u00b0C) during embedding. However, sometimes we do not have choice; for example, there is only paraffin embedded tissue available. Therefore, we have to deal with formalin-fixed tissue in IHC.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5294,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Cutting paraffin sections are relatively easier than cutting cryosections. One tip here is that you have to wait until the sections spread sufficiently in warm bath. Using a paper tissue wrap out the water bubble in warm bath frequently, otherwise the bubble may be trapped between sections and glass slides and becomes difficult to get rid off.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5640,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Paraffin sections need to be dewaxed with xyline and rehydrytion to water.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5715,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Whole Mount Preparation",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 5739,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Some tissue (less than 5 mm thick) such as mucosa can be examined by IHC as whole mounts. Whole mount preparations can show three-dimensional information about the location of antigens such as neurons and nervous fibers. Because of thick, it is difficult for antibody to penetrate into the tissue. Treated with Triton X-100 can increase the permeability and improve the staining results.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6127,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Antigen Retrieval",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6145,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "After fixation, the epitopes in tissue can be cross-linked and covered that makes it difficult for antibody-binding. By pretreatment with antigen retrieval reagent or procedures can significantly re-open the cross-linked epitopes so that antibodies can easily bind to target antigens. Several approaches have been proposed to retrieve antigens including heat-retrieving and enzyme-retrieving.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6538,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Heating retrieving",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6557,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Steam heat retrieval: Place sections in a container containing citrate buffer (pH 6.0) and place the container in a steam device. Set the temperature to 100\u00b0C and let it boiling for 20 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6748,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Other devices like microwave oven, pressure cooker also can be used for this purpose.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6834,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Enzyme retrieving",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 6852,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Proteinase k, trypsin, chymotrypsin, pepsin, pronase and various other proteases can be used to retrieve antigens from formalin-fixed tissue. The concentration and treating time vary depending fixing time and concentrations. Users need test the condition in preliminary study.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7129,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Combination of heating retrieving and enzyme retrieving",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7185,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "This approach can be used as a second choice when either heating retrieving or enzyme retrieving does not work well. Again, the condition such as treating time and enzyme concentrations need to be tested in preliminary study.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7411,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_3"
+            },
+            "text": "Sodium borohydride method",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7437,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Sodium borohydride (1% in phosphate buffer) treatment can be used to retrieve antigen from formalin fixed tissue. It is especially good at retrieve antigens from glutaradehyde fixed tissue. The treating time need to be tested prior to the experiment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7688,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Note: Triton X-100 is not suitable using in antigen retrieving when known the antigens are localized on the surface of cells because Triton X-100 destroy membrane structure.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7862,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "IHC Methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7874,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Blocking",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 7883,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Several endogenous substances may interfere with IHC results, such as endogenous peroxidase, endogenous fluorescence, endogenous antibody binding capability (Fc receptors), endogenous biotin. Therefore, blocking the background staining is crucial in IHC to avoid acquiring false positive staining.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8181,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Blocking of endogenous enzymes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8212,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Endogenous enzymes such as AlkPhos, AcPhos and esterases can be destroyed by boiling, even a short time at 100 C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8326,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Peroxidase is not blocked by boiling. It can be done by preincubating the slides in 3% H2O2 in 1% Sodium Azide PBS for 30 minutes plus several washes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8477,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Peroxidase can be also blocked by 1.5% H2O2 in absolute methanol. Methanol incubation is also a fixation step that may affect your staining. According to the author's experience, method (2) is better than method (3). Fig. 2 shows IHC images from staining with (A) or without (B) blocking.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 8766,
+            "infons": {
+              "file": "NAJMS-2-241-g002.jpg",
+              "id": "F2",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Comparing IHC images with or without blocking. Intestinal segments were processed for IHC with or without blocking. Two representative images show the effect of blocking. The non-blocked image show the results of staining in which not only very dirty, but also no positive cells were stained.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9059,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Blocking of endogenous fluorescence",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9095,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Blocking of endogenous fluorescence is very difficult. Pretreatment with UV for 20 min has some effect.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9199,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Blocking endogenous biotin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9226,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Endogenous biotin can be blocked with commercially available kits. The effective reagents in these kits are free avidin. Users also can by these components to block endogenous biotin. In addition, it can also be done with following procedures:",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9470,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash 2-3 times in TBS-T (Tris 0.05M pH7.5; 0.01% Tween 20.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9529,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 1% ovalbumin on sections for 30 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9570,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash again with TBS-T.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9593,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Note: To block the endogenous biotin only when you use biotin-avidin system in your experiment. Otherwise, it is unnecessary.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9719,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Blocking of endogenous Fc receptor",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 9754,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Since Fc receptors are highly expressed on macrophages, B cells, T cells and other cell types that have the preferential avidity to bind antibodies using in IHC, blocking Fc receptor in tissue is necessary. In general, the Fc receptors in tissue can be blocked by incubation with 1% serum of the same species for 30 min.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10075,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_4"
+            },
+            "text": "Controls",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10084,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Positive control",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10101,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Positive control only used if the results are negative. It is used to test a protocol to make sure it works. You have to find a tissue that has known positive antigen of interest using as a positive control tissue. If the positive control tissue showed negative staining, the protocol or procedure must have problem and needs to be tested until a good positive staining is resulted.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10484,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_4"
+            },
+            "text": "Negative control",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10501,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Omit the first antibody and add serum from host of the first antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10572,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add isotype IgG from host of the first antibody.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10621,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Adsorption of a primary antibody with the target antigen before use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10690,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_4"
+            },
+            "text": "Direct Method",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10704,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Direct method saves time, the detective marker (such as HRP, fluorescence) is labeled on the first antibody; but it is not as effective as indirect method because the signal is not amplified.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10896,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_4"
+            },
+            "text": "Indirect Method",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 10912,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Indirect method uses an unlabeled primary antibody (first antibody) against target antigen in tissue and a labeled secondary antibody. The second antibody reacts with the primary antibody (The secondary antibody is usually raised in animal by priming the animal with IgG from the host of primary antibody). Indirect method is much more sensitive than direct method because the detective signal is amplified by binding more than one molecules of the second antibody to the first antibody molecule.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11409,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The second antibody can be labeled with a fluorescent dye such as FITC, PE and Cy5 (indirect immunofluorescence method). The second antibody may be also labeled with an enzyme such as peroxidase, alkaline phosphatase or glucose oxidase (indirect immunoenzyme method, see Figure 3 for images).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11702,
+            "infons": {
+              "file": "NAJMS-2-241-g003.jpg",
+              "id": "F3",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Indirect staining results. Intestinal segments were processed for IHC to stain neural tissue with anti-PGP9.5 antibodies labeled with FITC or Cy5.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11849,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_4"
+            },
+            "text": "PAP Method (peroxidase anti-peroxidase method; Fig. 4)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 11904,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "This method is an extension of indirect immunoenzyme method. It adds a third antibody, anti-peroxidase antibody to the system. The third antibody binds to the peroxidase on the second antibody to form a firm complex. The advantage of PAP method is enhancing the dilution of the primary antibody, reducing background. The disadvantage is needed to pay more attention to the endogenous peroxidase; sometimes it raises the issue of non-specific staining.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12356,
+            "infons": {
+              "file": "NAJMS-2-241-g004.jpg",
+              "id": "F4",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "PAP staining shows T cell and B cell in intestinal tissue. Colonic biopsy was processed for localization of B cells and T cells in the intestine by PAP method as described above.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12535,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "Avidin-Biotin Complex Method",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 12564,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Avidin is a basic glycoprotein (MW 68 Kd) which has a high affinity for the small (MW 24Kd) water soluble vitamin biotin. Biotin can be conjugated to a variety of biological molecules, including antibodies, and many biotin molecules can be attached to a single molecule of protein. The biotinylated protein can thus bind to more than one molecule of avidin. The abbreviation \u201cABC\u201d is stemmed from these three words: avidin-biotin complex. ABC method is actually a standard indirect method. We point it out here is because it has much better effect as compared with other indirect methods. The detective signal is highly amplified in the process. A disadvantage of using avidin is its non-specific binding to negatively charged structures such as the nucleus. Using streptavdin can reduce the non-specific binding.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13382,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_3"
+            },
+            "text": "Double IHC",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13393,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Double IHC is actually the indirect IHC method. The difference is in double IHC, two sets of antibodies are used. The following is an example protocol for IHC.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13553,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_4"
+            },
+            "text": "Double IHC with confocal microscopy (protocol, see Figure 5 for image)",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13624,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "After fixing with acetone, sections are wash twice in TBST.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13684,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Block with 1-3% BSA or 1-3% goat serum for 30 min at RT.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13741,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the sections in a humidified box, add the first antibodies (antibody A is labeled by biotin; antibody B is not labeled), stay at RT for 1 h or 4\u00b0C overnight.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13906,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash with TBST (5 min, 3 times, 5 \u00d7 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 13947,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add fluorescence (such as FITC, PE or Cy5)-labeled streptavidin (for antibody A) and a second antibody (labeled with a fluorescence that has different weave length from the one labeled on streptavidin) against antibody B. Incubate at RT for 1h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14192,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash (5 \u00d7 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14207,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Mount coverslip with anti-fading medium.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14248,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Observe with a confocal microscope.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14284,
+            "infons": {
+              "file": "NAJMS-2-241-g005.jpg",
+              "id": "F5",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "Double staining colocalizes ChAT and 5-HTR2 on vagus neurons. Cultured vagus neurons were stained with anti-chloline acetyltransferase (ChAT) and anti-5-HTR2 antibodies with the procedures described above.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14490,
+            "infons": {
+              "fpage": "1609",
+              "lpage": "1617",
+              "name_0": "surname:Milde;given-names:P",
+              "name_1": "surname:Merke;given-names:J",
+              "name_2": "surname:Ritz;given-names:E",
+              "name_3": "surname:Haussler;given-names:MR",
+              "name_4": "surname:Rauterberg;given-names:EW",
+              "pub-id_pmid": "2553800",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "37",
+              "year": "1989"
+            },
+            "text": "Immunohistochemical detection of 1,25-dihydroxyvitamin D3 receptors and estrogen receptors by monoclonal antibodies: comparison of four immunoperoxidase methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14651,
+            "infons": {
+              "section_type": "REF",
+              "source": "Immunocytochemical Methods and Protocols",
+              "type": "ref",
+              "year": "1999"
+            },
+            "text": "",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14652,
+            "infons": {
+              "fpage": "161",
+              "lpage": "166",
+              "name_0": "surname:Giorno;given-names:R",
+              "pub-id_pmid": "6388981",
+              "section_type": "REF",
+              "source": "Diagn Immunol",
+              "type": "ref",
+              "volume": "2",
+              "year": "1984"
+            },
+            "text": "A comparison of two immunoperoxidase staining methods based on the avidin-biotin interaction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14745,
+            "infons": {
+              "fpage": "1785",
+              "lpage": "1797",
+              "name_0": "surname:Pezet;given-names:S",
+              "name_1": "surname:Spyropoulos;given-names:A",
+              "name_2": "surname:Williams;given-names:RJ",
+              "name_3": "surname:McMahon;given-names:SB",
+              "pub-id_pmid": "15869474",
+              "section_type": "REF",
+              "source": "Eur J Neurosci",
+              "type": "ref",
+              "volume": "21",
+              "year": "2005"
+            },
+            "text": "Activity-dependent phosphorylation of Akt/PKB in adult DRG neurons",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14812,
+            "infons": {
+              "fpage": "1010",
+              "lpage": "1014",
+              "name_0": "surname:Nagle;given-names:RB",
+              "name_1": "surname:Clark;given-names:VA",
+              "name_2": "surname:McDaniel;given-names:KM",
+              "name_3": "surname:Davis;given-names:JR",
+              "pub-id_pmid": "6190854",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "31",
+              "year": "1983"
+            },
+            "text": "Immunohistochemical demonstration of keratins in human ovarian neoplasms. A comparison of methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14910,
+            "infons": {
+              "fpage": "405",
+              "lpage": "426",
+              "name_0": "surname:Ramos-Vara;given-names:JA",
+              "pub-id_pmid": "16006601",
+              "section_type": "REF",
+              "source": "Vet Pathol",
+              "type": "ref",
+              "volume": "42",
+              "year": "2005"
+            },
+            "text": "Technical Aspects of Immunohistochemistry",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 14952,
+            "infons": {
+              "fpage": "1219",
+              "lpage": "1221",
+              "name_0": "surname:Oros;given-names:J",
+              "name_1": "surname:Matsushita;given-names:S",
+              "name_2": "surname:Rodriguez;given-names:JL",
+              "name_3": "surname:Rodriguez;given-names:F",
+              "name_4": "surname:Fernandez;given-names:A",
+              "pub-id_pmid": "8996705",
+              "section_type": "REF",
+              "source": "J Vet Med Sci",
+              "type": "ref",
+              "volume": "58",
+              "year": "1996"
+            },
+            "text": "Demonstration of rat CAR bacillus using a labelled streptavidin biotin (LSAB) method",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "bioctype": "BioCPassage",
+            "offset": 15037,
+            "infons": {
+              "fpage": "317",
+              "lpage": "322",
+              "name_0": "surname:Shi;given-names:ZR",
+              "name_1": "surname:Itzkowitz;given-names:SH",
+              "name_2": "surname:Kim;given-names:YS",
+              "pub-id_pmid": "3278057",
+              "section_type": "REF",
+              "source": "J Histochem Cytochem",
+              "type": "ref",
+              "volume": "36",
+              "year": "1988"
+            },
+            "text": "A comparison of three immunoperoxidase techniques for antigen detection in colorectal carcinoma tissues",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

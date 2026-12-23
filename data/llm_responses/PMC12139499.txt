@@ -1,0 +1,182 @@
+[
+  {
+    "ingredient_name": "BSA solution (30% in DPBS)",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "30%",
+    "unit": "in DPBS",
+    "evidence_text": "Add 8.5 mL of BSA solution (30% in DPBS) to 500 mL of PBS."
+  },
+  {
+    "ingredient_name": "PBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 8.5 mL of BSA solution (30% in DPBS) to 500 mL of PBS."
+  },
+  {
+    "ingredient_name": "Zombie NIR",
+    "category": "Dye",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 100 μL DMSO to each Zombie NIR lyophilized vial."
+  },
+  {
+    "ingredient_name": "DMSO",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 100 μL DMSO to each Zombie NIR lyophilized vial."
+  },
+  {
+    "ingredient_name": "16% paraformaldehyde",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "16%",
+    "unit": "",
+    "evidence_text": "Combine one part 16% paraformaldehyde with 7 parts CyFACS buffer."
+  },
+  {
+    "ingredient_name": "Tandem Stabilizer",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1000X",
+    "unit": "stock solution",
+    "evidence_text": "Add 500 μL of deionized water to dissolve the contents of a Tandem Stabilizer lyophilized vial."
+  },
+  {
+    "ingredient_name": "deionized water",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 500 μL of deionized water to dissolve the contents of a Tandem Stabilizer lyophilized vial."
+  },
+  {
+    "ingredient_name": "TruStain FcX",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Prepare Fc block solution by combining 5 μL TruStain FcX with 45 μL CyFACs per sample well."
+  },
+  {
+    "ingredient_name": "cRPMI",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Wash cryovial(s) with 1 mL cRPMI."
+  },
+  {
+    "ingredient_name": "PBMCs",
+    "category": "Biological samples",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Transfer thawed PBMCs into the corresponding conical tube."
+  },
+  {
+    "ingredient_name": "Brilliant Stain Buffer Plus",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 10 μL Brilliant Stain Buffer Plus."
+  },
+  {
+    "ingredient_name": "UltraComp beads",
+    "category": "Consumables",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "For all other bead wells, use Ultracomp beads. Follow the manufacturer's instructions (Thermo Fisher Scientific)."
+  },
+  {
+    "ingredient_name": "ARC amine reactive beads",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "In 'Zombie ARC Beads' well, add 1 drop (50 μL) ARC amine reactive beads to 'cell' plate."
+  },
+  {
+    "ingredient_name": "anti-TCRgd antibody",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1000 ng",
+    "unit": "per 5 μL",
+    "evidence_text": "Add 5 μL (1000 ng) anti-TCRgd antibody to all patient sample wells and incubate the plate for 5 min at room temperature."
+  },
+  {
+    "ingredient_name": "counting beads",
+    "category": "Reagent",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 50 μL of counting bead suspension to each cell sample well."
+  },
+  {
+    "ingredient_name": "2% PFA",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2%",
+    "unit": "",
+    "evidence_text": "Fix cells with 1% PFA by adding 100 μL of 2% PFA to each well."
+  },
+  {
+    "ingredient_name": "compensation beads",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 1 drop (50 μL) of compensation beads to bead wells in the 'antibody' plate."
+  },
+  {
+    "ingredient_name": "96-well V-bottom plate",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Prepare the 'Antibody Plate': the 96-well V-bottom plate for titration of antibodies and Zombie NIR fixable viability dye."
+  },
+  {
+    "ingredient_name": "15 mL conical tube",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Centrifuge the 15 mL conical tube containing the cell suspension at 400 × g for 10 min."
+  },
+  {
+    "ingredient_name": "Eppendorf tube",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Prepare the antibody cocktail in an Eppendorf tube."
+  }
+]

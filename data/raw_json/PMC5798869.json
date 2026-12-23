@@ -1,0 +1,1208 @@
+[
+  {
+    "source": "PMC",
+    "date": "20210103",
+    "key": "pmc.key",
+    "infons": {},
+    "documents": [
+      {
+        "id": "5798869",
+        "infons": {
+          "license": "author_manuscript"
+        },
+        "passages": [
+          {
+            "offset": 0,
+            "infons": {
+              "article-id_doi": "10.1007/978-1-4939-7383-5_4",
+              "article-id_manuscript": "NIHMS928233",
+              "article-id_pmc": "5798869",
+              "article-id_pmid": "29032535",
+              "fpage": "47",
+              "kwd": "\n          Borrelia\n         Co-immunoprecipitation Protein-protein interactions Spirochetes",
+              "license": "\n          This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.\n        ",
+              "lpage": "55",
+              "name_0": "surname:Iqbal;given-names:Henna",
+              "name_1": "surname:Akins;given-names:Darrin R.",
+              "name_2": "surname:Kenedy;given-names:Melisha R.",
+              "section_type": "TITLE",
+              "type": "front",
+              "volume": "1690",
+              "year": "2018"
+            },
+            "text": "Co-immunoprecipitation for Identifying Protein-Protein Interactions in Borrelia burgdorferi",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 92,
+            "infons": {
+              "section_type": "ABSTRACT",
+              "type": "abstract"
+            },
+            "text": "Co-immunoprecipitation can be utilized to study protein-protein interactions from various environments, cell types, or tissues. Herein, we describe a co-immunoprecipitation protocol that can be used to examine protein complexes found in the pathogenic spirochete Borrelia burgdorferi. The method outlined here has successfully identified known and unknown members of borrelial protein complexes and is an efficient method for studying protein interactions in this pathogenic spirochete.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 579,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "title_1"
+            },
+            "text": "1 Introduction",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 594,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "Co-immunoprecipitation is a technique by which protein complexes can be isolated from a solution using an antibody specific for one of the proteins in the complex. This technique is similar to immunoprecipitation studies in which a specific protein can be isolated from a solution containing many other proteins such as from eukaryotic or prokaryotic whole-cell lysates. Immunoprecipitation studies typically require that the protein-specific antibody be bound to a solid substrate or resin allowing for the protein to be precipitated from the solution. Co-immunoprecipitation experiments are performed in a similar manner, but co-immunoprecipitation refers to the fact that proteins tightly bound to the antibody-specific protein will also be precipitated or \u201cpulled-down\u201d in the experimental assay. This technique has been utilized to examine interactions of proteins thought to be in complex with one another and/or to identify unknown members of protein complexes. Many co-immunoprecipitation kits are commercially available but may differ in the solid-state resin or beads provided with the kit. These kits typically provide a solid substrate to which antibody binding proteins such as Protein A and/or Protein G are bound, which provides specific attachment of the antibody to the resin through the Fc portion of the immunoglobulin molecule. Subsequently, the resin-antibody complex is incubated with a solution containing the targeted proteins and all unwanted proteins are washed away. Combining co-immunoprecipitation with SDS-PAGE followed by mass spectrometry and/or immunoblotting can lead to identification of all proteins within a protein complex.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 2260,
+            "infons": {
+              "section_type": "INTRO",
+              "type": "paragraph"
+            },
+            "text": "In Borrelia burgdorferi, the causative agent of Lyme disease, protein-protein interactions, especially protein complexes located in the borrelial outer membrane (OM), are known to have important implications in virulence and membrane biogenesis. Co-immunoprecipitation has been a vital technique for examining and identifying new members of such complexes. For example, the \u03b2-barrel assembly machinery (BAM) complex is an essential protein complex found in the OM of all dual-membraned bacteria and is required for proper assembly and insertion of \u03b2-barrel proteins into the bacterial OM. The central component of the BAM complex is the OM protein BamA. While the borrelial BamA ortholog was detected through sequence homology, co-immunoprecipitation studies were used to identify other accessory proteins that are part of this outer membrane transport complex in B. burgdorferi. These co-immunoprecipitation studies identified two proteins, designated BamB and BamD, which are part of the borrelial BAM transport complex. This led to the important finding that the borrelial BAM complex has only three members as compared to the five-member complex found in Escherichia coli. In other reports, co-immunoprecipitation has been used to demonstrate that two important B. burgdorferi virulence factors, P66 and OspA, actually interact and are members of the same protein complex. All of these co-immunoprecipitation studies were completed using the protocol described herein (outlined in Fig. 1), indicating that this is an effective method for studying protein-protein interactions in Borrelia spirochetes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3871,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "2 Materials",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3883,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "One liter BSK-II medium containing 6% normal rabbit serum (complete BSK-II medium).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 3967,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge and rotor with 500 ml bottle capacity.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4017,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "PBS (Phosphate-Buffered Saline), pH 7.4, chilled at 4 \u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4076,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "BugBuster Reagent (Novagen, Billerica, MA), supplied at a 10\u00d7 concentration. Dilute to 1\u00d7 concentration in PBS, and store at room temperature.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4221,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Lysonase Bioprocessing Reagent (Novagen), purchased as a ready-to-use solution, contains a combination of rLysozyme Solution and Benzonase Nuclease.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4370,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Protease Inhibitor Cocktail prepared according to the manufacturer\u2019s instructions.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4455,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Microcentrifuge tubes; 1.5 ml and 2 ml volumes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4503,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Microcentrifuge.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4520,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Dry bath incubator at 99 \u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4550,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Protein A/G Plus Agarose Resin, designed by covalent immobilization of a purified recombinant A/G fusion protein onto crosslinked agarose bead resin.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4700,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Control Agarose Resin (unconjugated agarose resin).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4752,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "20\u00d7 Coupling Buffer (pH 7.2), comprised of 10 mM sodium phosphate and 150 mM sodium chloride. Diluted with ultrapure water to 1\u00d7 strength.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 4893,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "DSS (disuccinimidyl suberate) crosslinker compound supplied as aliquots of solid powder. DSS and subsequently dissolved in DMSO (dimethyl sulfoxide) immediately before use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5066,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "IP Lysis/Wash Buffer (pH 7.4) contains 25 mM Tris, 150 mM NaCl, 1 mM EDTA, 15 NP-40 and 5% glycerol.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5167,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "100\u00d7 conditioning buffer (pH 7.4), diluted to 1\u00d7 concentration before use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5244,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Elution buffer comprised of primary amines in a low pH solution.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5309,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Spin columns.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5323,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Screw caps for spin columns.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5352,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Bottom plugs for spin columns.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5383,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Two milliliter volume microcentrifuge collection tubes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5439,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Pierce crosslink immunoprecipitation (IP) kit (Thermo Scientific, Waltham, MA). The kit is stored at 4 \u00b0C at all times. Use ultrapure water to dilute the buffers from the kit. The following list of solutions and material are provided with the kit as supplied and needed for the co-immunoprecipitation procedure described below: ",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5769,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_1"
+            },
+            "text": "3 Methods",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5779,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "The co-immunoprecipitation procedure described is outlined in Fig. 1.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5849,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.1 Preparation of B. burgdorferi Lysates",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 5891,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Harvest 1 l of mid to late-log phase B. burgdorferi culture (between 5 \u00d7 107 and 1 \u00d7 108 organisms/ml; see Note 1). To harvest the culture, pipette the culture into two 500 ml centrifuge bottles (see Note 2) and centrifuge at 5000 \u00d7 g for 20 min at 4 \u00b0C (see Note 3).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6163,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend each pellet in 20 ml cold PBS and transfer to a 50 ml conical tube, and centrifuge at 5000 \u00d7 g for 15 min at 4 \u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6290,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Repeat the PBS wash and centrifugation (step 2) two times.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6349,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Following the third wash, weigh the final pellet.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6399,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Resuspend the pelleted organisms in 1\u00d7 BugBuster Reagent at a concentration of 2.5 ml per gram of total pellet weight (see Note 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6532,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add Lysonase Bioprocessing Reagent at a concentration of 3 \u03bcl/ml BugBuster reagent (see Note 4).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6630,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 20 \u03bcl of Protease Inhibitor Cocktail to the sample.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6687,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Incubate the mixture at room temperature with gentle rotation for 2\u20133 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6762,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Transfer the mixture to 1.5 ml microcentrifuge tubes. Pellet cell debris at 16,000 \u00d7 g for 15 min at 4 \u00b0C.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 6871,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Extract the supernatant from the pelleted debris to either use immediately for co-immunoprecipitation or store 500 \u03bcl aliquots at \u221280 \u00b0C for later use.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7027,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.2 Binding of Antibody to Agarose Resin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7068,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Before pipetting, gently mix the bottle of Protein A/G Plus agarose resin to resuspend any resin that has settled on the bottom of the bottle. Use a cut-off pipette tip to transfer 40 \u03bcl of resin (see Note 5) to a spin column that has been placed into a 2 ml microcentrifuge collection tube. Centrifuge at 1000 \u00d7 g for 1 min (see Note 6) in a microcentrifuge. Discard the flow-through.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7456,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the resin with 300 \u03bcl of 1\u00d7 Coupling Buffer (see Note 7). Centrifuge the column and discard the flow-through and repeat once more.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7594,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove the spin column from the collection tube and tap the bottom of the column on a Kimwipe before inserting a bottom plug.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7720,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add the antibody of interest directly to the spin column (10\u201350 \u03bcl of antibody is recommended; see Note 8). Adjust the total volume in the spin column to 100 \u03bcl by adding 20\u00d7 Coupling Buffer and ultrapure water to make a 1\u00d7 Coupling Buffer solution.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 7976,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Secure the spin column with a screw cap. Incubate the spin column at room temperature with gentle rotation for 1 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8092,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove the bottom plug and screw cap, saving them for the next step. Centrifuge the spin column in a 1.5 ml microcentrifuge tube to remove excess antibody solution.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8257,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash the spin column with 300 \u03bcl of 1\u00d7 Coupling Buffer. Repeat this step three times. Clean the bottom of the spin column using a Kimwipe before replacing the bottom plug.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8431,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.3 Crosslinking the Antibody to the Resin",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8474,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To prevent co-elution of the antibody with the protein complexes of interest, use a 2.5 mM DSS solution dissolved in DMSO to covalently crosslink the antibody to the resin (see Note 9).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8660,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "In a separate tube, make the following 50 \u03bcl solution: 9 \u03bcl of 2.5 mM DSS, 2.5 \u03bcl of 20\u00d7 Coupling Buffer, and 38.5 \u03bcl of ultrapure water. Gently pipette and transfer the mix to the spin column with antibody bound resin.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 8885,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Attach the screw cap to the spin column (the bottom plug should already be in place). Allow the mixture to gently rotate at room temperature for 1 h.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9035,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove and save the bottom plug and screw cap, and transfer the spin column to a microcentrifuge collection tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9149,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 200 \u03bcl of elution buffer. Wash and centrifuge the spin column to remove excess antibody and quench the crosslinking reaction. Repeat this step once. The flow-through after the first wash can be saved to verify the antibody-resin crosslinking.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9397,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 300 \u03bcl of the IP Lysis/Wash Buffer. Centrifuge and, discard the flow-through, and repeat once.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9497,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove excess liquid from the bottom of the spin column using a Kimwipe and place the bottom plug on the spin column.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9615,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.4 Lysate Preclearance",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9639,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "For lysate preclearance, pipette 80 \u03bcl of the control agarose resin to a clean spin column (see Note 10). Place the spin column in a microcentrifuge collection tube.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9806,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge the spin column to remove the excess storage buffer. Add 200 \u03bcl of 1\u00d7 Coupling Buffer to wash the resin. Centrifuge and discard the flow-through.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 9965,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 500 \u03bcl of borrelial lysates (see lysate preparation above) to the spin column. Place a clean screw cap and bottom plug onto the spin column and allow the mixture to rotate end-over-end at 4 \u00b0C from 2 h to overnight (see Note 11).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10201,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Centrifuge the spin column to collect the precleared lysate in a 2 ml microcentrifuge tube. The control resin can be saved to examine the nonspecific binding or loss of target proteins.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10387,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.5 Immunoprecipitation and Elution of Antibody-Bound Antigens",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10450,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "To the spin column containing the antibody-crosslinked resin, add 500 \u03bcl of the precleared lysate. Place the screw cap onto the spin column and allow end-over-end mixing of the spin column overnight at 4 \u00b0C (see Note 11).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10674,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Remove the bottom plug and the screw cap from the spin column. Place the spin column in a 2 ml microcentrifuge collection tube. Centrifuge the column and save the flow-through. The flow-through can be examined for the presence of unbound target antigens.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 10929,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 300 \u03bcl of IP Lysis/Wash buffer to the spin column and centrifuge to wash the resin and bound proteins. Discard the flow-through. Repeat a total of four times.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11093,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Wash and centrifuge the spin column with 200 \u03bcl of 1\u00d7 Conditioning Buffer, and discard the flow-through. Repeat for a total of two washes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11234,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the spin column in a clean 1.5 ml microcentrifuge tube for elution of antibody bound protein complexes.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11344,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 10 \u03bcl of elution buffer to the spin column and centrifuge immediately.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11420,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "With the spin column placed in the same microcentrifuge tube, add 40 \u03bcl of elution buffer (see Note 12) and let the column incubate at room temperature for 10 min before centrifugation. Retain this 50 \u03bcl eluate (elution #1) for further analysis (see Note 13).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 11682,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Place the bottom plug on the spin column. Add 50 \u03bcl of Laemmli buffer and loosen the screw cap prior to incubation in a dry bath at 99 \u00b0C for 7 min. Remove the bottom plug and place the spin column into a clean microcentrifuge tube. Centrifuge and retain this eluate (elution #2) for further analysis (see Note 13).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12000,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "title_2"
+            },
+            "text": "3.6 SDS-PAGE Analysis of the Co-immunoprecipitate",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12050,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Add 5\u00d7 nonreducing sample buffer and 1 M DTT to elution#1 to make a final concentration of 1\u00d7 sample buffer with 100 mM DTT.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12177,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Boil sample for 5 min. Allow it to cool before loading on a SDS-PAGE gel.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12251,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "paragraph"
+            },
+            "text": "Load between 8\u201310 \u03bcl of elution #1 and elution #2 on 10% or 12% SDS-PAGE gels to separate the eluted fraction for membrane transfer and subsequent immunoblot analysis.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12422,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Organisms are enumerated using dark-field microscopy immediately prior to lysate preparation.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12516,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Pipetting the culture into centrifuge bottles, as opposed to pouring, will avoid collection of dead and nonviable organisms and cell debris that may settle to the bottom of the culture bottle.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 12709,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "B. burgdorferi has a very fragile outer membrane structure, and it is recommended to harvest these organisms at a low speed. Generally, centrifugation of the organisms should be between 5000 and 6000 \u00d7 g to keep the organisms from being damaged or the membranes disrupted during the spin. Do not exceed 6000 \u00d7 g.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13024,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Although the protocol for use of BugBuster reagent recommends using 5 ml reagent per gram of cell pellet, B. burgdorferi has a fragile membrane devoid of lipopolysaccharide and much less peptidoglycan as compared to Gram-negative or Gram-positive organisms, respectively. Therefore, the reagent amount can be reduced and still efficiently rupture the spirochete cells. Lysonase Bioprocessing reagent is complimented with the BugBuster reagent to enhance protein extraction efficiency and ensure maximum retrieval of functional proteins.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13561,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Cutting the end of a 20\u2013200 \u03bcl pipette tip (2\u20134 mm) prior to pipetting will allow for the collection of the resin. Large bore pipette tips also can be purchased for this purpose. The volume of resin used for the experiment can vary depending on the specific antigen of interest. However, using between 10 \u03bcl and 50 \u03bcl of resin is generally suitable for B. burgdorferi co-immunoprecipitations.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 13961,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "Centrifuge at 1000 \u00d7 g for all the steps that require a benchtop microcentrifuge. Using higher spin speeds can result in clumping of the resin.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14106,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The protocol for the crosslink IP kit recommends using smaller volumes of coupling buffer and washing buffers than we have described here. Given that we typically use larger volumes of resin and antibodies than suggested in the manufacturer\u2019s protocol, we adjust our washes accordingly.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14395,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "We determine the titer of each antibody using either a recombinant form of the antigen or whole cell-lysates as substrate for immunoblot or ELISA-based analyses. For a low-titer antibody (<1:1000 reactivity observed using 100 ng of recombinant protein in an immunoblot or ELISA assay), we will use a volume of up to 50 \u03bcl of the antibody or antisera while only 10 \u03bc1 is typically required for high-titer antibodies (>1:1000).",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 14823,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The crosslinking of antibody to the resin prevents elution of antibodies in the final sample. The co-eluted antibody may interfere with the clarity of the immunoblot or for subsequent mass spectrometry analyses; thus, it is recommended to not skip this step.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15082,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The preclearance step should be performed immediately before lysate is added to the antibody-crosslinked resin, which could either be the same day as resin preparation or the previous day if preclearing overnight. Preclearance can help reduce nonspecific binding and background; however, this step can be omitted if the target antigen is expressed at low levels and is not detected by specific antibodies upon immunoblotting when preclearance was performed during the experiment.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15562,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The lysate can be allowed to mix with the antibody-bound resin between 2 h to overnight depending on the antibody titers as well as the amount of antigen in the lysate.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15731,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "The amount of elution buffer used can be reduced for a smaller final volume, although this can reduce the final protein yield from the elution step. We recommend using 40\u201350 \u03bcl of elution buffer.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 15930,
+            "infons": {
+              "section_type": "METHODS",
+              "type": "footnote"
+            },
+            "text": "We perform the second elution with reducing buffer for all B. burgdorferi co-immunoprecipitation experiments. Although Elution 1 should contain the target antigens, some proteins may be tightly bound to the antibodies and the low pH elution buffer may not elute all the antibody-bound antigens. Therefore, we heat the antigen-antibody complex in the presence of a reducing buffer for Elution 2. However, this step may also reduce any antibody that was not efficiently crosslinked with the resin. Thus, we recommend examining both eluates via immunoblot to compare the yield of the target antigen(s) and the potential presence of antibody fragments.",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16579,
+            "infons": {
+              "fpage": "1",
+              "lpage": "19",
+              "name_0": "surname:Kenedy;given-names:MR",
+              "name_1": "surname:Lenhart;given-names:TR",
+              "name_2": "surname:Akins;given-names:DR",
+              "pub-id_pmid": "22540535",
+              "section_type": "REF",
+              "source": "FEMS Immunol Med Microbiol",
+              "type": "ref",
+              "volume": "66",
+              "year": "2012"
+            },
+            "text": "The role of Borrelia burgdorferi outer surface proteins",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16635,
+            "infons": {
+              "fpage": "961",
+              "lpage": "964",
+              "name_0": "surname:Kim;given-names:S",
+              "name_1": "surname:Malinverni;given-names:JC",
+              "name_2": "surname:Sliz;given-names:P",
+              "name_3": "surname:Silhavy;given-names:TJ",
+              "name_4": "surname:Harrison;given-names:SC",
+              "name_5": "surname:Kahne;given-names:D",
+              "pub-id_pmid": "17702946",
+              "section_type": "REF",
+              "source": "Science",
+              "type": "ref",
+              "volume": "317",
+              "year": "2007"
+            },
+            "text": "Structure and function of an essential component of the outer membrane protein assembly machine",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16731,
+            "infons": {
+              "fpage": "235",
+              "lpage": "245",
+              "name_0": "surname:Wu;given-names:T",
+              "name_1": "surname:Malinverni;given-names:J",
+              "name_2": "surname:Ruiz;given-names:N",
+              "name_3": "surname:Kim;given-names:S",
+              "name_4": "surname:Silhavy;given-names:TJ",
+              "name_5": "surname:Kahne;given-names:D",
+              "pub-id_pmid": "15851030",
+              "section_type": "REF",
+              "source": "Cell",
+              "type": "ref",
+              "volume": "121",
+              "year": "2005"
+            },
+            "text": "Identification of a multicomponent complex required for outer membrane biogenesis in Escherichia coli",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16833,
+            "infons": {
+              "fpage": "1067",
+              "lpage": "1084",
+              "name_0": "surname:Ricci;given-names:DP",
+              "name_1": "surname:Silhavy;given-names:TJ",
+              "section_type": "REF",
+              "source": "Biochim Biophys Acta",
+              "type": "ref",
+              "volume": "2012",
+              "year": "1818"
+            },
+            "text": "The bam machine: a molecular cooper",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16869,
+            "infons": {
+              "fpage": "189",
+              "lpage": "210",
+              "name_0": "surname:Hagan;given-names:CL",
+              "name_1": "surname:Silhavy;given-names:TJ",
+              "name_2": "surname:Kahne;given-names:D",
+              "pub-id_pmid": "21370981",
+              "section_type": "REF",
+              "source": "Annu Rev Biochem",
+              "type": "ref",
+              "volume": "80",
+              "year": "2011"
+            },
+            "text": "beta-Barrel membrane protein assembly by the bam complex",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 16926,
+            "infons": {
+              "fpage": "692",
+              "lpage": "795",
+              "name_0": "surname:Lenhart;given-names:TR",
+              "name_1": "surname:Akins;given-names:DR",
+              "pub-id_pmid": "20025662",
+              "section_type": "REF",
+              "source": "Mol Microbiol",
+              "type": "ref",
+              "volume": "75",
+              "year": "2010"
+            },
+            "text": "Borrelia burgdorferi locus BB0795 encodes a BamA orthologue required for growth and efficient localization of outer membrane proteins",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17060,
+            "infons": {
+              "fpage": "60",
+              "name_0": "surname:Lenhart;given-names:TR",
+              "name_1": "surname:Kenedy;given-names:MR",
+              "name_2": "surname:Yang;given-names:X",
+              "name_3": "surname:Pal;given-names:U",
+              "name_4": "surname:Akins;given-names:DR",
+              "pub-id_pmid": "22519960",
+              "section_type": "REF",
+              "source": "BMC Microbiol",
+              "type": "ref",
+              "volume": "12",
+              "year": "2012"
+            },
+            "text": "BB0324 and BB0028 are constituents of the Borrelia burgdorferi beta-barrel assembly machine (BAM) complex",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17166,
+            "infons": {
+              "fpage": "70",
+              "name_0": "surname:Dunn;given-names:JP",
+              "name_1": "surname:Kenedy;given-names:MR",
+              "name_2": "surname:Iqbal;given-names:H",
+              "name_3": "surname:Akins;given-names:DR",
+              "pub-id_pmid": "25887384",
+              "section_type": "REF",
+              "source": "BMC Microbiol",
+              "type": "ref",
+              "volume": "15",
+              "year": "2015"
+            },
+            "text": "Characterization of the beta-barrel assembly machine accessory lipoproteins from Borrelia burgdorferi",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17268,
+            "infons": {
+              "fpage": "859",
+              "lpage": "872",
+              "name_0": "surname:Kenedy;given-names:MR",
+              "name_1": "surname:Luthra;given-names:A",
+              "name_2": "surname:Anand;given-names:A",
+              "name_3": "surname:Dunn;given-names:JP",
+              "name_4": "surname:Radolf;given-names:JD",
+              "name_5": "surname:Akins;given-names:DR",
+              "pub-id_pmid": "24317399",
+              "section_type": "REF",
+              "source": "J Bacteriol",
+              "type": "ref",
+              "volume": "196",
+              "year": "2014"
+            },
+            "text": "Structural modeling and physicochemical characterization provide evidence that P66 forms a b-barrel in the Borrelia burgdorferi outer membrane",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17411,
+            "infons": {
+              "fpage": "521",
+              "lpage": "525",
+              "name_0": "surname:Barbour;given-names:AG",
+              "pub-id_pmid": "6393604",
+              "section_type": "REF",
+              "source": "Yale J Biol Med",
+              "type": "ref",
+              "volume": "57",
+              "year": "1984"
+            },
+            "text": "Isolation and cultivation of Lyme disease spirochetes",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          },
+          {
+            "offset": 17465,
+            "infons": {
+              "file": "nihms928233f1.jpg",
+              "id": "F1",
+              "section_type": "FIG",
+              "type": "fig_caption"
+            },
+            "text": "A schematic of the crosslink co-immunoprecipitation (co-IP) protocol. The antibodies are incubated with resin prior to crosslinking with DSS. Borrelial lysate is then added to the crosslinked antibody-resin complex before the specifically bound protein is eluted as described in the protocol. The input lysate and eluates from elution #1 (E1) and elution #2 (E2) can then be analyzed by SDS-PAGE",
+            "sentences": [],
+            "annotations": [],
+            "relations": []
+          }
+        ],
+        "annotations": [],
+        "relations": []
+      }
+    ]
+  }
+]

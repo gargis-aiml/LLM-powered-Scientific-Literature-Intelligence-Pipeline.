@@ -1,0 +1,342 @@
+[
+  {
+    "ingredient_name": "RPMI-1640 medium",
+    "category": "Cell culture media",
+    "supplier": "Biological Industries",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CEM cell lines were grown in suspension in a 5% CO2 atmosphere at 37°C using RPMI-1640 medium (Biological Industries, Kibbutz Beit Ha'emek, Israel)"
+  },
+  {
+    "ingredient_name": "fetal calf serum",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "%",
+    "evidence_text": "supplemented with 10 % fetal calf serum, 2 mM glutamate, 100 U ml-1 penicillin, 100 μg ml-1 streptomycin, 250 μg ml-1 amphotericin"
+  },
+  {
+    "ingredient_name": "glutamate",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "mM",
+    "evidence_text": "supplemented with 10 % fetal calf serum, 2 mM glutamate, 100 U ml-1 penicillin, 100 μg ml-1 streptomycin, 250 μg ml-1 amphotericin"
+  },
+  {
+    "ingredient_name": "penicillin",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "100",
+    "unit": "U ml-1",
+    "evidence_text": "supplemented with 10 % fetal calf serum, 2 mM glutamate, 100 U ml-1 penicillin, 100 μg ml-1 streptomycin, 250 μg ml-1 amphotericin"
+  },
+  {
+    "ingredient_name": "streptomycin",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "100",
+    "unit": "μg ml-1",
+    "evidence_text": "supplemented with 10 % fetal calf serum, 2 mM glutamate, 100 U ml-1 penicillin, 100 μg ml-1 streptomycin, 250 μg ml-1 amphotericin"
+  },
+  {
+    "ingredient_name": "amphotericin",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "250",
+    "unit": "μg ml-1",
+    "evidence_text": "supplemented with 10 % fetal calf serum, 2 mM glutamate, 100 U ml-1 penicillin, 100 μg ml-1 streptomycin, 250 μg ml-1 amphotericin"
+  },
+  {
+    "ingredient_name": "colchicine",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1000",
+    "unit": "ng ml-1",
+    "evidence_text": "growing the original cells over four weeks in medium with 1000 ng ml-1 colchicine. They were maintained in this concentration of colchicine."
+  },
+  {
+    "ingredient_name": "DMEM medium",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The cells were grown in DMEM medium supplemented with fetal calf serum and antibiotics as described above."
+  },
+  {
+    "ingredient_name": "etoposide",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "4",
+    "unit": "μM",
+    "evidence_text": "The growth medium of the VP-16 line was supplemented with 4 μM etoposide"
+  },
+  {
+    "ingredient_name": "verapamil",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5",
+    "unit": "μg/ml",
+    "evidence_text": "the AV line was grown in the presence of 5 μg/ml verapamil and 3 μg/ml adriamycin"
+  },
+  {
+    "ingredient_name": "adriamycin",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "3",
+    "unit": "μg/ml",
+    "evidence_text": "the AV line was grown in the presence of 5 μg/ml verapamil and 3 μg/ml adriamycin"
+  },
+  {
+    "ingredient_name": "Ficoll",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Peripheral blood mononuclear cells were separated over Ficoll gradients."
+  },
+  {
+    "ingredient_name": "RPM1 1640",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Cells were suspended in RPM1 1640 with 10% fetal calf serum until analysis"
+  },
+  {
+    "ingredient_name": "SDS",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "%",
+    "evidence_text": "re-suspending the sample in 250 μl 2% SDS in PBS"
+  },
+  {
+    "ingredient_name": "PBS",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "re-suspending the sample in 250 μl 2% SDS in PBS"
+  },
+  {
+    "ingredient_name": "methanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The protein was precipitated by adding 4 volumes of methanol/acetic acid pH 4.0 (15 ml methanol/40 μl glacial acetic acid)"
+  },
+  {
+    "ingredient_name": "glacial acetic acid",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The protein was precipitated by adding 4 volumes of methanol/acetic acid pH 4.0 (15 ml methanol/40 μl glacial acetic acid)"
+  },
+  {
+    "ingredient_name": "ethanol",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The pellets were washed twice with ethanol and air-dried before re-suspension."
+  },
+  {
+    "ingredient_name": "Tris HCl",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.03",
+    "unit": "M",
+    "evidence_text": "70 μl of a solution containing 0.03 M Tris HCl, 2 mM CaCl2, and 10 μg/ml DNAase I"
+  },
+  {
+    "ingredient_name": "CaCl2",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "mM",
+    "evidence_text": "70 μl of a solution containing 0.03 M Tris HCl, 2 mM CaCl2, and 10 μg/ml DNAase I"
+  },
+  {
+    "ingredient_name": "DNAase I",
+    "category": "Enzymes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "μg/ml",
+    "evidence_text": "70 μl of a solution containing 0.03 M Tris HCl, 2 mM CaCl2, and 10 μg/ml DNAase I"
+  },
+  {
+    "ingredient_name": "urea",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "2",
+    "unit": "M",
+    "evidence_text": "130 μl of a solution containing 2 M urea, 0.05% SDS and 0.02% NaN3 were added"
+  },
+  {
+    "ingredient_name": "SDS",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.05",
+    "unit": "%",
+    "evidence_text": "130 μl of a solution containing 2 M urea, 0.05% SDS and 0.02% NaN3 were added"
+  },
+  {
+    "ingredient_name": "NaN3",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.02",
+    "unit": "%",
+    "evidence_text": "130 μl of a solution containing 2 M urea, 0.05% SDS and 0.02% NaN3 were added"
+  },
+  {
+    "ingredient_name": "TPCK-treated Trypsin",
+    "category": "Enzymes",
+    "supplier": "SIGMA",
+    "catalog_number": "",
+    "concentration": "40",
+    "unit": "mg/ml",
+    "evidence_text": "20 μl of a stock solution of TPCK-treated Trypsin (SIGMA) (40 mg/ml) was added"
+  },
+  {
+    "ingredient_name": "Maxisorp ELISA plates",
+    "category": "Consumables",
+    "supplier": "NUNC",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Maxisorp ELISA plates (NUNC, Denmark) were coated overnight at 4°C"
+  },
+  {
+    "ingredient_name": "synthetic peptide",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1–2",
+    "unit": "μg/ml",
+    "evidence_text": "with 100 μl of a 0.1–2 μg/ml solution of the relevant synthetic peptide in 0.1 M carbonate buffer pH 9.6"
+  },
+  {
+    "ingredient_name": "carbonate buffer",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1",
+    "unit": "M",
+    "evidence_text": "with 100 μl of a 0.1–2 μg/ml solution of the relevant synthetic peptide in 0.1 M carbonate buffer pH 9.6"
+  },
+  {
+    "ingredient_name": "BSA",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "3",
+    "unit": "%",
+    "evidence_text": "blocked 2 hours at room temperature with 200 μl blocking buffer (3% BSA/0.05% Tween 20 in phosphate buffered saline"
+  },
+  {
+    "ingredient_name": "Tween 20",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.05",
+    "unit": "%",
+    "evidence_text": "blocked 2 hours at room temperature with 200 μl blocking buffer (3% BSA/0.05% Tween 20 in phosphate buffered saline"
+  },
+  {
+    "ingredient_name": "phosphate buffered saline",
+    "category": "Buffers",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.01",
+    "unit": "M",
+    "evidence_text": "phosphate buffered saline, PBS: 0.01 M phosphate buffer, 150 mM NaCl, pH 7.2"
+  },
+  {
+    "ingredient_name": "NaCl",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "150",
+    "unit": "mM",
+    "evidence_text": "phosphate buffered saline, PBS: 0.01 M phosphate buffer, 150 mM NaCl, pH 7.2"
+  },
+  {
+    "ingredient_name": "horseradish peroxidase(HRP)-conjugated secondary Ab (anti-mouse or anti-rabbit)",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1:10,000 or 1:20,000",
+    "unit": "",
+    "evidence_text": "100 μl of horseradish peroxidase(HRP)-conjugated secondary Ab (anti-mouse or anti-rabbit) diluted 1:10,000 or 1:20,000 in blocking buffer were added in each well"
+  },
+  {
+    "ingredient_name": "tetramethyl benzidine",
+    "category": "Reagents",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "the bound HRP conjugate was detected by adding 100 μl of tetramethyl benzidine"
+  },
+  {
+    "ingredient_name": "H2SO4",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.5",
+    "unit": "M",
+    "evidence_text": "The peroxidase reaction was stopped after 5 minutes by the addition of 50 μl 0.5 M H2SO4."
+  },
+  {
+    "ingredient_name": "rhodamine-123",
+    "category": "Dyes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "150",
+    "unit": "ng/ml",
+    "evidence_text": "We used 150 ng/ml of rhodamine-123 for staining, for 15 min at 37°C"
+  },
+  {
+    "ingredient_name": "verapamil",
+    "category": "Chemicals",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10",
+    "unit": "mM",
+    "evidence_text": "10 mM verapamil was used as an MDR1 inhibitor"
+  },
+  {
+    "ingredient_name": "propidium iodide",
+    "category": "Dyes",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Cells were counterstained with propidium iodide immediately prior to analysis to

@@ -1,0 +1,254 @@
+[
+  {
+    "ingredient_name": "BD FACSCelesta™ Flow Cytometer",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BVR BD FACSCelesta™ Flow Cytometer"
+  },
+  {
+    "ingredient_name": "BD FACSymphony™ A3 Flow Cytometer",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BVRYGUV BD FACSymphony™ A3 Flow Cytometer"
+  },
+  {
+    "ingredient_name": "BD FACSymphony™ A5SE Flow Cytometer",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BVRYGUV BD FACSymphony™ A5SE Flow Cytometer"
+  },
+  {
+    "ingredient_name": "BD LSRFortessa™ Flow Cytometer",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BVRYGUV BD LSRFortessa™ Flow Cytometer"
+  },
+  {
+    "ingredient_name": "BD LSR II™ Flow Cytometer",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BVRYG BD LSR II™ Flow Cytometer"
+  },
+  {
+    "ingredient_name": "BD FACSAria™ II Cell Sorter",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "BVRYG BD FACSAria™ II Cell Sorter"
+  },
+  {
+    "ingredient_name": "BD FACSLyric™ Flow Cytometer",
+    "category": "Equipment",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Working on the BD FACSLyric™ Flow Cytometer does not require any change in the default photomultiplier amplification"
+  },
+  {
+    "ingredient_name": "BD FACSDiva™ Software",
+    "category": "Software",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "These platforms are equipped with BD FACSDiva™ Software."
+  },
+  {
+    "ingredient_name": "purified anti CD3 monoclonal antibody",
+    "category": "Antibody",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "μg/mL",
+    "evidence_text": "CD3 and CD28 mAbs for positive control have a bulk concentration of 1 mg/mL. Working concentration for both is 1 μg/mL"
+  },
+  {
+    "ingredient_name": "purified anti CD28 monoclonal antibody",
+    "category": "Antibody",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1",
+    "unit": "μg/mL",
+    "evidence_text": "CD3 and CD28 mAbs for positive control have a bulk concentration of 1 mg/mL. Working concentration for both is 1 μg/mL"
+  },
+  {
+    "ingredient_name": "DPBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "dilute the stock 1:1000 in DPBS to have 1× solution"
+  },
+  {
+    "ingredient_name": "RPMI 1640 complete medium",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "PBMCs must be thawed immediately before use according to the preferred laboratory protocol and resuspended at a concentration of 107/mL in RPMI 1640 complete medium"
+  },
+  {
+    "ingredient_name": "Peptivator™ S, S1, S+ Spike peptide pool Mix",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add to each test sample well 6 μL of Peptivator™ S, S1, S+ Spike peptide pool Mix"
+  },
+  {
+    "ingredient_name": "DI water",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add to each negative control well 6 μL of DI water"
+  },
+  {
+    "ingredient_name": "Brefeldin A (Golgi Plug)",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "During this incubation time prepare Brefeldin A (Golgi Plug): dilute 1 μL in 100 μL of RPMI 1640 Complete Medium to have 10× solution"
+  },
+  {
+    "ingredient_name": "FVS575V",
+    "category": "Dye",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1:100",
+    "unit": "",
+    "evidence_text": "FVS575V: dilute stock solution 1:100 in PBS. Consider that 10 μL/well of diluted solution will be required."
+  },
+  {
+    "ingredient_name": "PBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "FVS575V: dilute stock solution 1:100 in PBS."
+  },
+  {
+    "ingredient_name": "Brilliant Stain Buffer",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "For antibody cocktail preparation, Brilliant Stain Buffer must be always dispensed first."
+  },
+  {
+    "ingredient_name": "Fc-Block",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Dispense in each well 26 μL of Blocking Solution (Brilliant Stain Buffer + Fc-Block as per Table 1)"
+  },
+  {
+    "ingredient_name": "Perm/Wash Buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "dilute Perm/Wash Buffer from 10× to 1× in distilled water. A volume of 300 μL/sample will be required."
+  },
+  {
+    "ingredient_name": "distilled water",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "dilute Perm/Wash Buffer from 10× to 1× in distilled water"
+  },
+  {
+    "ingredient_name": "Stain Buffer BSA",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "add 100 μL of Stain Buffer BSA to each well and spin down at 400 g for 5 min"
+  },
+  {
+    "ingredient_name": "Fixation/Permeabilization solution",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 200 μL of Fixation/Permeabilization solution, pipette to resuspend the cells and incubate for 20 min at 18°C–25°C in the dark."
+  },
+  {
+    "ingredient_name": "CD4 APC-H7",
+    "category": "Antibody",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "For the purpose of this test CD4 APC-H7 and CD8 V500-C reagents were added either to the surface or to the intracellular antibody cocktails"
+  },
+  {
+    "ingredient_name": "CD8 V500-C",
+    "category": "Antibody",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "For the purpose of this test CD4 APC-H7 and CD8 V500-C reagents were added either to the surface or to the intracellular antibody cocktails"
+  },
+  {
+    "ingredient_name": "PBMCs",
+    "category": "Biological samples",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "107/mL",
+    "unit": "cells/mL",
+    "evidence_text": "PBMCs must be thawed immediately before use according to the preferred laboratory protocol and resuspended at a concentration of 107/mL in RPMI 1640 complete medium"
+  },
+  {
+    "ingredient_name": "fixable viability stain",
+    "category": "Dye",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Fixable Viability dye signal can be left uncompensated as all positive cells are excluded from the gating strategy."
+  },
+  {
+    "ingredient_name": "compensation beads",
+    "category": "Reagent",
+    "supplier": "BD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "For the compensation procedure the following protocol must be used https://www.bdbiosciences.com/en-us/products/reagents/flow-cytometry-reagents/research-reagents/compensation-beads."
+  }
+]

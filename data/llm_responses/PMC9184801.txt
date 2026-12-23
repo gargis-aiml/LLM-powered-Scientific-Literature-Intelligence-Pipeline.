@@ -1,0 +1,341 @@
+[
+  {
+    "ingredient_name": "sodium hydroxide (NaOH)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Adjust the pH to 5.8 using sodium hydroxide (NaOH)."
+  },
+  {
+    "ingredient_name": "ampicillin",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "50 mg/mL",
+    "unit": "mg/mL",
+    "evidence_text": "Add 5 mL LB medium, 0.2% glucose, and 10 μL Ampicillin (stock 50 mg/mL) to a culture tube."
+  },
+  {
+    "ingredient_name": "cOmplete, EDTA-free protease inhibitor cocktail",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "Prepare immediately before use, cOmplete, EDTA-free protease inhibitor cocktail dilute to 1× and 1 M Maltose."
+  },
+  {
+    "ingredient_name": "Maltose",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1 M",
+    "unit": "M",
+    "evidence_text": "Prepare immediately before use, cOmplete, EDTA-free protease inhibitor cocktail dilute to 1× and 1 M Maltose."
+  },
+  {
+    "ingredient_name": "Methanol",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CRITICAL: Methanol is a wood alcohol highly flammable and toxic."
+  },
+  {
+    "ingredient_name": "PBS - Phosphate-buffered saline 1× + 0.1% TWEEN® 20",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "For the affinity purification of antibodies, prepare PBS - Phosphate-buffered saline 1× + 0.1% TWEEN® 20 and a 0.2 M of glycine solution adjusted to pH 2.6 with HCl and sterilize with a 0.22 μm filter."
+  },
+  {
+    "ingredient_name": "glycine solution",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.2 M",
+    "unit": "M",
+    "evidence_text": "prepare PBS - Phosphate-buffered saline 1× + 0.1% TWEEN® 20 and a 0.2 M of glycine solution adjusted to pH 2.6 with HCl and sterilize with a 0.22 μm filter."
+  },
+  {
+    "ingredient_name": "HCl",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "0.2 M of glycine solution adjusted to pH 2.6 with HCl"
+  },
+  {
+    "ingredient_name": "bovine serum albumin solution",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5%",
+    "unit": "%",
+    "evidence_text": "The 5% bovine serum albumin solution should be freshly made and keeping at 4°C until use."
+  },
+  {
+    "ingredient_name": "Phenylmethanesulfonyl fluoride",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CRITICAL: Phenylmethanesulfonyl fluoride is a serine protease inhibitor that can cause acute oral toxicity, skin, and eye irritation."
+  },
+  {
+    "ingredient_name": "DL-dithiothreitol (DTT)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CRITICAL: DL-dithiothreitol (DTT) is a reducing agent that can cause skin, eye and respiratory irritation."
+  },
+  {
+    "ingredient_name": "2-Mercaptoethanol",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CRITICAL: 2-Mercaptoethanol is very toxic; wear protective gloves, clothing, eye, and face protection, and manipulate the reagent as well the buffer under a chemical hood."
+  },
+  {
+    "ingredient_name": "Sodium dodecyl sulfate (SDS)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "CRITICAL: Sodium dodecyl sulfate (SDS) is an organic compound that can cause skin, eye, and respiratory irritation."
+  },
+  {
+    "ingredient_name": "LB medium",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Add 5 mL LB medium, 0.2% glucose, and 10 μL Ampicillin (stock 50 mg/mL) to a culture tube."
+  },
+  {
+    "ingredient_name": "glucose",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.2%",
+    "unit": "%",
+    "evidence_text": "Add 5 mL LB medium, 0.2% glucose, and 10 μL Ampicillin (stock 50 mg/mL) to a culture tube."
+  },
+  {
+    "ingredient_name": "rich medium",
+    "category": "Cell culture media",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "In an Erlenmeyer flask, inoculate 500 mL of rich medium glucose (0.2%) and Ampicillin (100 μg/mL) with 5 mL of a culture of cells grown for 16 h containing the fusion plasmid."
+  },
+  {
+    "ingredient_name": "IPTG",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1 mM",
+    "unit": "mM",
+    "evidence_text": "add IPTG to a final concentration of 1 mM, and incubate the culture at 37°C for 3 h."
+  },
+  {
+    "ingredient_name": "PMSF (phenyl methylsulfonyl fluoride)",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.1 mM",
+    "unit": "mM",
+    "evidence_text": "To avoid degradation of the protein, add 0.1 mM PMSF (phenyl methylsulfonyl fluoride) and protease inhibitor cocktail (1×)."
+  },
+  {
+    "ingredient_name": "column buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "resuspend the pellets in 25 mL column buffer (500 mL of culture), and freeze the sample for 16 h at −20°C."
+  },
+  {
+    "ingredient_name": "amylose resin",
+    "category": "Resin",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Transfer 3 mL of amylose resin to a 1.5 × 12 cm polypropylene column."
+  },
+  {
+    "ingredient_name": "maltose",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "10 mM",
+    "unit": "mM",
+    "evidence_text": "Elute the fusion protein with column buffer + 10 mM maltose and collect 15 fractions of 500 μL each."
+  },
+  {
+    "ingredient_name": "acrylamide gel",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Run 15 μL of each elution in an acrylamide gel and quantify using Bradford protein assay"
+  },
+  {
+    "ingredient_name": "Bradford protein assay",
+    "category": "Laboratory kits",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Run 15 μL of each elution in an acrylamide gel and quantify using Bradford protein assay, the fractions containing the purified protein"
+  },
+  {
+    "ingredient_name": "Amicon Ultra-0.5 centrifugal filter unit",
+    "category": "Consumables",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "pool the protein-containing fractions and concentrate to about 1 mg/mL using an Amicon Ultra-0.5 centrifugal filter unit."
+  },
+  {
+    "ingredient_name": "Nupage 4–12 Bis-Tris gel 1.5 mm × 10 wells",
+    "category": "Consumables",
+    "supplier": "Invitrogen",
+    "catalog_number": "NP0335B0X",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "We suggest using Nupage 4–12 Bis-Tris gel 1.5 mm × 10 wells (Invitrogen, NP0335B0X) and a run time of 38 min."
+  },
+  {
+    "ingredient_name": "BIO-RAD transfer buffer",
+    "category": "Buffer",
+    "supplier": "BIO-RAD",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The BIO-RAD transfer buffer should be stored at 4°C before use for at least 30 min."
+  },
+  {
+    "ingredient_name": "Ponceau S",
+    "category": "Stains",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Stain the membrane with Ponceau S (Figure 3B)."
+  },
+  {
+    "ingredient_name": "1× PBS-Tween 0.1%",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "De-stain the strip with 1× PBS-Tween 0.1% and block with 5% BSA (fatty acid-free) in 10 mL 1× PBS for 1 h at 25°C."
+  },
+  {
+    "ingredient_name": "BSA (fatty acid-free)",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "5%",
+    "unit": "%",
+    "evidence_text": "De-stain the strip with 1× PBS-Tween 0.1% and block with 5% BSA (fatty acid-free) in 10 mL 1× PBS for 1 h at 25°C."
+  },
+  {
+    "ingredient_name": "1× PBS",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "block with 5% BSA (fatty acid-free) in 10 mL 1× PBS for 1 h at 25°C."
+  },
+  {
+    "ingredient_name": "antibody serum",
+    "category": "Antibodies",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "∼1 mg/mL",
+    "unit": "mg/mL",
+    "evidence_text": "Incubate the strip with the antibody serum for 16 h at 4°C."
+  },
+  {
+    "ingredient_name": "0.2 M glycine pH 2.6",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "0.2 M",
+    "unit": "M",
+    "evidence_text": "Collect 11 elutions of the purified antibody bound to the strip with 0.2 M glycine pH 2.6 in 1.5 mL Eppendorf tubes."
+  },
+  {
+    "ingredient_name": "1 M Tris pH 8.0 buffer",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1 M",
+    "unit": "M",
+    "evidence_text": "1 M Tris pH 8.0 buffer is used to neutralize the glycine."
+  },
+  {
+    "ingredient_name": "Dynabeads protein A",
+    "category": "Reagent",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "Resuspend the Dynabeads protein A in a vial."
+  },
+  {
+    "ingredient_name": "1× PBS+1 mM PMSF",
+    "category": "Buffer",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "1×",
+    "unit": "",
+    "evidence_text": "Wash the Dynabeads three times with 200 μL 1× PBS+1 mM PMSF."
+  },
+  {
+    "ingredient_name": "Dynabeads™ Co-Immunoprecipitation Kit",
+    "category": "Laboratory kits",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
+    "evidence_text": "The extraction buffer (Option A) is supplied in the Dynabeads™ Co-Immunoprecipitation Kit (Invitrogen)."
+  },
+  {
+    "ingredient_name": "IP buffer (Invitrogen Co-IP kit, 10×)",
+    "category": "Buffer",
+    "supplier": "Invitrogen",
+    "catalog_number": "",
+    "concentration": "10×",
+    "unit": "",
+    "evidence_text": "IP buffer (Invitrogen Co-IP kit, 10×) can be stored at 20°C–25°C according to the manufacturer's instructions."
+  },
+  {
+    "ingredient_name": "NaCl",
+    "category": "Chemical",
+    "supplier": "",
+    "catalog_number": "",
+    "concentration": "",
+    "unit": "",
